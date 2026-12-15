@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "processing_nodes": 30,
+  "annotation_nodes": 3,
+  "connections_unchanged": true,
+  "node_parameters_unchanged": true,
+  "profile_unchanged": true,
+  "store_schema_unchanged": true,
+  "scope": "Coordinates, visual annotations and workflow display name only; no business logic change."
+}

@@ -1,0 +1,7 @@
+{
+  "relative_markdown_links": "PASS",
+  "actions_yaml": "PARSES; not executed on GitHub",
+  "workflow_credentials_and_pin_data": "NONE",
+  "known_secret_and_signed_url_patterns": "NONE FOUND; not a comprehensive security audit",
+  "source_workbooks": 56
+}

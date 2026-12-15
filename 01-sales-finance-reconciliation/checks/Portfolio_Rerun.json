@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "command": "tests/baseline_tests.mjs",
+      "exit_code": 0,
+      "output": "{\"engine_checks\":46,\"status\":\"PASS\"}",
+      "stderr": ""
+    },
+    {
+      "command": "tests/tracking_tests.mjs",
+      "exit_code": 0,
+      "output": "{\"engine_checks\":46,\"status\":\"PASS\"}\n{\"tracking_checks\":31,\"status\":\"PASS\"}",
+      "stderr": ""
+    },
+    {
+      "command": "tests/workflow_tests.mjs",
+      "exit_code": 0,
+      "output": "{\"engine_checks\":46,\"status\":\"PASS\"}\n{\"workflow_checks\":15,\"status\":\"PASS\",\"nodes\":33}",
+      "stderr": ""
+    },
+    {
+      "command": "tests/check_saved_files.py",
+      "exit_code": 0,
+      "output": "{\"saved_file_checks\": 222, \"status\": \"PASS\"}",
+      "stderr": ""
+    }
+  ],
+  "retained_workbook_recalculation_checks": 7,
+  "note": "Workbook formula recalculation evidence retained from unchanged v2 export code; desktop Excel and native n8n not executed here."
+}

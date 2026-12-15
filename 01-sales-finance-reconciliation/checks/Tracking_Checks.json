@@ -1,0 +1,130 @@
+{
+  "passed": 31,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Baseline creates exactly three open cases and a full saved source run",
+      "status": "PASS"
+    },
+    {
+      "name": "Reviewer updates owner, explanation and status while original evidence stays unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "B correction resolves only B; C and D remain open with a net difference of 50",
+      "status": "PASS"
+    },
+    {
+      "name": "Manual resolution is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Both-source disappearance cannot resolve an open case",
+      "status": "PASS"
+    },
+    {
+      "name": "A resolved case reopens if it disappears, rather than remaining green",
+      "status": "PASS"
+    },
+    {
+      "name": "A case missing from one source remains open",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid or ambiguous Finance candidates cannot resolve B",
+      "status": "PASS"
+    },
+    {
+      "name": "Equal amounts with a timing difference do not resolve B",
+      "status": "PASS"
+    },
+    {
+      "name": "A discrepancy returning after resolution reopens the same case reference",
+      "status": "PASS"
+    },
+    {
+      "name": "Explained difference needs reviewer evidence and remains separate from matched",
+      "status": "PASS"
+    },
+    {
+      "name": "Unchanged business evidence retains an explanation despite new file/run references",
+      "status": "PASS"
+    },
+    {
+      "name": "Changed evidence invalidates an explanation without erasing the old note",
+      "status": "PASS"
+    },
+    {
+      "name": "Awaiting recheck moves to In review if the discrepancy remains",
+      "status": "PASS"
+    },
+    {
+      "name": "Stale case versions cannot overwrite a newer review",
+      "status": "PASS"
+    },
+    {
+      "name": "Blocked input leaves the store entirely unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Rechecking identical input creates no duplicate cases and preserves original evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "Replayed execution is idempotent",
+      "status": "PASS"
+    },
+    {
+      "name": "A stale, earlier-started run cannot rewind a newer saved update",
+      "status": "PASS"
+    },
+    {
+      "name": "Periods, workspaces and rule profiles cannot resolve one another’s cases",
+      "status": "PASS"
+    },
+    {
+      "name": "Workspace capitalization and surrounding whitespace do not create duplicate scopes",
+      "status": "PASS"
+    },
+    {
+      "name": "Full correction resolves all three original cases",
+      "status": "PASS"
+    },
+    {
+      "name": "All-current-matched is not shown as all-clear if previous invoices disappear",
+      "status": "PASS"
+    },
+    {
+      "name": "Blank-ID case does not auto-resolve; a reviewer-linked corrected ID can be rechecked",
+      "status": "PASS"
+    },
+    {
+      "name": "A corrected-ID link is not permitted on an ordinary identified amount case",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid / ambiguous / absent cases cannot be accepted as explained differences",
+      "status": "PASS"
+    },
+    {
+      "name": "A resolved case can only be manually reopened explicitly with Open",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved state survives serialization and reload, with history and source evidence intact",
+      "status": "PASS"
+    },
+    {
+      "name": "Viewing records does not change status, history or the underlying state",
+      "status": "PASS"
+    },
+    {
+      "name": "Cross-scope case and source-run views are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Capacity limits fail explicitly without pruning evidence",
+      "status": "PASS"
+    }
+  ]
+}

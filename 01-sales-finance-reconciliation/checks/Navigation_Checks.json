@@ -1,0 +1,71 @@
+{
+  "passed": 16,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Application links target the top context in the current tab; downloads have no target",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved overview identifies the most recent review rather than an older source run",
+      "status": "PASS"
+    },
+    {
+      "name": "Review completion confirms the invoice, actual saved status and owner",
+      "status": "PASS"
+    },
+    {
+      "name": "Case page has progress, context, breadcrumb and a concrete next action",
+      "status": "PASS"
+    },
+    {
+      "name": "Refreshing a case preserves its selection and scope",
+      "status": "PASS"
+    },
+    {
+      "name": "Source-run navigation retains the case and provides a same-tab return",
+      "status": "PASS"
+    },
+    {
+      "name": "Resolved cases guide users back to the queue; reopening is a secondary control",
+      "status": "PASS"
+    },
+    {
+      "name": "An awaited recheck has an explicit upload action",
+      "status": "PASS"
+    },
+    {
+      "name": "A failed or stale update never receives a success banner",
+      "status": "PASS"
+    },
+    {
+      "name": "A blocked upload is identified as unsaved rather than a successful comparison",
+      "status": "PASS"
+    },
+    {
+      "name": "Generated report labels snapshots and routes into the latest investigations",
+      "status": "PASS"
+    },
+    {
+      "name": "Historical report cards do not send users directly to a stale review form",
+      "status": "PASS"
+    },
+    {
+      "name": "Viewing and rendering do not alter cases, history or original source evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "User values are HTML-escaped in activity, status and next-action guidance",
+      "status": "PASS"
+    },
+    {
+      "name": "Latest-state response has cache prevention headers and the same existing paths",
+      "status": "PASS"
+    },
+    {
+      "name": "Review form clearly explains the same-tab flow and preserves all existing field names",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Generated HTML link targets, context, snapshot labels, guidance and simulated saved-state rendering. Live native n8n/Chromium interaction remains a local acceptance step."
+}

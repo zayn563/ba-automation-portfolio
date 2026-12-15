@@ -1,0 +1,13 @@
+{
+  "stage": "Portfolio package prepared; publication pending",
+  "processing_nodes": 30,
+  "annotation_nodes": 3,
+  "business_logic_change": false,
+  "portable_checks_rerun": 314,
+  "unchanged_workbook_recalculation_checks_retained": 7,
+  "source_test_workbooks": 56,
+  "blank_templates": 2,
+  "user_local_evidence": "Baseline and correction/recheck counts visible in user screenshots; detailed history, restart and other acceptance checks remain in docs/ACCEPTANCE.md",
+  "github_published": false,
+  "linkedin_posted": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "profile_unchanged": true,
+  "case_state_machine_unchanged": true,
+  "storage_schema_and_writes_unchanged": true,
+  "connections_unchanged": true,
+  "processing_nodes": 30,
+  "notes": 3,
+  "new_nodes": 0
+}

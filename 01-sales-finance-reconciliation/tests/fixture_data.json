@@ -1,0 +1,2521 @@
+[
+  {
+    "id": "01_equal_totals_hidden_errors",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "01_equal_totals_hidden_errors/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "01_equal_totals_hidden_errors/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 3,
+      "compared_sales": 600,
+      "compared_finance": 600,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {
+        "Amount difference": 1,
+        "Not found in Finance": 1,
+        "Not found in Sales": 1
+      }
+    }
+  },
+  {
+    "id": "02_all_match",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "02_all_match/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "02_all_match/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 3,
+      "to_investigate": 0,
+      "compared_sales": 600,
+      "compared_finance": 600,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0
+    }
+  },
+  {
+    "id": "03_exact_duplicates",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "03_exact_duplicates/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "03_exact_duplicates/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 2,
+      "to_investigate": 0,
+      "compared_sales": 300,
+      "compared_finance": 300,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 2
+    }
+  },
+  {
+    "id": "04_conflicting_sales_key",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "04_conflicting_sales_key/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            125,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "04_conflicting_sales_key/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 1,
+      "compared_sales": 200,
+      "compared_finance": 200,
+      "net_difference": 0,
+      "quarantined": 1,
+      "duplicates": 0,
+      "counts": {
+        "Ambiguous source key": 1
+      }
+    }
+  },
+  {
+    "id": "05_attribute_mismatch",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "05_attribute_mismatch/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "05_attribute_mismatch/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 0,
+      "to_investigate": 1,
+      "compared_sales": 100,
+      "compared_finance": 100,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {
+        "Attribute mismatch": 1
+      }
+    }
+  },
+  {
+    "id": "06_late_posting",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "06_late_posting/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-13",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "06_late_posting/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-13",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-14"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 0,
+      "to_investigate": 1,
+      "compared_sales": 100,
+      "compared_finance": 100,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {
+        "Timing difference": 1
+      }
+    }
+  },
+  {
+    "id": "07_invalid_rows",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "07_invalid_rows/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            "abc",
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "",
+            "SOUTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            50,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "07_invalid_rows/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            50,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 4,
+      "compared_sales": 100,
+      "compared_finance": 100,
+      "net_difference": 0,
+      "quarantined": 4,
+      "duplicates": 0,
+      "counts": {
+        "Data review": 4
+      }
+    }
+  },
+  {
+    "id": "08_missing_required_column",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "08_missing_required_column/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "08_missing_required_column/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "blocked": "FILE_STRUCTURE"
+    }
+  },
+  {
+    "id": "09_unmatched_each_source",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "09_unmatched_each_source/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "09_unmatched_each_source/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 0,
+      "to_investigate": 2,
+      "compared_sales": 100,
+      "compared_finance": 100,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {
+        "Not found in Finance": 1,
+        "Not found in Sales": 1
+      }
+    }
+  },
+  {
+    "id": "10_invoice_date_mismatch",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "10_invoice_date_mismatch/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "10_invoice_date_mismatch/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-09",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 0,
+      "to_investigate": 1,
+      "compared_sales": 100,
+      "compared_finance": 100,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {
+        "Attribute mismatch": 1
+      }
+    }
+  },
+  {
+    "id": "11_unsupported_documents",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "11_unsupported_documents/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            -20,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "USD",
+            100,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            50,
+            "CREDIT"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "11_unsupported_documents/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            -20,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "USD",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            50,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 0,
+      "to_investigate": 3,
+      "compared_sales": null,
+      "compared_finance": null,
+      "net_difference": null,
+      "quarantined": 3,
+      "duplicates": 0,
+      "counts": {
+        "Data review": 3
+      }
+    }
+  },
+  {
+    "id": "12_empty_sales",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "12_empty_sales/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "12_empty_sales/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "blocked": "FILE_STRUCTURE"
+    }
+  },
+  {
+    "id": "13_multiple_files",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "13_multiple_files/Sales_Monday.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Sales",
+        "file": "13_multiple_files/Sales_Tuesday.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "13_multiple_files/Finance_Monday.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "13_multiple_files/Finance_Tuesday.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 2,
+      "to_investigate": 0,
+      "compared_sales": 300,
+      "compared_finance": 300,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0
+    }
+  },
+  {
+    "id": "14_B_corrected",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "14_B_corrected/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "14_B_corrected/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 2,
+      "to_investigate": 2,
+      "compared_sales": 650,
+      "compared_finance": 600,
+      "net_difference": 50,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {}
+    }
+  },
+  {
+    "id": "15_B_absent_from_both",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "15_B_absent_from_both/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "15_B_absent_from_both/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 2,
+      "compared_sales": 400,
+      "compared_finance": 350,
+      "net_difference": 50,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {}
+    }
+  },
+  {
+    "id": "16_B_absent_from_finance",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "16_B_absent_from_finance/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "16_B_absent_from_finance/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 3,
+      "compared_sales": 600,
+      "compared_finance": 350,
+      "net_difference": 250,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {}
+    }
+  },
+  {
+    "id": "17_B_invalid_finance_amount",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "17_B_invalid_finance_amount/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "17_B_invalid_finance_amount/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            "bad",
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 3,
+      "compared_sales": 400,
+      "compared_finance": 350,
+      "net_difference": 50,
+      "quarantined": 1,
+      "duplicates": 0,
+      "counts": {
+        "Data review": 1
+      }
+    }
+  },
+  {
+    "id": "18_B_conflicting_finance_key",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "18_B_conflicting_finance_key/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "18_B_conflicting_finance_key/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            275,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 3,
+      "compared_sales": 400,
+      "compared_finance": 350,
+      "net_difference": 50,
+      "quarantined": 1,
+      "duplicates": 0,
+      "counts": {
+        "Ambiguous source key": 1
+      }
+    }
+  },
+  {
+    "id": "19_B_discrepancy_returns",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "19_B_discrepancy_returns/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "19_B_discrepancy_returns/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 3,
+      "compared_sales": 600,
+      "compared_finance": 600,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {}
+    }
+  },
+  {
+    "id": "20_all_cases_corrected",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "20_all_cases_corrected/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "20_all_cases_corrected/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 4,
+      "to_investigate": 0,
+      "compared_sales": 900,
+      "compared_finance": 900,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {}
+    }
+  },
+  {
+    "id": "21_unchanged_discrepancies",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "21_unchanged_discrepancies/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "21_unchanged_discrepancies/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 3,
+      "compared_sales": 600,
+      "compared_finance": 600,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {}
+    }
+  },
+  {
+    "id": "22_B_evidence_changes",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "22_B_evidence_changes/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            210,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "22_B_evidence_changes/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 3,
+      "compared_sales": 610,
+      "compared_finance": 600,
+      "net_difference": 10,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {}
+    }
+  },
+  {
+    "id": "23_B_equal_amount_but_late",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "23_B_equal_amount_but_late/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-08",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "23_B_equal_amount_but_late/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ],
+          [
+            "B",
+            "2026-12-08",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-14"
+          ],
+          [
+            "D",
+            "2026-12-08",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 3,
+      "compared_sales": 650,
+      "compared_finance": 600,
+      "net_difference": 50,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {
+        "Timing difference": 1
+      }
+    }
+  },
+  {
+    "id": "24_same_ids_new_period",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "24_same_ids_new_period/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-15",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ],
+          [
+            "B",
+            "2026-12-15",
+            "O02",
+            "NORTH",
+            "PKR",
+            200,
+            "INVOICE"
+          ],
+          [
+            "C",
+            "2026-12-15",
+            "O03",
+            "SOUTH",
+            "PKR",
+            300,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "24_same_ids_new_period/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-15",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-16"
+          ],
+          [
+            "B",
+            "2026-12-15",
+            "O02",
+            "NORTH",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-16"
+          ],
+          [
+            "D",
+            "2026-12-15",
+            "O04",
+            "EAST",
+            "PKR",
+            250,
+            "INVOICE",
+            "2026-12-16"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 3,
+      "compared_sales": 600,
+      "compared_finance": 600,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {}
+    },
+    "form": {
+      "Period start": "2026-12-14",
+      "Period end": "2026-12-20"
+    }
+  },
+  {
+    "id": "25_missing_ID_baseline",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "25_missing_ID_baseline/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "25_missing_ID_baseline/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "L",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 0,
+      "to_investigate": 2,
+      "compared_sales": 0,
+      "compared_finance": 100,
+      "net_difference": -100,
+      "quarantined": 1,
+      "duplicates": 0,
+      "counts": {
+        "Data review": 1
+      }
+    }
+  },
+  {
+    "id": "26_corrected_ID_L",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "26_corrected_ID_L/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "L",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "26_corrected_ID_L/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "L",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 0,
+      "compared_sales": 100,
+      "compared_finance": 100,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {}
+    }
+  },
+  {
+    "id": "27_only_A_after_clear",
+    "files": [
+      {
+        "source": "Sales",
+        "file": "27_only_A_after_clear/Sales.xlsx",
+        "sheet": "Sales",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE"
+          ]
+        ]
+      },
+      {
+        "source": "Finance",
+        "file": "27_only_A_after_clear/Finance.xlsx",
+        "sheet": "Finance",
+        "rows": [
+          [
+            "invoice_id",
+            "invoice_date",
+            "outlet_id",
+            "branch_id",
+            "currency",
+            "net_amount",
+            "document_type",
+            "posting_date"
+          ],
+          [
+            "A",
+            "2026-12-08",
+            "O01",
+            "NORTH",
+            "PKR",
+            100,
+            "INVOICE",
+            "2026-12-09"
+          ]
+        ]
+      }
+    ],
+    "expected": {
+      "matched": 1,
+      "to_investigate": 0,
+      "compared_sales": 100,
+      "compared_finance": 100,
+      "net_difference": 0,
+      "quarantined": 0,
+      "duplicates": 0,
+      "counts": {}
+    }
+  }
+]

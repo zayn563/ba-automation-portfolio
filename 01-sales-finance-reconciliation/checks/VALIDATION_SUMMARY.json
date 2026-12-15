@@ -1,0 +1,40 @@
+{
+  "generated_at_utc": "2026-12-14T14:06:17.215Z",
+  "workflow": "Reconciliation_Case_Tracker_v2.json",
+  "nodes": 30,
+  "scenario_folders": 27,
+  "source_test_workbooks": 56,
+  "blank_source_templates": 2,
+  "automated_checks": 321,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Engine_Checks",
+      "passed": 46,
+      "failed": 0
+    },
+    {
+      "name": "Tracking_Checks",
+      "passed": 31,
+      "failed": 0
+    },
+    {
+      "name": "Workflow_Checks",
+      "passed": 15,
+      "failed": 0
+    },
+    {
+      "name": "Saved_File_Checks",
+      "passed": 222,
+      "failed": 0
+    },
+    {
+      "name": "Workbook_Recalculation_Checks",
+      "passed": 7,
+      "failed": 0
+    }
+  ],
+  "live_n8n_integration": "Not performed against user local instance. Follow setup and acceptance tests.",
+  "native_desktop_Excel": "Not available; Artifact Tool recalculation and ZIP/XML checks performed.",
+  "storage": "Local n8n Data Table, single root row, sequential single-user use."
+}

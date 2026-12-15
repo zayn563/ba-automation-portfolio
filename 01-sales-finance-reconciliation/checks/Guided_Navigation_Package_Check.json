@@ -1,0 +1,8 @@
+{
+  "relative_links": "PASS",
+  "actions_yaml": "PARSES; not yet run on GitHub",
+  "navigation_suite_in_ci": true,
+  "credentials_or_pinned_data": "NONE",
+  "known_secret_or_signed_url_patterns": "NONE FOUND; not a full audit",
+  "test_workbooks": 56
+}

@@ -1,0 +1,894 @@
+{
+  "passed": 222,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "01_equal_totals_hidden_errors/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "01_equal_totals_hidden_errors/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "01_equal_totals_hidden_errors/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "01_equal_totals_hidden_errors/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "01_equal_totals_hidden_errors/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "01_equal_totals_hidden_errors/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "02_all_match/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "02_all_match/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "02_all_match/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "02_all_match/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "02_all_match/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "02_all_match/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "03_exact_duplicates/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "03_exact_duplicates/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "03_exact_duplicates/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "03_exact_duplicates/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "03_exact_duplicates/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "03_exact_duplicates/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "04_conflicting_sales_key/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "04_conflicting_sales_key/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "04_conflicting_sales_key/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "04_conflicting_sales_key/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "04_conflicting_sales_key/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "04_conflicting_sales_key/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "05_attribute_mismatch/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "05_attribute_mismatch/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "05_attribute_mismatch/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "05_attribute_mismatch/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "05_attribute_mismatch/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "05_attribute_mismatch/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "06_late_posting/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "06_late_posting/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "06_late_posting/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "06_late_posting/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "06_late_posting/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "06_late_posting/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "07_invalid_rows/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "07_invalid_rows/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "07_invalid_rows/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "07_invalid_rows/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "07_invalid_rows/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "07_invalid_rows/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "08_missing_required_column/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "08_missing_required_column/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "08_missing_required_column/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "08_missing_required_column/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "08_missing_required_column/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "08_missing_required_column/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "09_unmatched_each_source/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "09_unmatched_each_source/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "09_unmatched_each_source/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "09_unmatched_each_source/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "09_unmatched_each_source/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "09_unmatched_each_source/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "10_invoice_date_mismatch/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "10_invoice_date_mismatch/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "10_invoice_date_mismatch/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "10_invoice_date_mismatch/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "10_invoice_date_mismatch/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "10_invoice_date_mismatch/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "11_unsupported_documents/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "11_unsupported_documents/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "11_unsupported_documents/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "11_unsupported_documents/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "11_unsupported_documents/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "11_unsupported_documents/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "12_empty_sales/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "12_empty_sales/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "12_empty_sales/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "12_empty_sales/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "12_empty_sales/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "12_empty_sales/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Sales_Monday.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Sales_Monday.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Sales_Monday.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Sales_Tuesday.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Sales_Tuesday.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Sales_Tuesday.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Finance_Monday.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Finance_Monday.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Finance_Monday.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Finance_Tuesday.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Finance_Tuesday.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "13_multiple_files/Finance_Tuesday.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "14_B_corrected/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "14_B_corrected/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "14_B_corrected/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "14_B_corrected/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "14_B_corrected/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "14_B_corrected/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "15_B_absent_from_both/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "15_B_absent_from_both/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "15_B_absent_from_both/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "15_B_absent_from_both/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "15_B_absent_from_both/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "15_B_absent_from_both/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "16_B_absent_from_finance/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "16_B_absent_from_finance/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "16_B_absent_from_finance/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "16_B_absent_from_finance/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "16_B_absent_from_finance/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "16_B_absent_from_finance/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "17_B_invalid_finance_amount/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "17_B_invalid_finance_amount/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "17_B_invalid_finance_amount/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "17_B_invalid_finance_amount/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "17_B_invalid_finance_amount/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "17_B_invalid_finance_amount/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "18_B_conflicting_finance_key/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "18_B_conflicting_finance_key/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "18_B_conflicting_finance_key/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "18_B_conflicting_finance_key/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "18_B_conflicting_finance_key/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "18_B_conflicting_finance_key/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "19_B_discrepancy_returns/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "19_B_discrepancy_returns/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "19_B_discrepancy_returns/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "19_B_discrepancy_returns/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "19_B_discrepancy_returns/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "19_B_discrepancy_returns/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "20_all_cases_corrected/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "20_all_cases_corrected/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "20_all_cases_corrected/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "20_all_cases_corrected/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "20_all_cases_corrected/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "20_all_cases_corrected/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "21_unchanged_discrepancies/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "21_unchanged_discrepancies/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "21_unchanged_discrepancies/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "21_unchanged_discrepancies/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "21_unchanged_discrepancies/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "21_unchanged_discrepancies/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "22_B_evidence_changes/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "22_B_evidence_changes/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "22_B_evidence_changes/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "22_B_evidence_changes/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "22_B_evidence_changes/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "22_B_evidence_changes/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "23_B_equal_amount_but_late/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "23_B_equal_amount_but_late/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "23_B_equal_amount_but_late/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "23_B_equal_amount_but_late/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "23_B_equal_amount_but_late/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "23_B_equal_amount_but_late/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "24_same_ids_new_period/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "24_same_ids_new_period/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "24_same_ids_new_period/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "24_same_ids_new_period/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "24_same_ids_new_period/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "24_same_ids_new_period/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "25_missing_ID_baseline/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "25_missing_ID_baseline/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "25_missing_ID_baseline/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "25_missing_ID_baseline/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "25_missing_ID_baseline/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "25_missing_ID_baseline/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "26_corrected_ID_L/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "26_corrected_ID_L/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "26_corrected_ID_L/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "26_corrected_ID_L/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "26_corrected_ID_L/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "26_corrected_ID_L/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "27_only_A_after_clear/Sales.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "27_only_A_after_clear/Sales.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "27_only_A_after_clear/Sales.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "27_only_A_after_clear/Finance.xlsx: ZIP checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "27_only_A_after_clear/Finance.xlsx: actual cells agree with tested fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "27_only_A_after_clear/Finance.xlsx: no Excel errors",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: ZIP checksums",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: all XML parses",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 1 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 1 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 2 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 2 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 3 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 3 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 4 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 4 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 5 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 5 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 6 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: sheet 6 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: current comparison and saved case log are distinguished",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: workspace metadata survives export",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: cached summary is the reconciled result",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: all Sales rows retained including invalid and duplicate rows",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: all Finance rows retained including invalid and duplicate rows",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: three native filterable tables",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: automatic calculation settings",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation.xlsx: no external workbook relationships",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: ZIP checksums",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: all XML parses",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 1 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 1 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 2 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 2 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 3 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 3 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 4 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 4 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 5 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 5 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 6 preserves every authored formula",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: sheet 6 contains no cached Excel error",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: current comparison and saved case log are distinguished",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: workspace metadata survives export",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: cached summary is the reconciled result",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: all Sales rows retained including invalid and duplicate rows",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: all Finance rows retained including invalid and duplicate rows",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: three native filterable tables",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: automatic calculation settings",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation.xlsx: no external workbook relationships",
+      "status": "PASS"
+    },
+    {
+      "name": "Sales: invoice_id input formatted as text",
+      "status": "PASS"
+    },
+    {
+      "name": "Sales: invoice_date input formatted as text",
+      "status": "PASS"
+    },
+    {
+      "name": "Sales: outlet_id input formatted as text",
+      "status": "PASS"
+    },
+    {
+      "name": "Finance: invoice_id input formatted as text",
+      "status": "PASS"
+    },
+    {
+      "name": "Finance: invoice_date input formatted as text",
+      "status": "PASS"
+    },
+    {
+      "name": "Finance: outlet_id input formatted as text",
+      "status": "PASS"
+    },
+    {
+      "name": "Finance: posting_date input formatted as text",
+      "status": "PASS"
+    },
+    {
+      "name": "Seed CSV: exact five string-column names and one root row",
+      "status": "PASS"
+    },
+    {
+      "name": "Seed CSV: valid empty state at r0",
+      "status": "PASS"
+    },
+    {
+      "name": "Complete input set: 56 scenario workbooks and two blank templates",
+      "status": "PASS"
+    }
+  ]
+}

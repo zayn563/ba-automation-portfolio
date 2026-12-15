@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.pyc
+*.inspect.ndjson
+.DS_Store
+Thumbs.db
+private-data/
+local-backups/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.mp4
+*.mov

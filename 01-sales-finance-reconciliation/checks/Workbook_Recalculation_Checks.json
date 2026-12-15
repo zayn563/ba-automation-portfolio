@@ -1,0 +1,35 @@
+{
+  "passed": 7,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Baseline_Reconciliation: native formulas reproduce counts and the signed amount bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation: guarded XLOOKUP amounts and differences agree with the fresh source run",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline_Reconciliation: source disposition counts balance; new workspace is retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Disposable source edit recalculates XLOOKUP, signed difference and bridge without changing Sales",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation: native formulas reproduce counts and the signed amount bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation: guarded XLOOKUP amounts and differences agree with the fresh source run",
+      "status": "PASS"
+    },
+    {
+      "name": "B_Corrected_Reconciliation: source disposition counts balance; new workspace is retained",
+      "status": "PASS"
+    }
+  ],
+  "engine": "Artifact Tool; native desktop Excel not available. Input edit was on a disposable in-memory copy."
+}

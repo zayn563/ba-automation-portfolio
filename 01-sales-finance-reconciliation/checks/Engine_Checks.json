@@ -1,0 +1,191 @@
+{
+  "passed": 46,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Scenario 01_equal_totals_hidden_errors",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 02_all_match",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 03_exact_duplicates",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 04_conflicting_sales_key",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 05_attribute_mismatch",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 06_late_posting",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 07_invalid_rows",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 08_missing_required_column",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 09_unmatched_each_source",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 10_invoice_date_mismatch",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 11_unsupported_documents",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 12_empty_sales",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 13_multiple_files",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 14_B_corrected",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 15_B_absent_from_both",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 16_B_absent_from_finance",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 17_B_invalid_finance_amount",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 18_B_conflicting_finance_key",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 19_B_discrepancy_returns",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 20_all_cases_corrected",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 21_unchanged_discrepancies",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 22_B_evidence_changes",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 23_B_equal_amount_but_late",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 24_same_ids_new_period",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 25_missing_ID_baseline",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 26_corrected_ID_L",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario 27_only_A_after_clear",
+      "status": "PASS"
+    },
+    {
+      "name": "Equal totals still produce three precise invoice findings",
+      "status": "PASS"
+    },
+    {
+      "name": "The same invoice in both sources is a match, never a cross-source duplicate",
+      "status": "PASS"
+    },
+    {
+      "name": "A bad Finance amount does not create a false not-found-in-Finance result",
+      "status": "PASS"
+    },
+    {
+      "name": "Conflicting Finance IDs are held instead of selecting or summing a match",
+      "status": "PASS"
+    },
+    {
+      "name": "Amount and attribute differences coexist on one case",
+      "status": "PASS"
+    },
+    {
+      "name": "Master assignment error is flagged even when both reports agree on the wrong branch",
+      "status": "PASS"
+    },
+    {
+      "name": "Invoice matching is case sensitive",
+      "status": "PASS"
+    },
+    {
+      "name": "A nonzero one-cent difference is an amount exception",
+      "status": "PASS"
+    },
+    {
+      "name": "Zero-value invoices are retained and match",
+      "status": "PASS"
+    },
+    {
+      "name": "Blank data rows retain physical source row numbering",
+      "status": "PASS"
+    },
+    {
+      "name": "Out-of-period candidate is reviewed rather than treated as absent",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid dates, reporting profile and missing source stop comparison",
+      "status": "PASS"
+    },
+    {
+      "name": "Untraceable source linkage blocks the whole comparison",
+      "status": "PASS"
+    },
+    {
+      "name": "Numeric invoice IDs need data review without being coerced into eligible matches or false missing cases",
+      "status": "PASS"
+    },
+    {
+      "name": "Foreign currency rows are quarantined and never added to raw PKR totals",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate headings reject the file instead of silently choosing a column",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser report explains the bridge and escapes source content",
+      "status": "PASS"
+    },
+    {
+      "name": "Repeated filenames retain separate upload references",
+      "status": "PASS"
+    },
+    {
+      "name": "A valid ID cannot collide with an internal missing-ID reference",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Simulated n8n items and file lineage; live n8n integration pending"
+}

@@ -1,0 +1,16 @@
+{
+  "workflow": "Reconciliation_Guided_Navigation_v2_1.json",
+  "checks_rerun": {
+    "Engine_Checks": 46,
+    "Tracking_Checks": 31,
+    "Workflow_Checks": 15,
+    "Saved_File_Checks": 222,
+    "Navigation_Checks": 16
+  },
+  "checks_passed": 330,
+  "failed": 0,
+  "retained_unchanged_workbook_recalculation_checks": 7,
+  "native_n8n_browser_test": "Pending on user laptop; local Chromium executable missing",
+  "schema_and_business_rules": "Unchanged",
+  "navigation": "Same working tab, latest-action guidance, snapshot labels"
+}

@@ -1,0 +1,67 @@
+{
+  "passed": 15,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "All nodes and literal references resolve; no credentials or static workflow data",
+      "status": "PASS"
+    },
+    {
+      "name": "Data Table reads use the supplied local table by name",
+      "status": "PASS"
+    },
+    {
+      "name": "Writes update only the matching root row and expected revision with AND conditions",
+      "status": "PASS"
+    },
+    {
+      "name": "No destructive data-table node or unseeded upsert/insert exists",
+      "status": "PASS"
+    },
+    {
+      "name": "Three entry points have separate responses and unique paths",
+      "status": "PASS"
+    },
+    {
+      "name": "Each completion has exactly one upstream trigger, avoiding form-trigger ambiguity",
+      "status": "PASS"
+    },
+    {
+      "name": "The manual review dropdown cannot manually resolve cases",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline end-to-end saves cases before returning the working Excel and report",
+      "status": "PASS"
+    },
+    {
+      "name": "Review flow persists owner and explanation and renders the updated case history",
+      "status": "PASS"
+    },
+    {
+      "name": "Stale form shows an error and does not change the stored row",
+      "status": "PASS"
+    },
+    {
+      "name": "Correction recheck confirms B resolved while retaining original evidence and C/D",
+      "status": "PASS"
+    },
+    {
+      "name": "A fresh GET reads the saved state without changing it",
+      "status": "PASS"
+    },
+    {
+      "name": "A conflicting global revision is not silently overwritten or falsely confirmed",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing, duplicate and malformed root rows fail instead of resetting evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "Log HTML and CSV escape user-supplied content",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Simulated Data Table get/update protocol; live n8n storage integration pending"
+}

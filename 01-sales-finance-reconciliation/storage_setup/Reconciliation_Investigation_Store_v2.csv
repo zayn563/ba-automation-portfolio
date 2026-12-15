@@ -1,0 +1,2 @@
+store_key,revision,payload,last_event,updated_at
+invoice_investigation_v2,r0,"{""schema_version"":2,""next_case"":1,""next_scope"":1,""scopes"":{},""cases"":{},""runs"":{},""applied_events"":{}}",seed,Not started

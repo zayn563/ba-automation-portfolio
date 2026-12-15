@@ -1,0 +1,58 @@
+{
+  "name": "Net invoice reconciliation (PKR)",
+  "version": "1.0",
+  "currency": "PKR",
+  "tolerance_minor": 0,
+  "max_files_per_source": 5,
+  "max_rows_per_source": 500,
+  "branches": [
+    "NORTH",
+    "SOUTH",
+    "EAST"
+  ],
+  "outlets": [
+    {
+      "outlet_id": "O01",
+      "branch_id": "NORTH",
+      "active": true,
+      "name": "Demo North Outlet 01"
+    },
+    {
+      "outlet_id": "O02",
+      "branch_id": "NORTH",
+      "active": true,
+      "name": "Demo North Outlet 02"
+    },
+    {
+      "outlet_id": "O03",
+      "branch_id": "SOUTH",
+      "active": true,
+      "name": "Demo South Outlet 03"
+    },
+    {
+      "outlet_id": "O04",
+      "branch_id": "EAST",
+      "active": true,
+      "name": "Demo East Outlet 04"
+    }
+  ],
+  "schemas": {
+    "Sales": [
+      "invoice_id",
+      "invoice_date",
+      "outlet_id",
+      "branch_id",
+      "currency",
+      "net_amount"
+    ],
+    "Finance": [
+      "invoice_id",
+      "invoice_date",
+      "outlet_id",
+      "branch_id",
+      "currency",
+      "net_amount",
+      "posting_date"
+    ]
+  }
+}

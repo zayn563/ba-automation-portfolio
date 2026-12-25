@@ -1,0 +1,16 @@
+{
+  "original_node_count": 29,
+  "published_node_count": 29,
+  "code_files": 17,
+  "changes": [
+    "Removed workflow ID, version ID, instance metadata and account tags.",
+    "Removed two credential bindings; users reconnect HubSpot Header Auth and Groq in n8n.",
+    "Cleared three Data Table selectors and cached account URLs; users select two fresh tables.",
+    "Disabled availableInMCP in the shared copy; workflow remains inactive and manually triggered.",
+    "Disabled the unused AI Agent output-parser requirement because no parser is connected. The existing Code validator remains connected.",
+    "Preserved all 29 node names, IDs, positions, code strings and connections. Synthetic demo record IDs and fixed policy date are retained and documented.",
+    "Trimmed trailing spaces from the copied HTML sample; visible content and XLSX bytes are unchanged."
+  ],
+  "all_code_strings_preserved": true,
+  "connections_preserved": true
+}

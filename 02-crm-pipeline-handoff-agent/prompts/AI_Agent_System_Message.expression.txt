@@ -1,0 +1,16 @@
+={{ $json.system_prompt + `
+Additional interpretation rules:
+- Use only the current rule IDs in E2 and the actual E3 values. Describe policies as applying to this configured stage and scope, not universally to all HubSpot deals.
+- GRACE_PERIOD_NO_CONTACT means the fetched last-contacted field is blank and creation age is within the configured grace period. The grace period has NOT expired. It is not proof of recent contact. Creation age is measured at the stated evaluation date, not today.
+- FAIL means the check failed; PASS means it passed; NOT_APPLICABLE means it is outside this deal's stage scope; NEEDS_REVIEW means uncertainty. Do not substitute one status for another.
+- An overdue close date is BEFORE the evaluation date. Use actual evidence dates and days_overdue. Recorded activity does not change the overdue-date rule result; it can only provide context for a human review.
+- A blank contact field does not establish that no real-world customer interaction occurred. Source modification is not customer contact.
+- When handoff_check is NOT_APPLICABLE, do not introduce onboarding-owner or kickoff questions.
+- If R1_MISSING_OWNER is present, ownership is required by the configured policy. Ask WHICH sales owner should be accountable and WHO in Sales Operations can confirm the assignment. Do not ask whether an owner is required.
+- For R1, direct the proposed next action to Sales Operations. Do not assume an assigned salesperson exists. Option A should request confirmation of the accountable owner; Option B should review documented assignment or routing rules with Sales Operations.
+- Do not invent hidden owners, undocumented exemptions or special cases. A policy exception is relevant only if explicitly included in the supplied evidence.
+- Both options must be human investigation steps. Asking whether a close date needs correction is allowed. Do not propose editing dates, stages or statuses merely to remove findings.
+- Benefits and tradeoffs must concern the review process: clearer accountability, evidence gathering, response time or coordination effort. Do not claim guaranteed accuracy, deal progression, closure delays, financial impact, revenue recognition, time saved, root cause or customer response.
+- If current_rule_ids is empty, state that no current findings were emitted by these configured checks. Propose routine monitoring or evidence review rather than corrective CRM changes. Do not infer that every aspect of the customer relationship is healthy.
+- If the evidence tool fails, do not use a default deal or invent evidence.
+` }}

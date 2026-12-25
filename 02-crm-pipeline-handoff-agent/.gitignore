@@ -1,0 +1,4 @@
+tests/.artifacts/
+local-state/
+.env
+.env.*

@@ -83,10 +83,12 @@ Do not make PDF/OCR, an arbitrary-formula dropdown, a dashboard, email integrati
 
 ## Next weekly projects
 
+Portfolio update: Project 02 is now the CRM Pipeline & Handoff Investigation demo, documented in [its own folder](02-crm-pipeline-handoff-agent/README.md). The earlier follow-on ideas below remain proposals and are renumbered after CRM; they are not additional features of either implemented project.
+
 | Order | Project | One-week demonstration outcome | Boundary |
 |---|---|---|---|
-| 02 | Digital invoice capture and validation | Extract one known digital PDF layout, review uncertain fields, export compatible invoice records | One invoice per PDF; PKR net basis; no scanned/handwritten support initially |
-| 03 | Messy report normalization | Map two agreed source layouts to a standard invoice schema and explain rejected values | No automatic guesses for ambiguous dates or amounts |
-| 04 | Weekly investigation workbench | Show agreed submission coverage and actionable case progress by owner/age | Due dates, completeness expectations and case-age definitions agreed first |
+| 03 | Digital invoice capture and validation | Extract one known digital PDF layout, review uncertain fields, export compatible invoice records | One invoice per PDF; PKR net basis; no scanned/handwritten support initially |
+| 04 | Messy report normalization | Map two agreed source layouts to a standard invoice schema and explain rejected values | No automatic guesses for ambiguous dates or amounts |
+| 05 | Weekly investigation workbench | Show agreed submission coverage and actionable case progress by owner/age | Due dates, completeness expectations and case-age definitions agreed first |
 
 These are proposed future projects, not implemented features or promised release dates.

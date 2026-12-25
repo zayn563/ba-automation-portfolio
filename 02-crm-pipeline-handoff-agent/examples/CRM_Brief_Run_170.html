@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy"
+ content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>CRM brief · Run 170</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#edf2f6;color:#203448;font:14px/1.45 Arial,sans-serif}
+main{max-width:1050px;margin:28px auto;background:white;padding:32px;border-top:6px solid #087f8c}
+header{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid #dbe3e9;padding-bottom:16px}
+h1{font-size:27px;margin:2px 0 5px;letter-spacing:-.6px}
+h2{font-size:17px;margin:23px 0 10px}
+p{margin:7px 0}
+.eyebrow{color:#087f8c;font-size:11px;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase}
+.meta{font-size:12px;color:#566b7c}
+.badge{display:inline-block;background:#fff2d9;color:#755118;padding:5px 9px;border-radius:5px;font-size:11px;font-weight:bold;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:19px 0}
+.stat{background:#f1f6f8;padding:13px 16px;border-radius:6px}
+.stat b{display:block;font-size:28px;color:#113c54}
+.stat span{font-size:12px;color:#566b7c}
+.decision{padding:12px 15px;border-left:3px solid #087f8c;background:#f4faf9}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{text-align:left;background:#163e53;color:white;padding:9px;font-size:12px}
+td{padding:11px 9px;vertical-align:top;border-bottom:1px solid #dbe3e9;font-size:12px;overflow-wrap:anywhere}
+td small{display:block;color:#607181;margin-top:4px}
+th:nth-child(1){width:20%}
+th:nth-child(2){width:29%}
+th:nth-child(3){width:18%}
+th:nth-child(4){width:33%}
+.note{font-size:11px;color:#607181}
+.focus{border:1px solid #dbe3e9;border-radius:6px;padding:13px 16px}
+.ai{margin-top:10px;padding-top:9px;border-top:1px solid #dbe3e9;font-size:12px}
+ul{padding-left:18px;margin:6px 0}
+.resolution{padding:10px 0;font-size:13px}
+footer{margin-top:22px;padding-top:12px;border-top:1px solid #dbe3e9;font-size:10px;color:#607181}
+@media(max-width:650px){
+  main{margin:0;padding:18px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  header{display:block}
+  table{table-layout:auto}
+  td,th{font-size:11px;padding:7px}
+}
+@media print{
+  @page{size:A4;margin:12mm}
+  body{background:white;font-size:11px}
+  main{margin:0;padding:0;max-width:none;border-top-width:4px}
+  h1{font-size:23px}
+  h2{margin-top:16px}
+  .stats{margin:13px 0;gap:8px}
+  .stat{padding:8px 12px}
+  .stat b{font-size:23px}
+  td{padding:8px;font-size:10px}
+  th{font-size:10px}
+  tr,.focus,.stats{break-inside:avoid}
+  thead{display:table-header-group}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <div class="eyebrow">Sales Operations · Synthetic demo</div>
+    <h1>CRM review brief</h1>
+    <div class="meta">
+      Data read: 25 Dec 2026, 17:27 · Asia/Karachi<br>
+      Evaluation: 2026-12-21 ·
+      FIXED_TEST_DATE · Run 170
+    </div>
+  </div>
+  <div><span class="badge">Human review required</span></div>
+</header>
+
+<div class="stats">
+
+  <div class="stat">
+    <b>18</b><span>Deals received</span>
+  </div>
+
+  <div class="stat">
+    <b>2</b><span>Deals flagged</span>
+  </div>
+
+  <div class="stat">
+    <b>2</b><span>Open findings</span>
+  </div>
+
+  <div class="stat">
+    <b>0</b><span>Review cases*</span>
+  </div>
+
+</div>
+
+<div class="decision">
+  <b>Decision needed</b>
+  <p>
+    Confirm accountable people and evidence-backed corrections for 2 open finding(s).
+    Continue monitoring after human follow-up.
+  </p>
+</div>
+
+<h2>Action queue</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Deal / status</th>
+      <th>Issue / evidence</th>
+      <th>Responsible team</th>
+      <th>Next human action</th>
+    </tr>
+  </thead>
+  <tbody>
+<tr>
+  <td>
+    <strong>DEMO-03 - Overdue</strong>
+    <small>Open</small>
+  </td>
+  <td>
+    <strong>Overdue close date</strong>
+    <small>Close 2026-12-15; 6 days overdue at evaluation.</small>
+  </td>
+  <td>Assigned sales owner</td>
+  <td>Confirm current deal status and the evidence-backed expected close date.</td>
+</tr>
+
+<tr>
+  <td>
+    <strong>DEMO-02 - Missing Owner</strong>
+    <small>Open</small>
+  </td>
+  <td>
+    <strong>Missing sales owner</strong>
+    <small>Sales-owner field is blank.</small>
+  </td>
+  <td>Sales Operations</td>
+  <td>Sales Operations to confirm the accountable owner and arrange assignment.</td>
+</tr>
+</tbody>
+</table>
+
+<p class="note">
+
+  Ordered by finding count, then days overdue;
+  this is not a business-risk score.
+</p>
+
+<h2>Resolution update</h2>
+<div class="resolution">
+  <b>0</b> newly cleared ·
+  <b>0</b> reopened ·
+  <b>2</b> remain clear ·
+  <b>0</b> require verification
+</div>
+
+<h2>Selected deal check</h2>
+<div class="focus">
+  <b>DEMO-16 - Missing Handoff</b>
+  <p>No corrective action is required under the configured checks. The recorded handoff passes; this does not establish completed onboarding delivery.</p>
+
+</div>
+
+<footer>
+  Demo policies: owner, close date, amount, recorded contact and
+  Closed Won handoff.
+  4 handoffs pass;
+  1 Closed Lost deals skipped.
+  *Review cases combine data-review deals and unresolved history
+  cases and may overlap.
+  Current values are evaluated against the stated date;
+  this is not a historical reconstruction.
+  CRM acceptance is not proof of authorized sign-off or delivery.
+  No CRM updates or notifications are sent.
+  Detailed evidence remains in workflow outputs and saved tracking state.
+</footer>
+</main>
+</body>
+</html>

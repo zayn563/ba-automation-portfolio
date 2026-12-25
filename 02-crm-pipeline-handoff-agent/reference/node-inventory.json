@@ -1,0 +1,176 @@
+[
+  {
+    "node": "When clicking \u2018Execute workflow\u2019",
+    "type": "n8n-nodes-base.manualTrigger",
+    "type_version": 1,
+    "source_file": null
+  },
+  {
+    "node": "Read HubSpot Deals",
+    "type": "n8n-nodes-base.httpRequest",
+    "type_version": 4.5,
+    "source_file": null
+  },
+  {
+    "node": "Normalize CRM Deals",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Normalize_CRM_Deals.js"
+  },
+  {
+    "node": "Check Owner and Close Date",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Check_Owner_And_Close_Date.js"
+  },
+  {
+    "node": "Build Async Investigation Brief",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Build_Async_Investigation_Brief.js"
+  },
+  {
+    "node": "Export Investigation Brief",
+    "type": "n8n-nodes-base.convertToFile",
+    "type_version": 1.2,
+    "source_file": null
+  },
+  {
+    "node": "Check Required Amount",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Check_Required_Amount.js"
+  },
+  {
+    "node": "Check Stale Customer Activity",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Check_Stale_Customer_Activity.js"
+  },
+  {
+    "node": "Check Closed Won Handoff",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Check_Closed_Won_Handoff.js"
+  },
+  {
+    "node": "Diagnose CRM Pipeline",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Diagnose_CRM_Pipeline.js"
+  },
+  {
+    "node": "Start CRM Read",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Start_CRM_Read.js"
+  },
+  {
+    "node": "Capture CRM Snapshot",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Capture_CRM_Snapshot.js"
+  },
+  {
+    "node": "Load CRM Tracking State",
+    "type": "n8n-nodes-base.dataTable",
+    "type_version": 1.1,
+    "source_file": null
+  },
+  {
+    "node": "Compare CRM Snapshots",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Compare_CRM_Snapshots.js"
+  },
+  {
+    "node": "Save CRM Resolution History",
+    "type": "n8n-nodes-base.dataTable",
+    "type_version": 1.1,
+    "source_file": null
+  },
+  {
+    "node": "Save CRM Tracking State",
+    "type": "n8n-nodes-base.dataTable",
+    "type_version": 1.1,
+    "source_file": null
+  },
+  {
+    "node": "Prepare Resolution Output",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Prepare_Resolution_Output.js"
+  },
+  {
+    "node": "Existing resolution export",
+    "type": "n8n-nodes-base.convertToFile",
+    "type_version": 1.2,
+    "source_file": null
+  },
+  {
+    "node": "Prepare AI Investigation",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Prepare_AI_Investigation.js"
+  },
+  {
+    "node": "AI Agent",
+    "type": "@n8n/n8n-nodes-langchain.agent",
+    "type_version": 3.1,
+    "source_file": null
+  },
+  {
+    "node": "Groq Chat Model",
+    "type": "@n8n/n8n-nodes-langchain.lmChatGroq",
+    "type_version": 1,
+    "source_file": null
+  },
+  {
+    "node": "read_crm_evidence",
+    "type": "@n8n/n8n-nodes-langchain.toolCode",
+    "type_version": 1.3,
+    "source_file": "code_reference/Read_CRM_Evidence_Tool.js"
+  },
+  {
+    "node": "Validate AI Investigation",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Validate_AI_Investigation.js"
+  },
+  {
+    "node": "Export AI Investigation",
+    "type": "n8n-nodes-base.convertToFile",
+    "type_version": 1.2,
+    "source_file": null
+  },
+  {
+    "node": "Build Business Reports",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Build_Business_Reports.js"
+  },
+  {
+    "node": "Export HTML Brief",
+    "type": "n8n-nodes-base.convertToFile",
+    "type_version": 1.2,
+    "source_file": null
+  },
+  {
+    "node": "Prepare Excel Action Rows",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Prepare_Excel_Action_Rows.js"
+  },
+  {
+    "node": "Export Excel Action List",
+    "type": "n8n-nodes-base.convertToFile",
+    "type_version": 1.2,
+    "source_file": null
+  },
+  {
+    "node": "Format Excel Workbook",
+    "type": "n8n-nodes-base.code",
+    "type_version": 2,
+    "source_file": "code_reference/Format_Excel_Workbook.js"
+  }
+]

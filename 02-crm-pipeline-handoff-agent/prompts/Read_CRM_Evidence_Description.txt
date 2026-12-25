@@ -1,0 +1,11 @@
+Read the selected demo deal's evidence from this workflow execution.
+
+Call this tool before answering an investigation question.
+
+Input must be only the selected deal ID as a plain string, for example 383876123334.
+
+Returns current rule findings, relevant CRM field evidence, evaluation context and resolution history.
+
+Reads the already captured snapshot without making another HubSpot request.
+
+Cannot update CRM, send messages or retrieve another deal.

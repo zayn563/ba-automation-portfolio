@@ -1,0 +1,29 @@
+{
+  "limit": 200,
+  "filterGroups": [
+    {
+      "filters": [
+        {
+          "propertyName": "pipeline",
+          "operator": "EQ",
+          "value": "default"
+        }
+      ]
+    }
+  ],
+  "properties": [
+    "dealname",
+    "dealstage",
+    "pipeline",
+    "amount",
+    "closedate",
+    "hubspot_owner_id",
+    "createdate",
+    "hs_lastmodifieddate",
+    "notes_last_contacted",
+    "onboarding_owner_email",
+    "onboarding_kickoff_date",
+    "onboarding_handoff_summary",
+    "onboarding_handoff_status"
+  ]
+}

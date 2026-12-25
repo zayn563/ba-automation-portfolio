@@ -1,0 +1,47 @@
+{
+  "scope": "offline mocked-service checks; no live n8n/HubSpot/Groq import or API call",
+  "node": "v24.24.0",
+  "total_named_checks": 104,
+  "suites": [
+    {
+      "suite": "workflow_tests.mjs",
+      "named_checks": 8,
+      "status": "passed"
+    },
+    {
+      "suite": "rule_boundary_tests.mjs",
+      "named_checks": 12,
+      "status": "passed"
+    },
+    {
+      "suite": "resolution_tests.mjs",
+      "named_checks": 21,
+      "status": "passed"
+    },
+    {
+      "suite": "ai_validation_tests.mjs",
+      "named_checks": 28,
+      "status": "passed"
+    },
+    {
+      "suite": "report_tests.mjs",
+      "named_checks": 13,
+      "status": "passed"
+    },
+    {
+      "suite": "excel_tests.mjs",
+      "named_checks": 8,
+      "status": "passed"
+    },
+    {
+      "suite": "pipeline_tests.mjs",
+      "named_checks": 8,
+      "status": "passed"
+    },
+    {
+      "suite": "workbook_checks.py",
+      "named_checks": 6,
+      "status": "passed"
+    }
+  ]
+}

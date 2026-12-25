@@ -1,0 +1,9 @@
+{
+  "name": "crm-pipeline-handoff-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node tests/run-all.mjs"},
+  "engines": {"node": ">=22"},
+  "description": "Dependency-free portable checks for the exported n8n CRM workflow"
+}

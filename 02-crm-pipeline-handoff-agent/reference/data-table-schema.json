@@ -1,0 +1,10 @@
+{
+  "description": "Create empty tables in n8n; this is schema documentation, not an exported used-state database.",
+  "tables": [
+    {"suggested_name": "CRM_Tracking_State_Portfolio", "columns": {"tracker_id": "String", "payload_json": "String"}, "nodes": ["Load CRM Tracking State", "Save CRM Tracking State"]},
+    {"suggested_name": "CRM_Resolution_History_Portfolio", "columns": {"run_id": "String", "report_json": "String", "resolution_markdown": "String"}, "nodes": ["Save CRM Resolution History"]}
+  ],
+  "tracker_id": "CRM_WEEK1_V1",
+  "load_always_output_data": true,
+  "first_run": "Creates a new baseline from current findings; original history is not restored."
+}

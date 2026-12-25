@@ -1,5 +1,7 @@
 # Publish this portfolio
 
+**Project 02 update:** the portfolio repository already exists. Use [the CRM update guide](publishing/crm-pipeline-handoff-agent/GITHUB_WINDOWS_STEPS.md) to add a project through a branch and pull request. The original initial-publication instructions below describe Project 01's earlier packaging stage; do not repeat repository creation for the CRM update.
+
 The intended public repository is **zayn563/ba-automation-portfolio**. The user has authorized preparing and publishing this completed project. This workspace has no GitHub authentication, so no remote repository, push, release or LinkedIn post has been performed here.
 
 Follow these in order:

@@ -987,8 +987,8 @@
     },
     {
       "path": "03-lahore-food-pricing-audit/docs/TEST_RESULTS.md",
-      "bytes": 904,
-      "sha256": "10de135a9668e819b32b099c08fb35798b83986c4cdb4c5240d3a003bc1460ad"
+      "bytes": 890,
+      "sha256": "6932f14bf452a075a7a4e27f29f2e424ef9b58ce95bc158764e3a6006933fae9"
     },
     {
       "path": "03-lahore-food-pricing-audit/examples/basket_items.csv",
@@ -1032,8 +1032,8 @@
     },
     {
       "path": "03-lahore-food-pricing-audit/media/README.md",
-      "bytes": 211,
-      "sha256": "e170c76c0963168f9c601cc20f8a51fe6202b643356e5b7034e91dd9d3e1c3e7"
+      "bytes": 168,
+      "sha256": "6a511dd20d6351c646111a7d3dfed354098db9570bd672022052093c56d98844"
     },
     {
       "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/.platform",

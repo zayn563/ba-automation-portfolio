@@ -5,8 +5,8 @@
 | Price rules, SQL and report files | 19 automated tests with made-up prices, PostgreSQL 16 | Passed 28 Dec 2026 |
 | Basket and combo matching | Run on the author's database | 20 of 20 and 19 of 19 matched |
 | Rows in the report | Same run | 410 current rows; history not double counted |
-| Report opens, refreshes and filters | Power BI Desktop | Seen working by the author in the build before this one |
-| Price shown on each brand card | Power BI Desktop | Pending: added in the published build |
+| Report opens, refreshes and filters | Power BI Desktop | Seen working by the author, 28 Dec 2026 |
+| Price shown on each brand card | Power BI Desktop | Seen working by the author, 28 Dec 2026 |
 | Full setup on a new computer | Following SETUP.md | Pending |
 
 ## Run the tests

@@ -6,6 +6,11 @@
       "sha256": "9e288b379b6554b89e59c124a60bbf4dd0e36feaf8a20844035267994312b15a"
     },
     {
+      "path": ".github/workflows/food-pricing-checks.yml",
+      "bytes": 1063,
+      "sha256": "349d39295fcbc31c3aac770e723a7db8092fd4a9f47532554343ae46402dbaaf"
+    },
+    {
       "path": ".github/workflows/reconciliation-checks.yml",
       "bytes": 1061,
       "sha256": "162605a5881a7d6377d25e8a1d91f021db5e8225779dcd0788f6bad79160c4cc"
@@ -921,6 +926,926 @@
       "sha256": "9f5a368205894c0991c2db3e645e46722162c7af07ae39207158cea84afb287e"
     },
     {
+      "path": "03-lahore-food-pricing-audit/.gitignore",
+      "bytes": 56,
+      "sha256": "74e3d44303d4b793ffe1994edea57b018dea723371694c6009268990a86d32df"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/README.md",
+      "bytes": 4235,
+      "sha256": "8d488a33619667791808be393adf368934faf98cd5e7a8b7243a668e9989bcfd"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/collectors/collect_menus.py",
+      "bytes": 11870,
+      "sha256": "8a7eb1c0ca78834a5b29aff63b9be31c208e168a5d435f00ca14a88993547e0f"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/collectors/collect_remaining_brands.py",
+      "bytes": 12280,
+      "sha256": "1b25001bbbf1f739d1945d08af834064c058bceb2b97d64bf2413040112b438a"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/collectors/load_data.py",
+      "bytes": 2533,
+      "sha256": "236d9674c6265e06402066d55669b57c7b313ff2c0bf164726e189800dda1fec"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/collectors/requirements.txt",
+      "bytes": 44,
+      "sha256": "ddaff133ba359495625f1b36384d26f2d00c198b5b3552acaa5f0e40c68cd549"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/data/basket_map.csv",
+      "bytes": 1165,
+      "sha256": "e1cb930b76beb8fee94fccdd6e861e91cb6c1af7dacd2994195e6d9470046516"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/data/deal_map.csv",
+      "bytes": 1787,
+      "sha256": "3ca762dc387b8c9fe6a7c2f42691beb641e7a5458ca541506c6da6362cafd853"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/data/offer_evidence.csv",
+      "bytes": 1625,
+      "sha256": "0e9e4c10876ee8e3eb341a9917376b3b83959d50e74d3438a1004a3e7f8cba94"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/data/tax_rules.csv",
+      "bytes": 444,
+      "sha256": "d29d1853479245e9fe2e36c3b27d76299994e0b71a01e6d0631fcc486639ff74"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/docs/DEMO_SCRIPT.md",
+      "bytes": 704,
+      "sha256": "db7c2849770a1575fbfd8d5a625c4f3bf598b2547af5cb57f65129752c1e121b"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/docs/SETUP.md",
+      "bytes": 1878,
+      "sha256": "3ddee5bb67b6a5e1880cc8da61b6f099c26f56e70b3a23ca42ebe0d37fc7ab90"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/docs/TEST_RESULTS.md",
+      "bytes": 904,
+      "sha256": "10de135a9668e819b32b099c08fb35798b83986c4cdb4c5240d3a003bc1460ad"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/examples/basket_items.csv",
+      "bytes": 1107,
+      "sha256": "57035ec99d50d6beda69529bd2db3d00c7d1d6eedbf7af98d734a01fcaa84d2e"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/examples/basket_totals.csv",
+      "bytes": 115,
+      "sha256": "7ee5dc2df8fd6caf2b8e348460fab772411caa663c700e27ba4b6ab969421bfb"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/examples/brand_summary.csv",
+      "bytes": 458,
+      "sha256": "b1a7b794205ff979be8158ef578f7a31cf7e3eec7f1d463a310523e121ce4c53"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/examples/combo_savings.csv",
+      "bytes": 2434,
+      "sha256": "f2fb13c928b395e548a4ada15546123a36355a9d5c7cd1fee4f2c4749d783b8f"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/load_reference_data.py",
+      "bytes": 1252,
+      "sha256": "239127487ba7971e619510d63c0ce7f695c3b2ae10d661a13f2088c28fa1cc60"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/media/01-executive-summary.png",
+      "bytes": 69988,
+      "sha256": "2c29a7e603d0d3fffbbba00e969581f6128708f2b14d83868dee64dccf2f028d"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/media/02-basket-and-deals.png",
+      "bytes": 82700,
+      "sha256": "a9dafba7812147c7db3d8df70b9927fb2e72f70a94f168c7c96b15a7255d6e6e"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/media/03-data-audit.png",
+      "bytes": 74968,
+      "sha256": "7198852d86bc54a76049ba3d8b728a581270f65d1afde6cac9c497a1de5200f5"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/media/README.md",
+      "bytes": 211,
+      "sha256": "e170c76c0963168f9c601cc20f8a51fe6202b643356e5b7034e91dd9d3e1c3e7"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/.platform",
+      "bytes": 313,
+      "sha256": "470a88510838fd12b22518d957e2bcf2631544099f116d965ec0262bb6acd106"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/StaticResources/RegisteredResources/Lahore_Food_Pricing_Dark013434967206224502.json",
+      "bytes": 8457,
+      "sha256": "ebec3db838e6e977f60f60664c0ad6bad284d59e6fb113fcab9b9f32795d3acb"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/StaticResources/SharedResources/BaseThemes/CY24SU10.json",
+      "bytes": 14168,
+      "sha256": "86e09752c851cbdfcc7d17ccb7417771037d9508e31ae1a91379cd69b1bc9256"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition.pbir",
+      "bytes": 253,
+      "sha256": "b849f819817b0b612a837b6294d326997f13c100e8a5fa8ede15b081e811644a"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/page.json",
+      "bytes": 5526,
+      "sha256": "0a216deb82a37689c2bd750223a8e683e06de8834a59ab8c74607c413f19a224"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/010516c5c0604a9c88f6/visual.json",
+      "bytes": 6571,
+      "sha256": "a114ed83a49c8c2438867de43ac3790bb0c68f4ca863c5260a82ad4dd57adfe7"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/010516c5c0604a9c88ff/visual.json",
+      "bytes": 2774,
+      "sha256": "b112cfe6ef2649c31ea7f77e5cdfed9df161725140a09a0bebf55408a8828b3a"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/08af162438a1449d93de/visual.json",
+      "bytes": 6593,
+      "sha256": "f912b39ef89be2dcdb3d49d930b16faa89786031c2644f02ce85bb4924c38a3a"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/08af162438a1449d93df/visual.json",
+      "bytes": 2774,
+      "sha256": "2359f1935eae6f9108ee641c95862aa6db10bb058acbbf076d05316bf7a227e8"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/2849eb8cbfc442d0a935/visual.json",
+      "bytes": 14992,
+      "sha256": "3d0c449001a6813da80e3e35d4d0a452e2eb8793e7e694bbc81d897035847c11"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/414a9e79ec44434dbb58/visual.json",
+      "bytes": 8589,
+      "sha256": "35aa43c059135729f7bf63dfbf3f334343ade6620f3828041105dea98cca5915"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/5c9e3b05505b4b8195e4/visual.json",
+      "bytes": 3741,
+      "sha256": "16a486312930b169c43c6d40c13fe80520e37603bd9786a89d19ceda39c2a3dc"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/a686ed2e0a844c34be31/visual.json",
+      "bytes": 2366,
+      "sha256": "83a84b6f8843817ec641a95aa27b6ac2b9de90fe7a67859296ddef3646ef29dc"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/c1000000000000000001/visual.json",
+      "bytes": 5518,
+      "sha256": "a77d7abb6d005da93c2cea6049af0d30166dec1a1f598f7a50283b915a7acbf5"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/c1000000000000000002/visual.json",
+      "bytes": 5726,
+      "sha256": "c21ba59f377a690cec83dc938515b409ad9d9f3bbcea442c1ada1d8480eae0bf"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/cd8d707b5c9d4fd28591/visual.json",
+      "bytes": 6581,
+      "sha256": "009f0b54cef794f66f7e016c38a54430c8f500a7177ca043d80a39c67ed9485e"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/cd8d707b5c9d4fd2859f/visual.json",
+      "bytes": 2773,
+      "sha256": "67d458c7ed97dc90acdeec35d917c38b973d5ed07ca025c88caaa83862317f30"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/e0de4a3cd9b94c96bccf/visual.json",
+      "bytes": 12238,
+      "sha256": "64d16110e98bbcd05857dc140744e53c9ab648af766aecfae6937df5fd98f9c5"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/e81bc7783045460eba0d/visual.json",
+      "bytes": 8572,
+      "sha256": "4566a80f51aee80090fc8d0d72d9bff951811bc30ced569ca6e76fa2f82b0d1f"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/ec6d7546ff8c453489da/visual.json",
+      "bytes": 4896,
+      "sha256": "0974a31c78c9aad9a7654ec5ed2d533e9533c275084ec209085db85c7c0ff3fa"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/ec6d7546ff8c453489h0/visual.json",
+      "bytes": 1968,
+      "sha256": "d475d3c992c666e2898ea9b0be46113ed72c751ca584fc7e3aaea864b51e966a"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/ec6d7546ff8c453489n1/visual.json",
+      "bytes": 5512,
+      "sha256": "42aca10e1ba7d6c5532e8bcdfc5a131e84514848e450b9216098757327ce3efb"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/ec6d7546ff8c453489n2/visual.json",
+      "bytes": 5511,
+      "sha256": "ca33f56a4cf1717c95f3e7dc12ff8456b81912569bab288f420e00356133e172"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/ec6d7546ff8c453489n3/visual.json",
+      "bytes": 5510,
+      "sha256": "c6581cf5ac4f6704f3047e619be24dd542c06e007630d08f7d0ea41de4ea7fc4"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/ec6d7546ff8c453489n4/visual.json",
+      "bytes": 5508,
+      "sha256": "58944b1b409d0e199dbef323fe85d8867d8cfc77faec5547184170d311d7eb03"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/ec6d7546ff8c453489n5/visual.json",
+      "bytes": 5512,
+      "sha256": "8df2ec75a6865d0fc05b7a362966319c295bdc6be409f5adecb49d8047ad0acf"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/f82d0f9b6dd6453dbaa0/visual.json",
+      "bytes": 6560,
+      "sha256": "d1e3bef85ca1f20dbce37525b7d28d18729138aa6e9b70ea514ea43f1a7b9e21"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR01/visuals/f82d0f9b6dd6453dbaaf/visual.json",
+      "bytes": 2774,
+      "sha256": "c51fc03abeb67c70b76fc57eaf1ddb2e5b39d61a1a7ba58c15cd9b0f62b5152e"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/page.json",
+      "bytes": 5522,
+      "sha256": "e3c24987789de01242aaeeeececcb6b8914b1ecbacff3dac882e1f7a926e6fd8"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/07de157e818b452ca202/visual.json",
+      "bytes": 8589,
+      "sha256": "0c96c669883e154110b51286790a97819230759d72c9b4cd0e7d5161123e3116"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/567564f1aa484817888d/visual.json",
+      "bytes": 10246,
+      "sha256": "63c38fb974c843dae4923face7c65dc4751cdc038248221ca788e524a5661616"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/624544de14854e12b06f/visual.json",
+      "bytes": 8572,
+      "sha256": "1a00f997f84151e1a57118da92c2789a118f9dc184252afe2b4732610ae1a45a"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/75e6e29ee7364a3a9ab7/visual.json",
+      "bytes": 18120,
+      "sha256": "b0bac4e94570d6389a9e3abc88406c2f20d3a1f08796639f18b50b2216ef28d1"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/9244dc1f48504692afb2/visual.json",
+      "bytes": 5514,
+      "sha256": "ce74d1e7c65d81446b06e03bcc88be674a6d614e959539a70ac60e4ab9aa3d7b"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/9244dc1f48504692afh0/visual.json",
+      "bytes": 1968,
+      "sha256": "bc84b69eabcf7e0f42988ef3456c3f88580e05e3dd3dde8298a47bcb13d55391"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/9244dc1f48504692afn1/visual.json",
+      "bytes": 5512,
+      "sha256": "16dc6478c0af0a152f6a07b92624a50330bb1001f840646ca3ef1785dd6841d0"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/9244dc1f48504692afn2/visual.json",
+      "bytes": 4893,
+      "sha256": "6d7aa0e725031b08f485be92aef473befe903b25f847b14e3cf8b0706fba4695"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/9244dc1f48504692afn3/visual.json",
+      "bytes": 5510,
+      "sha256": "2946e84af29cafca69d22ba1df910bcd9dd33d00d6b7dc1bad230042007700c1"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/9244dc1f48504692afn4/visual.json",
+      "bytes": 5508,
+      "sha256": "45dd36024d6ead55030d9ba54b3a60bacfb02971ed17ee8e3b4e22fb1b9a76a2"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/9244dc1f48504692afn5/visual.json",
+      "bytes": 5512,
+      "sha256": "66f03412b0a0a3cc15ef980ff03be10ce063c3f665830853cb858160c472a6fb"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/b7937a84ee844ee896bc/visual.json",
+      "bytes": 16561,
+      "sha256": "50f1ff3f9f9c4429fa95700ae888ef34ba8b877b3d4168f0abd1e3bcea461c06"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/bdeb437544224dc2aa2b/visual.json",
+      "bytes": 8409,
+      "sha256": "a2cd66514d00aa2e1ea55fe48e9b793f718aa5746a4e0a257978f6c5c444e856"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/c2000000000000000001/visual.json",
+      "bytes": 5518,
+      "sha256": "b89ea327274e14b49f2f3e5d6c099ae1715915b29450fee30d051798a3caba37"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/c439594256c54880aea8/visual.json",
+      "bytes": 2366,
+      "sha256": "89e1383327cb7c9d214afa5ef5fd49a7a070a6f01008e4a21c6eeee020ab6b33"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR02/visuals/dbbf2edb7fa040779afe/visual.json",
+      "bytes": 2933,
+      "sha256": "700adecb4f60c5c1e143f759188e314e5ee21efe4e2549c66644debb57303e33"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/page.json",
+      "bytes": 5519,
+      "sha256": "12f7874bd836988f75a7006f5a11692e4c7dc6228ecc25f6bb0adbc26f5354e4"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/25ba396dba2f4ab686c4/visual.json",
+      "bytes": 5514,
+      "sha256": "4d772dcdb86d3d4861919f190eea63d03357a48bd62a9494ef8dc553d3243dfb"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/25ba396dba2f4ab686h0/visual.json",
+      "bytes": 1968,
+      "sha256": "fbaf8b455fd442fbad7d5b98bce0f02f4c20d59d378664199c723f32777bb686"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/25ba396dba2f4ab686n1/visual.json",
+      "bytes": 5512,
+      "sha256": "506fa0ccfcfd56e5a72bb9100a28c931426f68168014ecad604ce6a537461380"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/25ba396dba2f4ab686n2/visual.json",
+      "bytes": 5511,
+      "sha256": "cadaf09ca782699471b89c42b55cc86c555b365bc43b077ec84c56dcabb8c4b6"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/25ba396dba2f4ab686n3/visual.json",
+      "bytes": 5510,
+      "sha256": "dffa08b45cbd8dd88fb1a5329a8f2b6181d876e7bd0738d2e75ee7ec518406f8"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/25ba396dba2f4ab686n4/visual.json",
+      "bytes": 4890,
+      "sha256": "db087742a665f8c575041f21458f74efcf5b13e5c2f25b747dc5b2b99d63f9aa"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/25ba396dba2f4ab686n5/visual.json",
+      "bytes": 5512,
+      "sha256": "ca6acebd30df30a103ecd3bfc97fc04322455a5cd149700e5b3513e29a3ae5c1"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/3b651830c0834ee1b47c/visual.json",
+      "bytes": 11829,
+      "sha256": "3599c94ec3303bb1b0232ab99f1430c11f9758d1be0aa33b6518529bd7827e17"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/7ffe66cebfa34934abae/visual.json",
+      "bytes": 6450,
+      "sha256": "6e703cfa2b5142c7a23678eadafcc3679baa5b857394c16391ef9cdcd94417d0"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/7ffe66cebfa34934abaf/visual.json",
+      "bytes": 2774,
+      "sha256": "48fabf79323581039f762e8e730c61830eb8df9cad732775ec8a8c04b98b5e7e"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/b18bbaa6ef154606bd82/visual.json",
+      "bytes": 6431,
+      "sha256": "648bcdc51d7dd5db954276e051b6cf2eae9b39c144122b6ceac98104c6c82df2"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/b18bbaa6ef154606bd8f/visual.json",
+      "bytes": 2774,
+      "sha256": "b525ada9aaef004ae8d0721909cd77fbb7ff78c39dd98c7f4b1cf37366d6e22a"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/b1e1e66157b6431b8015/visual.json",
+      "bytes": 2370,
+      "sha256": "564100dad1ace8d4aaebbc4ed6a6fe5d2c52bbf697643b4e4b258ac6c0f6e1c1"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/b73e1f0c0acd485ba058/visual.json",
+      "bytes": 6454,
+      "sha256": "9127cb90ed633523c8a61799d73ddd7eb4f7cecc4f0bfbccffb14e536bf305ac"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/b73e1f0c0acd485ba05f/visual.json",
+      "bytes": 2773,
+      "sha256": "4c313d83d5a93a7288c8edf7e1471c75364d241d8fb469efd2c3573bca2acab7"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/bdd0aa4635944586ace2/visual.json",
+      "bytes": 19502,
+      "sha256": "4608819f38b98fba0ed2ee3b1b394e38b34a53f8ece4d70ae799f533da63fefd"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/c3000000000000000001/visual.json",
+      "bytes": 8572,
+      "sha256": "50bdfba97c068c4918ff20392f19e3ec2c8f83189dc1b8eaeb3436bbec2db42c"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/c3000000000000000003/visual.json",
+      "bytes": 5518,
+      "sha256": "8565ac068c89372050942d4c5da06bea27411b1130ca53f514545b384082daa0"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/de132387a39b447b959a/visual.json",
+      "bytes": 17156,
+      "sha256": "b7a53eb7e98c10a0eeaa2ead2834d70e994c4eecac0161e3ada0f2542f0035c3"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/f9744d55b9d548dabd6d/visual.json",
+      "bytes": 6436,
+      "sha256": "ba0ddabd8113c80cd40de328eb2f6acc03e9056d7608241e5d0bf6d9f34714c1"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR03/visuals/f9744d55b9d548dabd6f/visual.json",
+      "bytes": 2774,
+      "sha256": "5369c589310927e5bb7fc36fe9c0060708b5929ea5f4593c82eb19518c2eec99"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/page.json",
+      "bytes": 5522,
+      "sha256": "d90fc2b75127eeea3b9d33d82c2226227955769b4fd96e8a7baa38cfbb64b758"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/02c8c8065f404c03a758/visual.json",
+      "bytes": 2315,
+      "sha256": "cfb097b230e2d472200a03a1ceb3bff28b750ed13419016fbe4d1ac6720ddc08"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/10cc0f1a70934c0e9270/visual.json",
+      "bytes": 4312,
+      "sha256": "242cb77b826df5e2dcb4acc087722c345b475231ca3ace0b1d073dbdc0671614"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/539132fdda0c43918aac/visual.json",
+      "bytes": 4268,
+      "sha256": "a4d67195112d1abb81426cfcf52b54cd8a09ca5d4afae43c5d85674ec8876b15"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/920c53a6d3dc49dab252/visual.json",
+      "bytes": 4310,
+      "sha256": "42941575c30d86c8da3c1f055698b4a5c24760d8212c431aeeefb52c52d45e29"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/c4000000000000000001/visual.json",
+      "bytes": 8572,
+      "sha256": "12cf677d476a53b43a4d085e12cd9ad1a2e70bbaeadb6f08b8ab710cea3b9490"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/c4000000000000000002/visual.json",
+      "bytes": 4039,
+      "sha256": "b0b37b3bdb5dfb24fbdc73c80cf182f6644537a7c899d8f711772458136c63ab"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/c4000000000000000003/visual.json",
+      "bytes": 5518,
+      "sha256": "26ef8cc56b89ba914ac0bc38f7e8ce3e08c1daa13bfc6bb6b09bb08971bf7c82"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/c8280a6309fa4450b9c1/visual.json",
+      "bytes": 5514,
+      "sha256": "211310f6caa6e55a5ce300b38dc1127f4775efe5ff6a9d390a671d823897ec13"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/c8280a6309fa4450b9h0/visual.json",
+      "bytes": 1968,
+      "sha256": "f32116451bbaa0852243fb45e28d15ce7a193629cc3433f4efdac535dff6a28c"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/c8280a6309fa4450b9n1/visual.json",
+      "bytes": 5512,
+      "sha256": "2dffb1582b0dcbb55e5cffb021c86410fcdb2d2982299792a27eee3767c49904"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/c8280a6309fa4450b9n2/visual.json",
+      "bytes": 5511,
+      "sha256": "a16779d04a0f40cbdf8cc4c4814575da922bd813c1336b91652b6736d20faa2b"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/c8280a6309fa4450b9n3/visual.json",
+      "bytes": 5510,
+      "sha256": "5adb08fed7e9b7f629dd00d84c3236f960f8a765e13124aa4605fa383d466160"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/c8280a6309fa4450b9n4/visual.json",
+      "bytes": 5508,
+      "sha256": "cb12b46d8c6627ba0e6baa7e8f8180aeb96b8256161e69305a9d06731531f0c9"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/c8280a6309fa4450b9n5/visual.json",
+      "bytes": 4894,
+      "sha256": "cdf19dba4fcaedd9c2e082ad554c725edb1f1062441db35df4dd66eee30dfc73"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR04/visuals/e7b62562a67043938638/visual.json",
+      "bytes": 4276,
+      "sha256": "8ba0187a3dc2370e758b7671c03bccd665efa235a784f3b0a56080227c0b57ad"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/page.json",
+      "bytes": 5521,
+      "sha256": "10dc5cd03c6949e86f0295f337746bf58a221b91389085c40dd79038499fe599"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000001/visual.json",
+      "bytes": 2318,
+      "sha256": "12e6b3a67db624d1b4998f51909fb422de48fed19b98afb56fed551c87acd1ff"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000002/visual.json",
+      "bytes": 5514,
+      "sha256": "672fc01ad44f7e3021c92d5c33dd720e896566d08e4fcbe087c2d592a6f0bdd2"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000003/visual.json",
+      "bytes": 8572,
+      "sha256": "075abaadc6abb8c42bbdbb9c39d8fb408ad3de7b048cb6123b72c59c7cc6abf4"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000004/visual.json",
+      "bytes": 5518,
+      "sha256": "47134c3538c6a298e25ebdaf94b0d007d929d00cdddc5080fc1416b26f064b13"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000005/visual.json",
+      "bytes": 8589,
+      "sha256": "0a908b6fa31d72777519ab1b706dcf9499dd89f2635a32220b9fafdc53da091b"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000010/visual.json",
+      "bytes": 6538,
+      "sha256": "15130b97dfe313b4df991d0288a456e63b2bc3b04dfe25849fffdc50043a407b"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d500000000000000001f/visual.json",
+      "bytes": 2773,
+      "sha256": "685248e8e2cb54c6304d4eddbf09f90ed7a86473f614562e5e427317ae9ffa76"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000020/visual.json",
+      "bytes": 6582,
+      "sha256": "f6e67f3ef2950ac3063f03e9aff3b8c2c0e6e3d0b4c8f084a39106adc6a63ab4"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d500000000000000002f/visual.json",
+      "bytes": 2774,
+      "sha256": "a523c78205afe23747caff66a524a0023f26871ef21c5c96ee6331defd6fc227"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000030/visual.json",
+      "bytes": 6452,
+      "sha256": "28818fbcdd53c7a55d23ce4993046440f2df0458364ffcc57cd411e30fea1eb8"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d500000000000000003f/visual.json",
+      "bytes": 2774,
+      "sha256": "abeb06ef6161920f5647e91f119c5d3321643c322e50848db0210826f01ee3ae"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000040/visual.json",
+      "bytes": 6593,
+      "sha256": "3b2b4870eb6168c47a46daeceda7c0c33eaf39b28371f029a6ab36c27b3dc3fb"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d500000000000000004f/visual.json",
+      "bytes": 2774,
+      "sha256": "64c87de99f9df9ac8bd410cbcbf66d4117f0e2db03fdf2b1cc5abcf21499eef2"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000050/visual.json",
+      "bytes": 11375,
+      "sha256": "64b53ef0a7fa66b11a9c23cda0a97c724934eb524c74316735aa0eb05018e1aa"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000060/visual.json",
+      "bytes": 14689,
+      "sha256": "37e1dc35426466a81c8c19a3c09724946348bd6416ff54ddef1b5ea682ca2d17"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d5000000000000000070/visual.json",
+      "bytes": 7519,
+      "sha256": "573b94a7bfd716c3185a58b43a7f4f36c32931f5a219f2d6876a97fbbbfd10ea"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d50000000000000000h0/visual.json",
+      "bytes": 1968,
+      "sha256": "d493be5681d4e4ffcebd32c4f5259af7dda4d13b7a990dddaad93e41b969adb9"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d50000000000000000n1/visual.json",
+      "bytes": 5512,
+      "sha256": "066bf4880da142a3bcfda6e593ef42f5f7cc24ac73a83418292ae9f2638d7120"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d50000000000000000n2/visual.json",
+      "bytes": 5511,
+      "sha256": "21d01aaf6c1d9a8414034bf64029fd224fc185d2cd5e75dc825cbeb8b926df56"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d50000000000000000n3/visual.json",
+      "bytes": 4892,
+      "sha256": "48a1bd16cf3f017c96ad7e55af0330f0049ad2645b96da2ec28816fcff98abe4"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d50000000000000000n4/visual.json",
+      "bytes": 5508,
+      "sha256": "86d061b4a0d7f951ce2fea3065f626b1f600eb1867948f0b4c4fa8c262d1cfaa"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR05/visuals/d50000000000000000n5/visual.json",
+      "bytes": 5512,
+      "sha256": "95016d77e2591c7b1cf4da6bc6a4e47c66559eb30a6135398a00e685d3c44bae"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/page.json",
+      "bytes": 5523,
+      "sha256": "0452dc4f1c9f222c5cb982c7d560f29f49c5c7648a48540eaf5aef1e6d2cd84f"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000001/visual.json",
+      "bytes": 2345,
+      "sha256": "da8fe5e8fba480939b81cf4c16d951eda75f79db1b083ae74792fbfc09bc0bef"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000002/visual.json",
+      "bytes": 5514,
+      "sha256": "17399c58a2f605c37a8e0857ebce182ea9d7df060d4fd1a233bd8c8f02f9b31a"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000003/visual.json",
+      "bytes": 8572,
+      "sha256": "76834c3a9b7e529c3cc6d2821512185ad5f0f87f64831de231cd7020da097ff0"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000004/visual.json",
+      "bytes": 5518,
+      "sha256": "bacee84eb545dc43dd706e5e283712371d599af1967cdb1283ccd8609e058418"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000010/visual.json",
+      "bytes": 6554,
+      "sha256": "f572fbb22896f45b2454e2dfd7353cbbc3593e4716f660299759c739b394260e"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e600000000000000001f/visual.json",
+      "bytes": 2773,
+      "sha256": "7fbd54b12a26b81b6b95607fc45db8f3e0d476f15e242c0e5125248f27ea50be"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000020/visual.json",
+      "bytes": 6561,
+      "sha256": "eed3a74ec0841cd34d36948cf30b1c4cfdcf4785eec7d293934d011aae52ddf4"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e600000000000000002f/visual.json",
+      "bytes": 2774,
+      "sha256": "71be807ccdf0dd627741089b7a9564b54bac60c882f68b4025b8c3d6f3790ff2"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000030/visual.json",
+      "bytes": 6579,
+      "sha256": "bcd61af0c9853fd25e3c6c13d39b8eecf92c4016c00a4ef95a08641e26685cc4"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e600000000000000003f/visual.json",
+      "bytes": 2774,
+      "sha256": "41f48a25a81f7fd30c410df36d6c264c52b22b176bf211240e8411196c6b1d0b"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000040/visual.json",
+      "bytes": 6540,
+      "sha256": "1389a19a68c7191c82f07ad9fe23adc8e6d1d60adfcb83b226dbb0dcb60d7ce2"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e600000000000000004f/visual.json",
+      "bytes": 2774,
+      "sha256": "7ccf5b449a479990fe003ef128034f67a7e9a91d960976717026fdaa395088b8"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000050/visual.json",
+      "bytes": 13344,
+      "sha256": "0643b0c55cf71a7e8bff2212f339cb3c4a78a08c81d40c53cd893566126eab26"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000060/visual.json",
+      "bytes": 13242,
+      "sha256": "026244726033dd7ef867502de1d107a05ac2bedc48636a964aca63aa097a010e"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000070/visual.json",
+      "bytes": 16145,
+      "sha256": "3088b5a2bd7189034bd6894e8462a1114f58c3e0a29291431d5c55c5eec44cd0"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e6000000000000000080/visual.json",
+      "bytes": 2957,
+      "sha256": "f6414dd6c11bc473653d0ac9c78d6408b915f0bbb2516ccae016dfa5ce382291"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e60000000000000000h0/visual.json",
+      "bytes": 1968,
+      "sha256": "b91cb2cfa3be27bc01dceb7fd6867dd36c1c71d120da7d04549d2994814a23fd"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e60000000000000000n1/visual.json",
+      "bytes": 4894,
+      "sha256": "b995de3e4d65e31ad4e3d9513ebb2e52f6b220413718e21a58cf86c5ecad6762"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e60000000000000000n2/visual.json",
+      "bytes": 5511,
+      "sha256": "8cc5f3c2cf1aac91f91902ca08201626b286711d2f6953c4667940336d63fad8"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e60000000000000000n3/visual.json",
+      "bytes": 5510,
+      "sha256": "76b0c6cff1b7fdc9c8866c5c27cf886eaad165a823255ce10413137f6c9f5c22"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e60000000000000000n4/visual.json",
+      "bytes": 5508,
+      "sha256": "43970e2409fbb41c46a82986cb66bccac6099dc006a9106a97449bb7e4e93f18"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/LHR06/visuals/e60000000000000000n5/visual.json",
+      "bytes": 5512,
+      "sha256": "0a0a1d8fc264b0d21fac5469b22669ba2eb42e53a239226c447e38d3c895a819"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/pages/pages.json",
+      "bytes": 264,
+      "sha256": "9f0823f6c82cb6ed0de071dcb907abc5291649dcb15b7bd66d4489e9ed1226c5"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/report.json",
+      "bytes": 1744,
+      "sha256": "c2e8b5edc0d007ed5b1a011478435249783f564ae11fe876a12c53b1d87cf7ec"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.Report/definition/version.json",
+      "bytes": 152,
+      "sha256": "c8bdd966a85f1eaab4312d2096b6d7b508243e4d7bc5a4d25af3cfcb1056a4e7"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/.platform",
+      "bytes": 320,
+      "sha256": "95502a77932192012d85b25d0951615c80981379c2bd4cd7ec8d2e8700419adf"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition.pbism",
+      "bytes": 170,
+      "sha256": "73a1ae4c89d7488f553788adc772a04c805d1c9e0d7333e2b2b5476aad8e5a5f"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/cultures/en-US.tmdl",
+      "bytes": 131,
+      "sha256": "ecefcf6f5a30e2db07c615803a00b074b5c7f2b9591a3df257fda4f38fb74b84"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/database.tmdl",
+      "bytes": 39,
+      "sha256": "f55d88bf525553ae681480720042ba845038a2b43df9542910df090e8d325aec"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/model.tmdl",
+      "bytes": 1171,
+      "sha256": "970bd837048eb1f15e9e6d7981cbe5d62161fd51750f108fa54804d5c31a4d5a"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/relationships.tmdl",
+      "bytes": 1906,
+      "sha256": "9f2f1171dcc40c1304e998b1dd7547f76f5cce92304100ad8ec58ad039abbc99"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/Basket.tmdl",
+      "bytes": 3994,
+      "sha256": "e26e23c1606a93d59d55e4372758988944bc5eebe5ff685cd006b77170756b03"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/Brands.tmdl",
+      "bytes": 796,
+      "sha256": "9d95ed92c1633a5fbecaf74a4211e25b2e1a59be7b4e73bc74f0b2e9f86141a8"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/CardOffers.tmdl",
+      "bytes": 5579,
+      "sha256": "25b40c90c7817c9ecd195161a32a9f2cf98f872c12c869cd32040abeea283f12"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/DateTableTemplate_cae4ab31-db0d-4594-9ace-d5f83ef32382.tmdl",
+      "bytes": 2746,
+      "sha256": "fd1f6f9fce30cc420cc1b606090480b9424c4e7b6a51a7c8f558516a92e4f36c"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/Deals.tmdl",
+      "bytes": 2342,
+      "sha256": "a23b82a25e3c780f7786b36df45f5868842cb10268051c21b7a8ee0ca66cc625"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/LocalDateTable_04c1d95b-a28b-4096-bfd1-3126f181dc1c.tmdl",
+      "bytes": 2785,
+      "sha256": "87977a8940352439e380d8193a857eb4bef6293b851133d71f724f4727fa59d5"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/LocalDateTable_0c8247eb-86af-47a4-8a2c-8021bfb3ed0a.tmdl",
+      "bytes": 2781,
+      "sha256": "8a107168add365177923fc6b1a98f9dbc76d0277aad12c02d33e678e58ebbb92"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/LocalDateTable_3f74217a-e9b1-441a-9a5f-be62d7069fb3.tmdl",
+      "bytes": 2785,
+      "sha256": "7855126b3a3ca01bb07a23894e092bb04ebcf81e2754201a69f5015f474b159c"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/LocalDateTable_54446169-1113-447f-aae2-f435b59a09a3.tmdl",
+      "bytes": 2769,
+      "sha256": "c23e041114f19bab32f417b79a58b52ba3bad81001147094cb1eda9cf60d2c40"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/LocalDateTable_6770da8b-a3e8-432d-ad4f-a942bd355c5f.tmdl",
+      "bytes": 2781,
+      "sha256": "caac6f724584247e30ba02aae584f5a13a40f0514d7ef9e11011f0a9466eb2a4"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/LocalDateTable_90e3c7ea-5912-4a31-bd59-6b0b1a3e4db0.tmdl",
+      "bytes": 2779,
+      "sha256": "a7422c783035cd8baf20ebd571f63d8c2f81d358ae83add3d7f4bf8f4f423106"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/LocalDateTable_dc8890f6-e625-472a-89a6-f81023b24ab2.tmdl",
+      "bytes": 2773,
+      "sha256": "b7245e414f67ea9e638a406d4e6261e3b927498534691a377f927874695e2e0f"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/MenuCurrent.tmdl",
+      "bytes": 13434,
+      "sha256": "9e81a9b576777f53d28ee5529ba0c7909f95fe7e9b5b1e718d61d7a10aeba770"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/MenuHistory.tmdl",
+      "bytes": 5196,
+      "sha256": "8a1e2e85b47ffd3b631eff8b50bb3d3db76288e2bf5638ecf037f0daf8f2f504"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/Offers.tmdl",
+      "bytes": 3268,
+      "sha256": "e5ae5545b4871132f0334120fcd41fdf9ef80e6a9f8eb67c454cfb47116992a1"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/definition/tables/TaxRules.tmdl",
+      "bytes": 1583,
+      "sha256": "d5dc7091c9f8e1a32e23284a2b51c41c16db06a0e45cdc0484c13f735aa57364"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.SemanticModel/diagramLayout.json",
+      "bytes": 1424,
+      "sha256": "d292a7df312087a6f2f843cd66886b4d5606ba7387144c888e8999a70a6c699f"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/powerbi/Lahore_Food_Pricing.pbip",
+      "bytes": 298,
+      "sha256": "89f201b918096856cb7eaff27faf1aef0662ce7533901b664a07fdad84e51dd2"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/sql/01_schema.sql",
+      "bytes": 3351,
+      "sha256": "1fee5c164e188aaa46e129a57b38be2580bf633e798473ddeb5939e7940dee24"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/sql/02_snapshot_views.sql",
+      "bytes": 4191,
+      "sha256": "e456fa88c084287c1de8af284e807788842237e45ce6511926fac11b02bf36a1"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/sql/03_reporting_layer.sql",
+      "bytes": 11376,
+      "sha256": "2535c85efa7ca8b2a80cb010ffc49b2ced3fdbc7cb546ebae1bf6afa4df7557d"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/tests/test_collectors.py",
+      "bytes": 1418,
+      "sha256": "719912170bcb4b6c57ab560af5ee22225d70273286fc922a0e70f529ae2d3835"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/tests/test_pipeline.py",
+      "bytes": 4144,
+      "sha256": "7e7894eaa0db5aaa7ef6a5e1fe0d297be10e4c19e7a96cf99dbb6d5b0a265c5d"
+    },
+    {
+      "path": "03-lahore-food-pricing-audit/tests/test_report_files.py",
+      "bytes": 3064,
+      "sha256": "797d2a377bf382e6c7cba9b0bc70596c5b9f7ebe587b02b4e94ca63dd056db84"
+    },
+    {
       "path": "FEATURE_HIERARCHY.md",
       "bytes": 7903,
       "sha256": "91b1fcccd681dfe7bd27d5dd4603bcf33830d8608dcbe6ecf706e430b19b051e"
@@ -932,13 +1857,13 @@
     },
     {
       "path": "PUBLISHING.md",
-      "bytes": 2313,
-      "sha256": "d3be76114f8df60709bfd6950334d6af8b71d50223d87c2c4cfdac298bb94399"
+      "bytes": 2411,
+      "sha256": "c9bdfc8841670719a0a7804ad588d5d61497f54749196f1eccb8e59198bff1b8"
     },
     {
       "path": "README.md",
-      "bytes": 3477,
-      "sha256": "382a5fdc9ebbc35f602681074d765f73d61b6c79f9d5fe57ec482e9c3a366f2c"
+      "bytes": 4172,
+      "sha256": "949e7c7baca65d0122d5a1017734fa6d0d45d5d3ad82515ee74f11d0badbb689"
     },
     {
       "path": "publishing/GITHUB_WINDOWS_STEPS.md",
@@ -984,6 +1909,16 @@
       "path": "publishing/crm-pipeline-handoff-agent/Release_Notes.md",
       "bytes": 806,
       "sha256": "f481c1d2e5b3d5779567e3be80dc16305ded7bb1be31dd330f061c3f291ca694"
+    },
+    {
+      "path": "publishing/lahore-food-pricing-audit/LinkedIn_Draft.md",
+      "bytes": 1332,
+      "sha256": "05cf03cd23d1fae9068baaf812b92d2d06ba8ead12b7fefca74231440814f31e"
+    },
+    {
+      "path": "publishing/lahore-food-pricing-audit/PR_BODY.md",
+      "bytes": 489,
+      "sha256": "13de7fefead8fa30e5a419f4ba607f039cfb3f345da12ea75369ba980aa8ac9c"
     },
     {
       "path": "publishing/refresh-portfolio-manifest.mjs",

@@ -1,0 +1,193 @@
+table MenuHistory
+	lineageTag: b9ad4633-5ba0-41bf-8e44-0854cccfd9a0
+
+	measure 'Historical Observations' = COUNTROWS('MenuHistory')
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: 87190cf2-3ee4-414a-baef-c345b4e8c1b4
+
+	measure 'Run Status' = IF(NOT ISBLANK([Historical Observations]), IF(ISEMPTY(CALCULATETABLE('MenuCurrent', TREATAS(SUMMARIZE('MenuHistory', 'MenuHistory'[run_id], 'MenuHistory'[brand]), 'MenuCurrent'[run_id], 'MenuCurrent'[brand]))), "History only", "In report"))
+		displayFolder: Evidence
+		lineageTag: 73078610-5fc7-4fb4-8de1-70919b498b19
+
+	column observation_id
+		dataType: string
+		lineageTag: 94be2a78-2519-4744-bbe5-623356992790
+		summarizeBy: none
+		sourceColumn: observation_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column run_id
+		dataType: string
+		lineageTag: b129cd92-2ce5-42d6-833c-e76228621462
+		summarizeBy: none
+		sourceColumn: run_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand
+		dataType: string
+		lineageTag: 7775fab7-3bab-4309-bfad-9b1fea01b3d4
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel
+		dataType: string
+		lineageTag: 8ffd1652-6f25-4ade-ae4c-e4531278c43b
+		summarizeBy: none
+		sourceColumn: channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column item_name_raw
+		dataType: string
+		lineageTag: b1a3236c-8a09-4c3b-a5fc-8ea673460b48
+		summarizeBy: none
+		sourceColumn: item_name_raw
+
+		annotation SummarizationSetBy = Automatic
+
+	column item_name_normalized
+		dataType: string
+		lineageTag: 7b8f736f-313f-4915-91cf-cba09b398e11
+		summarizeBy: none
+		sourceColumn: item_name_normalized
+
+		annotation SummarizationSetBy = Automatic
+
+	column displayed_price_pkr
+		dataType: double
+		lineageTag: c13c36da-bd84-4fcf-b85c-23ab13fa196c
+		summarizeBy: sum
+		sourceColumn: displayed_price_pkr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column price_label
+		dataType: string
+		lineageTag: e46873f3-4eac-408b-996b-1adeb10a1768
+		summarizeBy: none
+		sourceColumn: price_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column variant_detail
+		dataType: string
+		lineageTag: 2c0589cd-6dee-48af-ac6c-f435dc0931d5
+		summarizeBy: none
+		sourceColumn: variant_detail
+
+		annotation SummarizationSetBy = Automatic
+
+	column outlet
+		dataType: string
+		lineageTag: d3bb9fcf-37c6-4b89-b7fd-d40842411a8f
+		summarizeBy: none
+		sourceColumn: outlet
+
+		annotation SummarizationSetBy = Automatic
+
+	column location_scope
+		dataType: string
+		lineageTag: 319ca0cb-53b7-46bd-a399-0666a2d5e2f7
+		summarizeBy: none
+		sourceColumn: location_scope
+
+		annotation SummarizationSetBy = Automatic
+
+	column payment_mode
+		dataType: string
+		lineageTag: 02460623-ab65-430d-b920-f60e284c8f01
+		summarizeBy: none
+		sourceColumn: payment_mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column tax_basis
+		dataType: string
+		lineageTag: a258ba2e-d1e8-4605-a0f4-9595119ebbef
+		summarizeBy: none
+		sourceColumn: tax_basis
+
+		annotation SummarizationSetBy = Automatic
+
+	column captured_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 086399d6-6238-43e1-a0f7-2a25f9560241
+		summarizeBy: none
+		sourceColumn: captured_date
+
+		variation Variation
+			isDefault
+			relationship: 85c95fff-1612-4b7e-a46c-972d0b441d65
+			defaultHierarchy: LocalDateTable_0c8247eb-86af-47a4-8a2c-8021bfb3ed0a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column captured_at_utc
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b78fd1b9-4408-4776-9736-c61c1ae3e8ab
+		summarizeBy: none
+		sourceColumn: captured_at_utc
+
+		variation Variation
+			isDefault
+			relationship: a616517b-1ce3-48c6-a1b3-09d5b3a00136
+			defaultHierarchy: LocalDateTable_04c1d95b-a28b-4096-bfd1-3126f181dc1c.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_id
+		dataType: string
+		lineageTag: 71de6b0b-a1d1-4658-b931-ec629d585dc0
+		summarizeBy: none
+		sourceColumn: source_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_url
+		dataType: string
+		lineageTag: cce7b1ae-80ae-4341-9554-89a3aaac6209
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = Automatic
+
+	column match_confidence
+		dataType: string
+		lineageTag: 741e40ba-3104-4dcf-9d70-4fa7f0ff957f
+		summarizeBy: none
+		sourceColumn: match_confidence
+
+		annotation SummarizationSetBy = Automatic
+
+	column session_id
+		dataType: string
+		lineageTag: 3577f2f1-bfc8-4e78-a71b-8729082d04aa
+		summarizeBy: none
+		sourceColumn: session_id
+
+		annotation SummarizationSetBy = Automatic
+
+	partition MenuHistory = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "lahore_food_pricing"),
+				    food_pricing_vw_bi_menu_history = Source{[Schema="food_pricing",Item="vw_bi_menu_history"]}[Data]
+				in
+				    food_pricing_vw_bi_menu_history
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

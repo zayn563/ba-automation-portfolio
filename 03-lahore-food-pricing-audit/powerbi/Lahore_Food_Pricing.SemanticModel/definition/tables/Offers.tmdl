@@ -1,0 +1,138 @@
+table Offers
+	lineageTag: 660615f8-7de9-498b-a475-78503deeb317
+
+	column evidence_id
+		dataType: string
+		lineageTag: 26110ea4-b274-457d-b7a0-1d87c4fb1622
+		summarizeBy: none
+		sourceColumn: evidence_id
+
+		annotation SummarizationSetBy = User
+
+	column brand
+		dataType: string
+		lineageTag: 798e9d4b-b350-4e32-9c74-ac12bf6a3ae7
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = User
+
+	column provider
+		dataType: string
+		lineageTag: cfc401e6-4f23-40e0-92fc-b0318eb8e39a
+		summarizeBy: none
+		sourceColumn: provider
+
+		annotation SummarizationSetBy = User
+
+	column card_name
+		dataType: string
+		lineageTag: f7595f3d-521b-4aa1-92c4-420d6f2714c6
+		summarizeBy: none
+		sourceColumn: card_name
+
+		annotation SummarizationSetBy = User
+
+	column offer_text
+		dataType: string
+		lineageTag: c311a79f-0db7-4708-82cb-1a98e3b1da0f
+		summarizeBy: none
+		sourceColumn: offer_text
+
+		annotation SummarizationSetBy = User
+
+	column discount_rate
+		dataType: double
+		formatString: 0%
+		lineageTag: 848deb06-f281-4a7b-a3b8-3b1d06ec1d98
+		summarizeBy: none
+		sourceColumn: discount_rate
+
+		annotation SummarizationSetBy = User
+
+	column discount_cap_pkr
+		dataType: double
+		formatString: #,0
+		lineageTag: fda7b032-c506-43cc-943c-91fa95703d23
+		summarizeBy: none
+		sourceColumn: discount_cap_pkr
+
+		annotation SummarizationSetBy = User
+
+	column offer_days
+		dataType: string
+		lineageTag: 314f75b9-c732-4e9d-aee9-f67bc070d4d2
+		summarizeBy: none
+		sourceColumn: offer_days
+
+		annotation SummarizationSetBy = User
+
+	column order_channel
+		dataType: string
+		lineageTag: 84148c2c-62ea-4c84-9f25-e42ada28cd24
+		summarizeBy: none
+		sourceColumn: order_channel
+
+		annotation SummarizationSetBy = User
+
+	column valid_to_text
+		dataType: string
+		lineageTag: 584d7fd1-7ad9-45c5-8061-4b395d55b660
+		summarizeBy: none
+		sourceColumn: valid_to_text
+
+		annotation SummarizationSetBy = User
+
+	column offer_status
+		dataType: string
+		lineageTag: 3fb89e08-91e0-4548-8e17-b1faa7e029ac
+		summarizeBy: none
+		sourceColumn: offer_status
+
+		annotation SummarizationSetBy = User
+
+	column source_type
+		dataType: string
+		lineageTag: 88f848e0-2c84-452d-80c1-16cff2bd1335
+		summarizeBy: none
+		sourceColumn: source_type
+
+		annotation SummarizationSetBy = User
+
+	column source_url
+		dataType: string
+		lineageTag: 594a561c-cb81-46fe-ba2f-cf6ecd035fdf
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = User
+
+	column reviewed_text
+		dataType: string
+		lineageTag: 1fae5a1e-637d-4fdc-80a0-2408ec3fa0e2
+		summarizeBy: none
+		sourceColumn: reviewed_text
+
+		annotation SummarizationSetBy = User
+
+	column note
+		dataType: string
+		lineageTag: fddd689b-d6c0-457f-b30e-340b48c38f97
+		summarizeBy: none
+		sourceColumn: note
+
+		annotation SummarizationSetBy = User
+
+	partition Offers = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "lahore_food_pricing"),
+				    food_pricing_vw_bi_offers = Source{[Schema="food_pricing",Item="vw_bi_offers"]}[Data]
+				in
+				    food_pricing_vw_bi_offers
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

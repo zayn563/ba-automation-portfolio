@@ -1,0 +1,32 @@
+table Brands
+	lineageTag: d3adfdd9-1775-44eb-a35b-9aa9452d5c73
+
+	column brand
+		dataType: string
+		lineageTag: 2d6cd558-d34a-4737-b737-c30bd29bde90
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = User
+
+	column brand_card
+		dataType: string
+		lineageTag: cd3284e4-0fe5-4a04-a984-e898fc2fe29b
+		summarizeBy: none
+		sourceColumn: brand_card
+
+		annotation SummarizationSetBy = User
+
+	partition Brands = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "lahore_food_pricing"),
+				    food_pricing_vw_bi_brands = Source{[Schema="food_pricing",Item="vw_bi_brands"]}[Data]
+				in
+				    food_pricing_vw_bi_brands
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

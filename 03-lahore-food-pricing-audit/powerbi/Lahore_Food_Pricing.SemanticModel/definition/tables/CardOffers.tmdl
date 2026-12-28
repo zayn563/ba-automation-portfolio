@@ -1,0 +1,212 @@
+table CardOffers
+	lineageTag: 280b3f5b-257b-4a57-aebd-80b7d95c6122
+
+	measure 'Published Offer Records' = COUNTROWS('CardOffers')
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: 4d23cdcd-7277-4f08-a0d7-ede39591f4eb
+
+	column offer_id
+		dataType: string
+		lineageTag: 1322b3dc-177b-464c-87f0-f1124ed4059c
+		summarizeBy: none
+		sourceColumn: offer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand
+		dataType: string
+		lineageTag: 37f6ebbb-5a29-4f6b-8107-71651a39526b
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column provider
+		dataType: string
+		lineageTag: c78e126d-66bf-4584-a9a6-861ae8e8e0d6
+		summarizeBy: none
+		sourceColumn: provider
+
+		annotation SummarizationSetBy = Automatic
+
+	column card_variant
+		dataType: string
+		lineageTag: dedbc662-5a14-4253-ac81-355a7e90041f
+		summarizeBy: none
+		sourceColumn: card_variant
+
+		annotation SummarizationSetBy = Automatic
+
+	column issuer_scope
+		dataType: string
+		lineageTag: d699b188-ca72-4fec-ab50-ca3a69dbcbbf
+		summarizeBy: none
+		sourceColumn: issuer_scope
+
+		annotation SummarizationSetBy = Automatic
+
+	column discount_rate
+		dataType: double
+		formatString: 0%
+		lineageTag: e4917647-4232-4af6-ae4d-c0f73bad791e
+		summarizeBy: none
+		sourceColumn: discount_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	column discount_cap_pkr
+		dataType: double
+		formatString: #,0
+		lineageTag: afe110dc-252b-49e4-8aff-acf83cf2d58a
+		summarizeBy: none
+		sourceColumn: discount_cap_pkr
+
+		annotation SummarizationSetBy = Automatic
+
+	column minimum_spend_pkr
+		dataType: double
+		lineageTag: a0697b66-9cc4-4646-b8c2-fc2e773321bd
+		summarizeBy: sum
+		sourceColumn: minimum_spend_pkr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column day_restriction
+		dataType: string
+		lineageTag: 1d06df7e-a7d6-44c0-8cd2-3b493c270c0f
+		summarizeBy: none
+		sourceColumn: day_restriction
+
+		annotation SummarizationSetBy = Automatic
+
+	column transaction_channel
+		dataType: string
+		lineageTag: 17b5032e-5343-4cb6-9e2e-7335c23c9fb1
+		summarizeBy: none
+		sourceColumn: transaction_channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column valid_from
+		dataType: dateTime
+		formatString: dd MMM yyyy
+		lineageTag: 733f9b2a-8a70-4bc4-be1a-d73cf959bb4c
+		summarizeBy: none
+		sourceColumn: valid_from
+
+		variation Variation
+			isDefault
+			relationship: 973514b7-7eaf-4a19-af62-a3217c8c89de
+			defaultHierarchy: LocalDateTable_dc8890f6-e625-472a-89a6-f81023b24ab2.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column valid_to
+		dataType: dateTime
+		formatString: dd MMM yyyy
+		lineageTag: 235d99ad-7522-48e8-938a-d4939e116a88
+		summarizeBy: none
+		sourceColumn: valid_to
+
+		variation Variation
+			isDefault
+			relationship: 3aa5d43d-0e42-458c-99db-2523208b2d8e
+			defaultHierarchy: LocalDateTable_54446169-1113-447f-aae2-f435b59a09a3.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column outlet_coverage
+		dataType: string
+		lineageTag: c77b0674-c3f3-4dea-846f-e1d62f1c36cd
+		summarizeBy: none
+		sourceColumn: outlet_coverage
+
+		annotation SummarizationSetBy = Automatic
+
+	column eligibility_confirmed
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 9a25ea19-dae3-4ddb-9994-01827d8e9944
+		summarizeBy: none
+		sourceColumn: eligibility_confirmed
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_id
+		dataType: string
+		lineageTag: b5669952-8e91-4267-88a8-5b305ffd3c8a
+		summarizeBy: none
+		sourceColumn: source_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_url
+		dataType: string
+		lineageTag: dbb41d77-0939-4094-aebf-a0a152930474
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = Automatic
+
+	column reviewed_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 12f58c30-682f-4332-8a2a-328c50c7253a
+		summarizeBy: none
+		sourceColumn: reviewed_date
+
+		variation Variation
+			isDefault
+			relationship: c9ce3d30-2d37-4aac-9cbc-e4556b145838
+			defaultHierarchy: LocalDateTable_90e3c7ea-5912-4a31-bd59-6b0b1a3e4db0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column publication_status
+		dataType: string
+		lineageTag: 6e975938-b281-4f41-89e7-c9d9258ec77d
+		summarizeBy: none
+		sourceColumn: publication_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column cap_reached_at_pkr
+		dataType: double
+		lineageTag: 901077fb-9811-4a09-9e68-6f5e512d8f0b
+		summarizeBy: sum
+		sourceColumn: cap_reached_at_pkr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column current_use_status
+		dataType: string
+		lineageTag: ab84bf02-0146-4f5a-9ce2-50d0e448c068
+		summarizeBy: none
+		sourceColumn: current_use_status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition CardOffers = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "lahore_food_pricing"),
+				    food_pricing_vw_published_card_offers = Source{[Schema="food_pricing",Item="vw_published_card_offers"]}[Data]
+				in
+				    food_pricing_vw_published_card_offers
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

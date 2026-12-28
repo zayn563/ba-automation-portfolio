@@ -1,0 +1,35 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["MenuCurrent","MenuHistory","CardOffers","Brands","Offers","Basket","Deals","TaxRules"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.146.705.0 (25.08)+b71502aff0a01340c88f384884ef42771068f115
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table MenuCurrent
+ref table DateTableTemplate_cae4ab31-db0d-4594-9ace-d5f83ef32382
+ref table LocalDateTable_6770da8b-a3e8-432d-ad4f-a942bd355c5f
+ref table LocalDateTable_3f74217a-e9b1-441a-9a5f-be62d7069fb3
+ref table MenuHistory
+ref table LocalDateTable_0c8247eb-86af-47a4-8a2c-8021bfb3ed0a
+ref table LocalDateTable_04c1d95b-a28b-4096-bfd1-3126f181dc1c
+ref table CardOffers
+ref table Brands
+ref table Offers
+ref table Basket
+ref table Deals
+ref table TaxRules
+ref table LocalDateTable_dc8890f6-e625-472a-89a6-f81023b24ab2
+ref table LocalDateTable_54446169-1113-447f-aae2-f435b59a09a3
+ref table LocalDateTable_90e3c7ea-5912-4a31-bd59-6b0b1a3e4db0
+
+ref cultureInfo en-US
+

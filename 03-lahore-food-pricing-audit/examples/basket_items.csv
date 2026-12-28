@@ -1,0 +1,16 @@
+brand,menu_item,basket_item,price_pkr,price_label,match_note
+Cheezious,Bazinga Burger,Chicken burger,540.00,Starting,"Starting price, a minimum"
+Cheezious,Fries,Plain fries,210.00,Starting,"Starting price, a minimum"
+Cheezious,Soft Drink,Soft drink,95.00,Starting,"Starting price, a minimum"
+Daily Deli,Chicken Thunder Fillet,Chicken burger,775.00,Listed,Closest fillet burger
+Daily Deli,Plain Fries,Plain fries,300.00,Listed,Size not stated
+Daily Deli,Soft Drinks,Soft drink,155.00,Listed,Size not stated
+Dominos,CRISPY CHICKEN CHEESE BURGER,Chicken burger,750.00,Listed,Includes cheese
+Dominos,CRINKLE OVEN BAKED FRIES,Plain fries,400.00,Listed,"Oven baked, not fried"
+Dominos,PEPSI,Soft drink,130.00,Listed,Size not stated
+KFC,Zinger Burger,Chicken burger,610.00,Listed,Fried chicken fillet burger
+KFC,Fries,Plain fries,350.00,Listed,Size not stated
+KFC,Pepsi Regular,Soft drink,190.00,Listed,Regular
+OPTP,Chicken Fillet Sandwich,Chicken burger,680.00,Listed,Closest fillet burger
+OPTP,Plain Fries,Plain fries,390.00,Starting,"Starting price, a minimum"
+OPTP,7up,Soft drink,190.00,Listed,Size not stated

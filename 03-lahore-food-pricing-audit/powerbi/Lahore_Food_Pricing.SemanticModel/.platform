@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Lahore_Food_Pricing"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a22a8055-a2e5-41ec-b212-a10fce299c49"
+  }
+}

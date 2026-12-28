@@ -1,0 +1,6 @@
+brand,prices,starting_prices,lowest_listed,median_listed,highest_listed,source_url,captured_date
+Cheezious,63,44,60.00,660,1150.00,https://cheezious.com/menu,2026-12-26
+Daily Deli,56,12,95.00,510,1670.00,https://www.dailydelico.com/,2026-12-26
+Dominos,133,12,25.00,650,6200.00,https://www.dominos.com.pk/menu,2026-12-26
+KFC,78,0,50.00,580,2690.00,https://www.kfcpakistan.com/menu,2026-12-26
+OPTP,80,14,90.00,685,4090.00,https://www.optp.pk/,2026-12-26

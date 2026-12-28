@@ -16,6 +16,6 @@ Add the actual screenshots to the media folder; the supplied Prepare-Media.ps1 h
 
 Use the newly extracted project folder for the initial commands. If the intended repository already exists, inspect it and use an update branch rather than replacing its history. No force-push is part of this process. No distribution license has been assigned automatically; public visibility alone does not grant an open-source license.
 
-Only synthetic data belongs in the public portfolio. Used Data Table backups stay private. Keep unperformed manual edge checks disclosed in the acceptance record. No measured time-saving claim or hosted application is implied.
+Projects 01 and 02 publish synthetic data only. Project 03 publishes summaries of public menu prices with their sources, not the full collected menus. Used Data Table backups stay private. Keep unperformed manual edge checks disclosed in the acceptance record. No measured time-saving claim or hosted application is implied.
 
 Keep the existing working v2.1 workflow. Publishing these files does not require another workflow import or a table reset.

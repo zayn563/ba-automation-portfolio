@@ -1,0 +1,100 @@
+table Deals
+	lineageTag: 525c2a61-ddf8-4e12-bea4-f9d0ff423873
+
+	column deal_id
+		dataType: string
+		lineageTag: 97909402-79cf-46ca-9141-7e1e5eac31f0
+		summarizeBy: none
+		sourceColumn: deal_id
+
+		annotation SummarizationSetBy = User
+
+	column brand
+		dataType: string
+		lineageTag: 4490d301-b328-4692-99bc-5f96449a9207
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = User
+
+	column deal_name
+		dataType: string
+		lineageTag: 0362cdb0-247d-4036-9fdb-9f8398772f62
+		summarizeBy: none
+		sourceColumn: deal_name
+
+		annotation SummarizationSetBy = User
+
+	column includes
+		dataType: string
+		lineageTag: 830252bb-1f18-4885-b3ac-6e07c8ae99ff
+		summarizeBy: none
+		sourceColumn: includes
+
+		annotation SummarizationSetBy = User
+
+	column deal_price
+		dataType: double
+		formatString: #,0
+		lineageTag: ff4a307c-b904-4a19-8a14-94a703916e29
+		summarizeBy: none
+		sourceColumn: deal_price
+
+		annotation SummarizationSetBy = User
+
+	column separate_price
+		dataType: double
+		formatString: #,0
+		lineageTag: d2664020-a540-46ff-a45c-fa11db9f00a8
+		summarizeBy: none
+		sourceColumn: separate_price
+
+		annotation SummarizationSetBy = User
+
+	column saving_pkr
+		dataType: double
+		formatString: #,0
+		lineageTag: 107ab600-644c-47a3-b212-f052e4c38415
+		summarizeBy: none
+		sourceColumn: saving_pkr
+
+		annotation SummarizationSetBy = User
+
+	column saving_pct
+		dataType: double
+		formatString: 0%
+		lineageTag: 17c243f4-db23-4ae4-9ad0-970b596b1498
+		summarizeBy: none
+		sourceColumn: saving_pct
+
+		annotation SummarizationSetBy = User
+
+	column basis
+		dataType: string
+		lineageTag: def1a24e-9c57-4fb4-b5c0-53044d0fe598
+		summarizeBy: none
+		sourceColumn: basis
+
+		annotation SummarizationSetBy = User
+
+	column price_basis
+		dataType: string
+		lineageTag: bfd30a51-5584-454b-83f7-6e52ff3cce24
+		summarizeBy: none
+		sourceColumn: price_basis
+
+		annotation SummarizationSetBy = User
+
+	partition Deals = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "lahore_food_pricing"),
+				    food_pricing_vw_bi_deals = Source{[Schema="food_pricing",Item="vw_bi_deals"]}[Data]
+				in
+				    food_pricing_vw_bi_deals
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

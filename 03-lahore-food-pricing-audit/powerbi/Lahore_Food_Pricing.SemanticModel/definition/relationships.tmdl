@@ -1,0 +1,55 @@
+relationship dbf77e74-b34f-4ab7-906a-fd7d54d9f6c0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: MenuCurrent.captured_date
+	toColumn: LocalDateTable_6770da8b-a3e8-432d-ad4f-a942bd355c5f.Date
+
+relationship d334652d-f138-4d46-a496-cc1d8471fb83
+	joinOnDateBehavior: datePartOnly
+	fromColumn: MenuCurrent.captured_at_utc
+	toColumn: LocalDateTable_3f74217a-e9b1-441a-9a5f-be62d7069fb3.Date
+
+relationship 85c95fff-1612-4b7e-a46c-972d0b441d65
+	joinOnDateBehavior: datePartOnly
+	fromColumn: MenuHistory.captured_date
+	toColumn: LocalDateTable_0c8247eb-86af-47a4-8a2c-8021bfb3ed0a.Date
+
+relationship a616517b-1ce3-48c6-a1b3-09d5b3a00136
+	joinOnDateBehavior: datePartOnly
+	fromColumn: MenuHistory.captured_at_utc
+	toColumn: LocalDateTable_04c1d95b-a28b-4096-bfd1-3126f181dc1c.Date
+
+relationship 973514b7-7eaf-4a19-af62-a3217c8c89de
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CardOffers.valid_from
+	toColumn: LocalDateTable_dc8890f6-e625-472a-89a6-f81023b24ab2.Date
+
+relationship 3aa5d43d-0e42-458c-99db-2523208b2d8e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CardOffers.valid_to
+	toColumn: LocalDateTable_54446169-1113-447f-aae2-f435b59a09a3.Date
+
+relationship c9ce3d30-2d37-4aac-9cbc-e4556b145838
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CardOffers.reviewed_date
+	toColumn: LocalDateTable_90e3c7ea-5912-4a31-bd59-6b0b1a3e4db0.Date
+
+relationship bdac2c11-3059-4083-af55-f1441b79acf5
+	fromColumn: MenuCurrent.brand
+	toColumn: Brands.brand
+
+relationship 2ff734b7-27e3-4dda-88ca-3df17816f44c
+	fromColumn: MenuHistory.brand
+	toColumn: Brands.brand
+
+relationship 550872a1-45d5-49ba-9296-ac0b07a2331f
+	fromColumn: Offers.brand
+	toColumn: Brands.brand
+
+relationship 3ea44a30-b250-42ef-a333-dec4e2273796
+	fromColumn: Basket.brand
+	toColumn: Brands.brand
+
+relationship 71ec35bb-f1f3-40a1-99b9-23d19d76f9e7
+	fromColumn: Deals.brand
+	toColumn: Brands.brand
+

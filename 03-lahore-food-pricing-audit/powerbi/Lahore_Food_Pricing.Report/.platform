@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Lahore_Food_Pricing"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7a066109-6a7d-4044-ab9b-16f48b2fec66"
+  }
+}

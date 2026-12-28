@@ -1,0 +1,20 @@
+﻿deal_id,brand,deal_item,part_1,part_2,part_3,basis,basis_url
+D01,KFC,Krunch Burger + Drink,Krunch Burger,Pepsi Regular,,Stated in name,
+D02,KFC,Zinger Combo,Zinger Burger,Fries,Pepsi Regular,Stated in listing,https://www.foodpanda.pk/restaurant/k3b9/kfc-gulshan-e-ravi
+D03,KFC,Zinger Stacker Combo,Zinger Stacker,Fries,Pepsi Regular,Stated in listing,https://www.foodpanda.pk/restaurant/k3b9/kfc-gulshan-e-ravi
+D04,KFC,Mighty Zinger Combo,Mighty Zinger,Fries,Pepsi Regular,Stated in listing,https://www.foodpanda.pk/restaurant/k3b9/kfc-gulshan-e-ravi
+D05,KFC,Krunch Combo,Krunch Burger,Fries,Pepsi Regular,Stated in listing,https://www.foodpanda.pk/restaurant/s0yx/kfc-iqbal-town
+D06,KFC,Twister Combo,Twister,Fries,Pepsi Regular,Assumed,
+D07,KFC,Doom Burger Combo,Doom Burger,Fries,Pepsi Regular,Assumed,
+D08,KFC,Pickle Burger Combo,Pickle Burger,Fries,Pepsi Regular,Assumed,
+D09,KFC,Kentucky Burger Combo,Kentucky Burger,Fries,Pepsi Regular,Assumed,
+D10,OPTP,Al Arabi Burger Single Combo,Al Arabi Burger Single,Plain Fries,7up,Assumed,
+D11,OPTP,Al Arabi Burger Double Combo,Al Arabi Burger Double,Plain Fries,7up,Assumed,
+D12,OPTP,The ShotGun Combo,The ShotGun,Plain Fries,7up,Assumed,
+D13,OPTP,Grilled Chicken Combo,Grilled Chicken,Plain Fries,7up,Assumed,
+D14,OPTP,Chicken Fillet Sandwich Combo,Chicken Fillet Sandwich,Plain Fries,7up,Assumed,
+D15,OPTP,Nashville Hot Sandwich Combo,Nashville Hot Sandwich,Plain Fries,7up,Assumed,
+D16,OPTP,Smash Beef Single Combo,Smash Beef Single,Plain Fries,7up,Assumed,
+D17,OPTP,Smash Beef Double Combo,Smash Beef Double,Plain Fries,7up,Assumed,
+D18,OPTP,Crispy Double Wrap Combo,Crispy Chicken Double Wrap,Plain Fries,7up,Assumed,
+D19,OPTP,Nashville Double Wrap Combo,Nashville Chicken Double Wrap,Plain Fries,7up,Assumed,

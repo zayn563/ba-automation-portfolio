@@ -1,0 +1,357 @@
+table MenuCurrent
+	lineageTag: c926ea5e-9102-429e-a0b9-55518713b331
+
+	measure 'Current Price Cards' = COUNTROWS('MenuCurrent')
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: 5b17fbf2-8ecb-4e98-b78e-aa746a5409e7
+
+	measure 'Brands Captured' = DISTINCTCOUNT('MenuCurrent'[brand])
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: 47579097-d3b3-44b1-b7eb-75d972ffb01b
+
+	measure 'Named Outlet Cards' = COALESCE(COUNTROWS(FILTER('MenuCurrent', LEN(TRIM(COALESCE('MenuCurrent'[outlet], ""))) > 0)), 0)
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: 20d949da-c279-47ba-8fd3-cb4267a56c32
+
+	measure 'Checkout Evidence Cards' = "Not assessed"
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: 388c6059-cdfd-4d2d-82a5-dda43d7a20fd
+
+	measure 'Exact Cards' = COALESCE(CALCULATE([Current Price Cards], KEEPFILTERS('MenuCurrent'[match_confidence] = "Exact")), 0)
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: d4250a77-4eb2-42fa-933c-b168b8fd9c72
+
+	measure 'Partial Cards' = COALESCE(CALCULATE([Current Price Cards], KEEPFILTERS('MenuCurrent'[match_confidence] = "Partial")), 0)
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: 5ca4a781-f688-4275-b2f2-4f2abb00092d
+
+	measure 'Unknown Tax Cards' = COALESCE(CALCULATE([Current Price Cards], KEEPFILTERS('MenuCurrent'[tax_basis] = "Unknown")), 0)
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: 20201345-29dd-4d9e-b0e7-0eaf5df81f68
+
+	measure 'Starting Price Cards' = COALESCE(CALCULATE([Current Price Cards], KEEPFILTERS('MenuCurrent'[price_label] = "Starting")), 0)
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: f3995e91-d657-4d35-83bb-210d5cb57cc2
+
+	measure 'Listed Price Cards' = COALESCE(CALCULATE([Current Price Cards], KEEPFILTERS('MenuCurrent'[price_label] = "Listed")), 0)
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: 46bef235-8891-4001-a74a-0e3486c78efd
+
+	measure 'Unknown Payment Cards' = COALESCE(COUNTROWS(FILTER('MenuCurrent', LEN(TRIM(COALESCE('MenuCurrent'[payment_mode], ""))) = 0)), 0)
+		formatString: #,0
+		displayFolder: Dashboard KPIs
+		lineageTag: 2ac30583-91a6-47f7-ab58-b89f35a2e4b8
+
+	measure 'Starting Price Share %' = DIVIDE(CALCULATE([Current Price Cards], REMOVEFILTERS('MenuCurrent'[price_label]), 'MenuCurrent'[price_label] = "Starting") + 0, CALCULATE([Current Price Cards], REMOVEFILTERS('MenuCurrent'[price_label])))
+		formatString: 0.0%
+		displayFolder: Dashboard KPIs
+		lineageTag: a0d2b25b-dbee-4de7-9c1e-549e5f844174
+
+	measure 'Outlet Coverage %' = DIVIDE(CALCULATE([Current Price Cards], REMOVEFILTERS('MenuCurrent'[Outlet Scope]), 'MenuCurrent'[Outlet Scope] = "Named outlet") + 0, CALCULATE([Current Price Cards], REMOVEFILTERS('MenuCurrent'[Outlet Scope])))
+		formatString: 0%
+		displayFolder: Dashboard KPIs
+		lineageTag: 84505d1e-74eb-46f8-a2f7-5c9de7ade50c
+
+	measure 'Brands With Outlet' = COALESCE(CALCULATE([Brands Captured], REMOVEFILTERS('MenuCurrent'[Outlet Scope], 'MenuCurrent'[price_label]), 'MenuCurrent'[Outlet Scope] = "Named outlet"), 0) & " of " & CALCULATE([Brands Captured], REMOVEFILTERS('MenuCurrent'[Outlet Scope], 'MenuCurrent'[price_label]))
+		displayFolder: Dashboard KPIs
+		lineageTag: 295ec477-358b-43ac-b9e6-62692e15b935
+
+	measure 'Listed Lowest Price' = CALCULATE(MIN('MenuCurrent'[displayed_price_pkr]), KEEPFILTERS('MenuCurrent'[price_label] = "Listed"))
+		formatString: #,0
+		displayFolder: Listed prices
+		lineageTag: 2408e6b8-3f12-48c4-99c3-084cd0c66f00
+
+	measure 'Listed Median Price' = CALCULATE(MEDIAN('MenuCurrent'[displayed_price_pkr]), KEEPFILTERS('MenuCurrent'[price_label] = "Listed"))
+		formatString: #,0
+		displayFolder: Listed prices
+		lineageTag: bb09d366-0666-4115-8126-a778b976aeaf
+
+	measure 'Listed Highest Price' = CALCULATE(MAX('MenuCurrent'[displayed_price_pkr]), KEEPFILTERS('MenuCurrent'[price_label] = "Listed"))
+		formatString: #,0
+		displayFolder: Listed prices
+		lineageTag: 0d9d48d0-b079-4fc7-9129-3268dbe9cf5e
+
+	measure 'Fixed Price Known %' = IF(NOT ISBLANK([Starting Price Share %]), 1 - [Starting Price Share %])
+		formatString: 0%
+		displayFolder: Evidence
+		lineageTag: 31090e29-9e4a-4a69-93a4-daba3f85fbae
+
+	measure 'Tax Known %' = DIVIDE([Current Price Cards] - [Unknown Tax Cards], [Current Price Cards])
+		formatString: 0%
+		displayFolder: Evidence
+		lineageTag: 4b9e8871-2454-4665-b97a-ec47c8bf15e3
+
+	measure 'Payment Known %' = DIVIDE([Current Price Cards] - [Unknown Payment Cards], [Current Price Cards])
+		formatString: 0%
+		displayFolder: Evidence
+		lineageTag: d367e635-8835-4be7-bf17-7c46113ce617
+
+	measure 'Exact Match %' = DIVIDE([Exact Cards], [Current Price Cards])
+		formatString: 0%
+		displayFolder: Evidence
+		lineageTag: d1c7df21-b6da-4714-a9c5-2550adb49b54
+
+	measure 'Checkout Evidence Status' = IF(NOT ISEMPTY('MenuCurrent'), "Not assessed")
+		displayFolder: Evidence
+		lineageTag: fdd33a08-0cd7-4e1b-aa4f-12e06832a5f8
+
+	measure 'Text Observations' = FORMAT([Listed Price Cards], "#,0") & " listed, " & FORMAT([Starting Price Cards], "#,0") & " starting"
+		displayFolder: Captions
+		lineageTag: a659f26b-bdb5-46b0-9156-1eac7b29eee8
+
+	measure 'Text Captured' = "Latest capture " & FORMAT(MAX('MenuCurrent'[captured_date]), "dd MMM yyyy")
+		displayFolder: Captions
+		lineageTag: 1a99b0fa-7f22-455f-bc8b-88d81a37da0c
+
+	measure 'Text Outlet' = FORMAT([Outlet Coverage %], "0.0%") & " of observations name one"
+		displayFolder: Captions
+		lineageTag: d645dc0a-5aef-4289-8a50-a3767f3e0221
+
+	measure 'Text Starting' = FORMAT(CALCULATE([Current Price Cards], REMOVEFILTERS('MenuCurrent'[price_label]), 'MenuCurrent'[price_label] = "Starting") + 0, "#,0") & " need a size or variant check"
+		displayFolder: Captions
+		lineageTag: 68355278-b47b-4d45-90a7-cc9e7b7e5808
+
+	measure 'Selected Brand' = SELECTEDVALUE('Brands'[brand], "All brands")
+		displayFolder: Captions
+		lineageTag: f2baee62-eea0-487a-acb5-b2af6b52ca82
+
+	measure 'Outlet Captured' = IF(NOT ISEMPTY('MenuCurrent'), IF(DISTINCTCOUNTNOBLANK('MenuCurrent'[outlet]) > 1, DISTINCTCOUNTNOBLANK('MenuCurrent'[outlet]) & " outlets", COALESCE(MAX('MenuCurrent'[outlet]), "Not selected")))
+		displayFolder: Evidence
+		lineageTag: 3f660a1f-a994-462b-9950-9de039bd6f67
+
+	measure 'Brand Facts' = [Selected Brand] & ": " & FORMAT([Current Price Cards] + 0, "#,0") & " menu prices (" & [Text Observations] & "). Median listed price PKR " & IF(ISBLANK([Listed Median Price]), "n/a", FORMAT([Listed Median Price], "#,0")) & ". Outlet: " & [Outlet Captured] & ". Tax basis unknown for " & FORMAT([Unknown Tax Cards], "#,0") & "."
+		displayFolder: Captions
+		lineageTag: d3065d9d-5e82-47a3-9c65-0b87d1b1648f
+
+	measure 'Colour Fixed' = SWITCH(TRUE(), ISBLANK([Fixed Price Known %]), "#131D30", [Fixed Price Known %] >= 0.995, "#14532D", [Fixed Price Known %] > 0, "#5B4310", "#5A1F33")
+		isHidden
+		displayFolder: Colours
+		lineageTag: b47cb381-4f17-458e-9854-a1edbc0c6dfd
+
+	measure 'Colour Outlet' = SWITCH(TRUE(), ISBLANK([Outlet Coverage %]), "#131D30", [Outlet Coverage %] >= 0.995, "#14532D", [Outlet Coverage %] > 0, "#5B4310", "#5A1F33")
+		isHidden
+		displayFolder: Colours
+		lineageTag: 36a7d9cc-e44f-43d9-a81e-cd1378ac6967
+
+	measure 'Colour Tax' = SWITCH(TRUE(), ISBLANK([Tax Known %]), "#131D30", [Tax Known %] >= 0.995, "#14532D", [Tax Known %] > 0, "#5B4310", "#5A1F33")
+		isHidden
+		displayFolder: Colours
+		lineageTag: a2e0cb55-17dc-426b-b92e-de3d4e3cd02f
+
+	measure 'Colour Payment' = SWITCH(TRUE(), ISBLANK([Payment Known %]), "#131D30", [Payment Known %] >= 0.995, "#14532D", [Payment Known %] > 0, "#5B4310", "#5A1F33")
+		isHidden
+		displayFolder: Colours
+		lineageTag: 0597f6ab-f69c-4bec-810a-ea25a0b1e5e8
+
+	measure 'Colour Exact' = SWITCH(TRUE(), ISBLANK([Exact Match %]), "#131D30", [Exact Match %] >= 0.995, "#14532D", [Exact Match %] > 0, "#5B4310", "#5A1F33")
+		isHidden
+		displayFolder: Colours
+		lineageTag: 5d2e1dff-a316-4941-b4d1-7d7b2776272a
+
+	column observation_id
+		dataType: string
+		lineageTag: 7904a156-5df3-4bd6-8887-9a0245ac3f1a
+		summarizeBy: none
+		sourceColumn: observation_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column run_id
+		dataType: string
+		lineageTag: 56a6c000-a3e5-42c0-b245-f767a2461c88
+		summarizeBy: none
+		sourceColumn: run_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand
+		dataType: string
+		lineageTag: 709d1a64-9d54-440f-953d-880280cb64a4
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel
+		dataType: string
+		lineageTag: 50667650-45e9-485b-9852-8fa3670a41e4
+		summarizeBy: none
+		sourceColumn: channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column item_name_raw
+		dataType: string
+		lineageTag: fc8e38b9-0b2d-4281-a6ec-8253104281ab
+		summarizeBy: none
+		sourceColumn: item_name_raw
+
+		annotation SummarizationSetBy = Automatic
+
+	column item_name_normalized
+		dataType: string
+		lineageTag: bcfc69a6-ac12-4824-a04d-d2b3d841a89a
+		summarizeBy: none
+		sourceColumn: item_name_normalized
+
+		annotation SummarizationSetBy = Automatic
+
+	column displayed_price_pkr
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a7157743-c9a3-44ab-89e8-e6081cdcf9a2
+		summarizeBy: none
+		sourceColumn: displayed_price_pkr
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_label
+		dataType: string
+		lineageTag: 9233f9ea-af9e-435b-8423-a5b672b47523
+		summarizeBy: none
+		sourceColumn: price_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column variant_detail
+		dataType: string
+		lineageTag: 10a563dd-3a78-4ac5-b154-fe299a6cf844
+		summarizeBy: none
+		sourceColumn: variant_detail
+
+		annotation SummarizationSetBy = Automatic
+
+	column outlet
+		dataType: string
+		lineageTag: d7af3479-b8ab-4aba-bf79-6d5939de56eb
+		summarizeBy: none
+		sourceColumn: outlet
+
+		annotation SummarizationSetBy = Automatic
+
+	column location_scope
+		dataType: string
+		lineageTag: 4c784e23-ee4f-48f6-8896-4dafd0c8d21b
+		summarizeBy: none
+		sourceColumn: location_scope
+
+		annotation SummarizationSetBy = Automatic
+
+	column payment_mode
+		dataType: string
+		lineageTag: afdf7103-b3e1-4a84-b117-265bba02ebee
+		summarizeBy: none
+		sourceColumn: payment_mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column tax_basis
+		dataType: string
+		lineageTag: 1bd27811-1558-4969-83d3-273e17433d3e
+		summarizeBy: none
+		sourceColumn: tax_basis
+
+		annotation SummarizationSetBy = Automatic
+
+	column captured_date
+		dataType: dateTime
+		formatString: dd MMM yyyy
+		lineageTag: ae29c021-b131-4eed-85e0-4ca2532fa534
+		summarizeBy: none
+		sourceColumn: captured_date
+
+		variation Variation
+			isDefault
+			relationship: dbf77e74-b34f-4ab7-906a-fd7d54d9f6c0
+			defaultHierarchy: LocalDateTable_6770da8b-a3e8-432d-ad4f-a942bd355c5f.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column captured_at_utc
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e5c1b2c4-6d62-4639-afa9-2aafa7722032
+		summarizeBy: none
+		sourceColumn: captured_at_utc
+
+		variation Variation
+			isDefault
+			relationship: d334652d-f138-4d46-a496-cc1d8471fb83
+			defaultHierarchy: LocalDateTable_3f74217a-e9b1-441a-9a5f-be62d7069fb3.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_id
+		dataType: string
+		lineageTag: d3a8389d-e698-4464-9c8f-e61fce7d0384
+		summarizeBy: none
+		sourceColumn: source_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_url
+		dataType: string
+		lineageTag: 8e671cc4-1c35-482e-a77d-481ead1e709c
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = Automatic
+
+	column match_confidence
+		dataType: string
+		lineageTag: cf651b2e-a0f1-4e0c-824c-5a7c0f686a23
+		summarizeBy: none
+		sourceColumn: match_confidence
+
+		annotation SummarizationSetBy = Automatic
+
+	column session_id
+		dataType: string
+		lineageTag: 1c1f40fa-5788-4fea-acf8-b3fad30da056
+		summarizeBy: none
+		sourceColumn: session_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: cefa0f11-e18e-4723-aa2f-969d3f8133d2
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	column 'Outlet Scope' = IF(LEN(TRIM(COALESCE('MenuCurrent'[outlet], ""))) > 0, "Named outlet", "Outlet not selected")
+		dataType: string
+		lineageTag: 3eebb6e6-fe45-4999-bfda-e0356efaf4b8
+		summarizeBy: none
+
+	column 'Price Band' = SWITCH(TRUE(), 'MenuCurrent'[displayed_price_pkr] < 500, "1. Under 500", 'MenuCurrent'[displayed_price_pkr] < 1000, "2. 500-999", 'MenuCurrent'[displayed_price_pkr] < 1500, "3. 1000-1499", 'MenuCurrent'[displayed_price_pkr] < 2500, "4. 1500-2499", "5. 2500+")
+		dataType: string
+		lineageTag: a395405f-a727-4668-a96b-16b25e5dc421
+		summarizeBy: none
+
+	partition MenuCurrent = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "lahore_food_pricing"),
+				    food_pricing_vw_bi_menu_report = Source{[Schema="food_pricing",Item="vw_bi_menu_report"]}[Data]
+				in
+				    food_pricing_vw_bi_menu_report
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

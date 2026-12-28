@@ -1,0 +1,65 @@
+table TaxRules
+	lineageTag: fc721c2a-0722-42ba-b3b1-92464a5218da
+
+	column rule_id
+		dataType: string
+		lineageTag: 02b7212c-a1a5-42bf-991c-e323b32608ed
+		summarizeBy: none
+		sourceColumn: rule_id
+
+		annotation SummarizationSetBy = User
+
+	column payment_type
+		dataType: string
+		lineageTag: 36a0dd25-8ba4-43df-83a5-deb2d7cf52d6
+		summarizeBy: none
+		sourceColumn: payment_type
+
+		annotation SummarizationSetBy = User
+
+	column tax_rate
+		dataType: double
+		formatString: 0%
+		lineageTag: 3002f135-2423-415b-81e8-40e8bbb0fbb2
+		summarizeBy: none
+		sourceColumn: tax_rate
+
+		annotation SummarizationSetBy = User
+
+	column applies_to
+		dataType: string
+		lineageTag: e5a12a4a-3637-48dc-952e-cf43c2591609
+		summarizeBy: none
+		sourceColumn: applies_to
+
+		annotation SummarizationSetBy = User
+
+	column valid_from_text
+		dataType: string
+		lineageTag: 36d0bfb2-52d3-4492-b2dd-f9f860995d44
+		summarizeBy: none
+		sourceColumn: valid_from_text
+
+		annotation SummarizationSetBy = User
+
+	column source_url
+		dataType: string
+		lineageTag: 390ab727-cf1b-43a7-a61c-a8c991ba2a1d
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = User
+
+	partition TaxRules = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "lahore_food_pricing"),
+				    food_pricing_vw_bi_tax_rules = Source{[Schema="food_pricing",Item="vw_bi_tax_rules"]}[Data]
+				in
+				    food_pricing_vw_bi_tax_rules
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

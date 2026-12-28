@@ -1,0 +1,119 @@
+table Basket
+	lineageTag: 1b2b9a99-394a-4284-a860-2fe81ec16809
+
+	measure 'Basket Part' = CALCULATE(SUM('Basket'[price_pkr]), KEEPFILTERS('Basket'[slot] <> "Water"))
+		formatString: #,0
+		displayFolder: Basket
+		lineageTag: 578c8b12-43ae-4d3f-80d3-eb37bf452751
+
+	measure 'Basket Price' = IF(CALCULATE(DISTINCTCOUNT('Basket'[slot]), KEEPFILTERS('Basket'[slot] <> "Water")) = 3, [Basket Part])
+		formatString: #,0
+		displayFolder: Basket
+		lineageTag: af886069-6aa4-4cce-be62-cc1e1d6c17e0
+
+	measure 'Basket Lowest' = MINX(VALUES('Brands'[brand]), [Basket Price])
+		formatString: #,0
+		displayFolder: Basket
+		lineageTag: 54a8d357-5f21-49b9-93ba-851d1efbea51
+
+	measure 'Basket Highest' = MAXX(VALUES('Brands'[brand]), [Basket Price])
+		formatString: #,0
+		displayFolder: Basket
+		lineageTag: 5ed2e875-88dd-4d20-b2c4-2d0eb8f600aa
+
+	measure 'Basket Lowest Brand' = VAR v = [Basket Lowest] RETURN IF(ISBLANK(v), "No matched basket", CONCATENATEX(FILTER(VALUES('Brands'[brand]), [Basket Price] = v), 'Brands'[brand], ", ") & ", sizes not matched")
+		displayFolder: Basket
+		lineageTag: b11a1d2a-641d-446d-8598-1f3dd9480698
+
+	measure 'Basket Highest Brand' = VAR v = [Basket Highest] RETURN IF(ISBLANK(v), "No matched basket", CONCATENATEX(FILTER(VALUES('Brands'[brand]), [Basket Price] = v), 'Brands'[brand], ", ") & ", sizes not matched")
+		displayFolder: Basket
+		lineageTag: b3b951be-d728-48bb-97cc-6d2ba636b4db
+
+	measure 'Best Combo Saving' = CALCULATE(MAX('Deals'[saving_pct]), KEEPFILTERS('Deals'[basis] <> "Assumed"))
+		formatString: 0%
+		displayFolder: Deals
+		lineageTag: f168c16e-5bd0-4ab9-bad0-7f62ff16f66c
+
+	measure 'Best Combo Name' = VAR v = [Best Combo Saving] RETURN IF(ISBLANK(v), "No confirmed combo here", CONCATENATEX(FILTER('Deals', 'Deals'[saving_pct] = v && 'Deals'[basis] <> "Assumed"), 'Deals'[brand] & " " & 'Deals'[deal_name], ", "))
+		displayFolder: Deals
+		lineageTag: b0d85dd2-3f85-4358-b26b-826ffc86613c
+
+	measure 'Combos Checked' = COUNTROWS('Deals') + 0
+		formatString: #,0
+		displayFolder: Deals
+		lineageTag: 09e612d3-04f3-4a3d-994e-65532e7591d7
+
+	measure 'Text Combos' = FORMAT(CALCULATE(COUNTROWS('Deals'), KEEPFILTERS('Deals'[basis] <> "Assumed")) + 0, "0") & " with confirmed contents"
+		displayFolder: Deals
+		lineageTag: 83b38d02-2b56-40b0-b36b-3ed2cf5a6c82
+
+	column map_id
+		dataType: string
+		lineageTag: 6d7eab20-b127-43be-8028-ce685873303e
+		summarizeBy: none
+		sourceColumn: map_id
+
+		annotation SummarizationSetBy = User
+
+	column brand
+		dataType: string
+		lineageTag: 04a7098a-a5f3-4c74-bfd0-dad93b59ba4d
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = User
+
+	column slot
+		dataType: string
+		lineageTag: 72329d00-75ae-480e-9520-91bcc00eb0e6
+		summarizeBy: none
+		sourceColumn: slot
+
+		annotation SummarizationSetBy = User
+
+	column item_name
+		dataType: string
+		lineageTag: fbead416-e94a-467b-a4fd-78116d82b214
+		summarizeBy: none
+		sourceColumn: item_name
+
+		annotation SummarizationSetBy = User
+
+	column price_pkr
+		dataType: double
+		formatString: #,0
+		lineageTag: 43d643f5-71a2-4afe-a2b3-5e513eec1f19
+		summarizeBy: none
+		sourceColumn: price_pkr
+
+		annotation SummarizationSetBy = User
+
+	column price_label
+		dataType: string
+		lineageTag: 6082e966-8fcb-44b2-85c6-ec992dd37a89
+		summarizeBy: none
+		sourceColumn: price_label
+
+		annotation SummarizationSetBy = User
+
+	column match_note
+		dataType: string
+		lineageTag: 2e0e78f3-d247-4232-b8af-c84a914d767b
+		summarizeBy: none
+		sourceColumn: match_note
+
+		annotation SummarizationSetBy = User
+
+	partition Basket = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "lahore_food_pricing"),
+				    food_pricing_vw_bi_basket = Source{[Schema="food_pricing",Item="vw_bi_basket"]}[Data]
+				in
+				    food_pricing_vw_bi_basket
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,21 @@
+﻿map_id,brand,slot,item_name,match_note
+B01,KFC,Chicken burger,Zinger Burger,Fried chicken fillet burger
+B02,KFC,Plain fries,Fries,Size not stated
+B03,KFC,Soft drink,Pepsi Regular,Regular
+B04,KFC,Water,Mineral Water 500ml,500 ml
+B05,Cheezious,Chicken burger,Bazinga Burger,"Starting price, a minimum"
+B06,Cheezious,Plain fries,Fries,"Starting price, a minimum"
+B07,Cheezious,Soft drink,Soft Drink,"Starting price, a minimum"
+B08,Cheezious,Water,Water Small,Small
+B09,OPTP,Chicken burger,Chicken Fillet Sandwich,Closest fillet burger
+B10,OPTP,Plain fries,Plain Fries,"Starting price, a minimum"
+B11,OPTP,Soft drink,7up,Size not stated
+B12,OPTP,Water,Aquafina,Size not stated
+B13,Daily Deli,Chicken burger,Chicken Thunder Fillet,Closest fillet burger
+B14,Daily Deli,Plain fries,Plain Fries,Size not stated
+B15,Daily Deli,Soft drink,Soft Drinks,Size not stated
+B16,Daily Deli,Water,Mineral Water,Size not stated
+B17,Dominos,Chicken burger,CRISPY CHICKEN CHEESE BURGER,Includes cheese
+B18,Dominos,Plain fries,CRINKLE OVEN BAKED FRIES,"Oven baked, not fried"
+B19,Dominos,Soft drink,PEPSI,Size not stated
+B20,Dominos,Water,AQUAFINA,Size not stated

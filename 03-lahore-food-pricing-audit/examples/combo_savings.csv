@@ -1,0 +1,20 @@
+brand,deal_name,includes,deal_price,separate_price,saving_pkr,saving_pct,basis,price_basis
+KFC,Krunch Combo,Krunch Burger + Fries + Pepsi Regular,620.00,860.00,240.00,0.2791,Stated in listing,Fixed prices
+KFC,Twister Combo,Twister + Fries + Pepsi Regular,740.00,1000.00,260.00,0.2600,Assumed,Fixed prices
+KFC,Doom Burger Combo,Doom Burger + Fries + Pepsi Regular,950.00,1200.00,250.00,0.2083,Assumed,Fixed prices
+KFC,Pickle Burger Combo,Pickle Burger + Fries + Pepsi Regular,980.00,1230.00,250.00,0.2033,Assumed,Fixed prices
+KFC,Zinger Stacker Combo,Zinger Stacker + Fries + Pepsi Regular,970.00,1210.00,240.00,0.1983,Stated in listing,Fixed prices
+KFC,Kentucky Burger Combo,Kentucky Burger + Fries + Pepsi Regular,970.00,1210.00,240.00,0.1983,Assumed,Fixed prices
+KFC,Mighty Zinger Combo,Mighty Zinger + Fries + Pepsi Regular,1070.00,1330.00,260.00,0.1955,Stated in listing,Fixed prices
+KFC,Zinger Combo,Zinger Burger + Fries + Pepsi Regular,930.00,1150.00,220.00,0.1913,Stated in listing,Fixed prices
+KFC,Krunch Burger + Drink,Krunch Burger + Pepsi Regular,430.00,510.00,80.00,0.1569,Stated in name,Fixed prices
+OPTP,Al Arabi Burger Single Combo,Al Arabi Burger Single + Plain Fries + 7up,840.00,970.00,130.00,0.1340,Assumed,Uses a starting price
+OPTP,Crispy Double Wrap Combo,Crispy Chicken Double Wrap + Plain Fries + 7up,1020.00,1150.00,130.00,0.1130,Assumed,Uses a starting price
+OPTP,The ShotGun Combo,The ShotGun + Plain Fries + 7up,1040.00,1170.00,130.00,0.1111,Assumed,Uses a starting price
+OPTP,Nashville Double Wrap Combo,Nashville Chicken Double Wrap + Plain Fries + 7up,1040.00,1170.00,130.00,0.1111,Assumed,Uses a starting price
+OPTP,Grilled Chicken Combo,Grilled Chicken + Plain Fries + 7up,1100.00,1230.00,130.00,0.1057,Assumed,Uses a starting price
+OPTP,Chicken Fillet Sandwich Combo,Chicken Fillet Sandwich + Plain Fries + 7up,1130.00,1260.00,130.00,0.1032,Assumed,Uses a starting price
+OPTP,Al Arabi Burger Double Combo,Al Arabi Burger Double + Plain Fries + 7up,1140.00,1270.00,130.00,0.1024,Assumed,Uses a starting price
+OPTP,Nashville Hot Sandwich Combo,Nashville Hot Sandwich + Plain Fries + 7up,1200.00,1330.00,130.00,0.0977,Assumed,Uses a starting price
+OPTP,Smash Beef Single Combo,Smash Beef Single + Plain Fries + 7up,1240.00,1370.00,130.00,0.0949,Assumed,Uses a starting price
+OPTP,Smash Beef Double Combo,Smash Beef Double + Plain Fries + 7up,1740.00,1870.00,130.00,0.0695,Assumed,Uses a starting price

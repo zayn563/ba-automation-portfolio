@@ -1,0 +1,3 @@
+﻿rule_id,payment_type,tax_rate,applies_to,valid_from,valid_to,source_url,reviewed_date
+T001,"Card, wallet, QR",0.08,Punjab restaurant bills,2026-07-01,,https://www.geo.tv/latest/673313-true-punjab-has-increased-sales-tax-on-restaurant-bills-paid-by-card-to-8,2026-12-28
+T002,Cash,0.16,Punjab restaurant bills,2026-07-01,,https://www.geo.tv/latest/673313-true-punjab-has-increased-sales-tax-on-restaurant-bills-paid-by-card-to-8,2026-12-28

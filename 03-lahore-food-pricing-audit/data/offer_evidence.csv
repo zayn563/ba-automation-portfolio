@@ -1,0 +1,8 @@
+﻿evidence_id,brand,provider,card_name,offer_text,discount_rate,discount_cap_pkr,offer_days,order_channel,valid_from,valid_to,source_type,source_url,reviewed_date,note
+E001,Cheezious,PayPak,PayPak Standard,15% off,0.15,1000,Sunday,,,2027-05-07,Offer directory,https://peekaboo.guru/lahore/detail/8834/cheezious/card-offers,2026-12-28,Same terms as card_offers Standard
+E002,Cheezious,PayPak,PayPak Pink,20% off,0.20,1500,Sunday,,,2027-05-07,Offer directory,https://peekaboo.guru/lahore/detail/8834/cheezious/card-offers,2026-12-28,Same terms as card_offers Pink
+E003,Cheezious,PayPak,PayPak Edge,30% off,0.30,2000,Sunday,,,2027-05-07,Offer directory,https://peekaboo.guru/lahore/detail/8834/cheezious/card-offers,2026-12-28,Same terms as card_offers Edge
+E004,Cheezious,Bank of Khyber,Mastercard Platinum Debit,50% off,0.50,1500,"Monday, Tuesday",,,2026-12-31,Bank page,https://www.bok.com.pk/mastercard-debitcard-discounts,2026-12-28,Row says Limited Time Offer; end date is from the page FAQ
+E005,Cheezious,MCB Islamic,PayPak Debit,40% off,0.40,1500,Monday,"Dine-in, takeaway",,2026-12-31,News,https://propakistani.pk/2026/11/30/famous-pizza-company-announces-flat-40-discount-across-pakistan/,2026-12-28,"Online orders, delivery and deals excluded"
+E006,Cheezious,Bank of Punjab,PayPak Debit,15% off,0.15,1000,Sunday,,,2027-05-07,Offer directory,https://www.kaunsacardpk.com/merchant/cheezious,2026-12-28,
+E007,KFC,Faysal Bank,Islami PayPak Debit,Zinger + drink Rs 400 (was 780),,,,,,2026-12-31,Offer directory,https://www.oraan.com/blog/bank-discounts/lahore/fast-food,2026-12-28,"Fixed price, not a percentage"

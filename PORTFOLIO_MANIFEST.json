@@ -1877,8 +1877,8 @@
     },
     {
       "path": "04-late-delivery-analysis/docs/Late_Delivery_UAT.xlsx",
-      "bytes": 18895,
-      "sha256": "a6c269f366c002e9f538e1e8235cfcb1af2502c31a993b2378be5dda688f41df"
+      "bytes": 18903,
+      "sha256": "5bac4d3692b1fc662c6d8c19205ae0591b0860368edddbd7fc9fd28b74ad2ce1"
     },
     {
       "path": "04-late-delivery-analysis/docs/process_map.png",
@@ -1902,8 +1902,8 @@
     },
     {
       "path": "04-late-delivery-analysis/media/03-compare-fixes.png",
-      "bytes": 84831,
-      "sha256": "6ebb0cc2f5ab9a21255eef18ebf856c0f88fb9f15c702cc50fc457a1f8729548"
+      "bytes": 76453,
+      "sha256": "2401dbcc9598464e7e5abda8ca0a3c93696c80fede412e2ecbbadb9f6e5d247d"
     },
     {
       "path": "04-late-delivery-analysis/media/04-action-list.png",

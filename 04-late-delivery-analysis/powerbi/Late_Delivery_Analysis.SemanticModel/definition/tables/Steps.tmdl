@@ -1,0 +1,32 @@
+table Steps
+	lineageTag: efe04109-ce14-4458-a5fc-c15d0b0ba563
+
+	column step_id
+		dataType: int64
+		formatString: 0
+		lineageTag: ca4db830-0596-48e5-b1e3-4ef91bf04006
+		summarizeBy: none
+		sourceColumn: step_id
+
+		annotation SummarizationSetBy = User
+
+	column step_name
+		dataType: string
+		lineageTag: 86bf1405-5700-47a0-94fe-98c1e4a30001
+		summarizeBy: none
+		sourceColumn: step_name
+		sortByColumn: step_id
+
+		annotation SummarizationSetBy = User
+
+	partition Steps = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "olist_delivery"),
+				    Data = Source{[Schema="delivery",Item="vw_steps"]}[Data]
+				in
+				    Data
+
+	annotation PBI_ResultType = Table
+

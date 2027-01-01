@@ -1,0 +1,32 @@
+table Display
+	lineageTag: 104b383e-84db-426f-970f-c6f40bea8598
+
+	column display_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 230903ba-82cf-4a11-98f6-3e8b8ac8214c
+		summarizeBy: none
+		sourceColumn: display_id
+
+		annotation SummarizationSetBy = User
+
+	column display_name
+		dataType: string
+		lineageTag: 22bc62bd-708f-45d0-b12e-42492e01be2a
+		summarizeBy: none
+		sourceColumn: display_name
+		sortByColumn: display_id
+
+		annotation SummarizationSetBy = User
+
+	partition Display = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "olist_delivery"),
+				    Data = Source{[Schema="delivery",Item="vw_display"]}[Data]
+				in
+				    Data
+
+	annotation PBI_ResultType = Table
+

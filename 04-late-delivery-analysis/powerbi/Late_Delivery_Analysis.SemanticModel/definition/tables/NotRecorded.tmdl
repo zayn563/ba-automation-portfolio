@@ -1,0 +1,31 @@
+table NotRecorded
+	lineageTag: bf34495a-ca1c-49e2-9332-7a590799301d
+
+	column month_index
+		dataType: int64
+		formatString: 0
+		lineageTag: 89f95f33-1a1c-4352-ba7b-5216c06b2d2f
+		summarizeBy: none
+		sourceColumn: month_index
+
+		annotation SummarizationSetBy = User
+
+	column customer_state
+		dataType: string
+		lineageTag: aa9b19c6-bb62-4b49-b0c6-9f7bfc61278b
+		summarizeBy: none
+		sourceColumn: customer_state
+
+		annotation SummarizationSetBy = User
+
+	partition NotRecorded = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "olist_delivery"),
+				    Data = Source{[Schema="delivery",Item="vw_report_not_recorded"]}[Data]
+				in
+				    Data
+
+	annotation PBI_ResultType = Table
+

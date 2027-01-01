@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Late_Delivery_Analysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "83b178d0-4678-4d6b-80ab-710daf7ca117"
+  }
+}

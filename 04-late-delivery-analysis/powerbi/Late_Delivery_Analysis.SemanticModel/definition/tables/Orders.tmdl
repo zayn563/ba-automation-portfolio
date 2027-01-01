@@ -1,0 +1,452 @@
+table Orders
+	lineageTag: e062801d-d2bd-418f-a723-0b1d0cb1b832
+
+	measure 'Delivered Orders' = CALCULATE(COUNTROWS('Orders'), ALL('Causes'))
+		formatString: #,0
+		displayFolder: 1 Overview
+		lineageTag: 4c29e50e-2a01-4e24-9569-5370444873fc
+
+	measure 'Late Orders' = CALCULATE(COUNTROWS('Orders'), KEEPFILTERS('Orders'[is_late] = TRUE()))
+		formatString: #,0
+		displayFolder: 1 Overview
+		lineageTag: a6ddf9df-88e4-4d64-8839-cdb9c54ec07f
+
+	measure 'On-Time Rate' = DIVIDE([Delivered Orders] - [Late Orders All Causes], [Delivered Orders])
+		formatString: 0.0%
+		displayFolder: 1 Overview
+		lineageTag: 6e404d52-34d4-49ad-af5b-c8135ebdb5cd
+
+	measure 'Late Orders All Causes' = CALCULATE([Late Orders], ALL('Causes'))
+		formatString: #,0
+		displayFolder: 1 Overview
+		lineageTag: ecb4d49a-e243-4b97-8f54-4a88695c08a5
+
+	measure 'Late Rate' = DIVIDE([Late Orders], [Delivered Orders])
+		formatString: 0.0%
+		displayFolder: 1 Overview
+		lineageTag: c8a0e8d8-ea0d-4ef8-86a4-13c849649c72
+
+	measure 'Orders Not Recorded' = COUNTROWS('NotRecorded') + 0
+		formatString: #,0
+		displayFolder: 1 Overview
+		lineageTag: 1309ffae-2f02-4912-bb65-e96a044ececd
+
+	measure 'Excluded Text' = FORMAT(SUM('Excluded'[orders]) + 0, "0") & " more were left out. See below"
+		displayFolder: 1 Overview
+		lineageTag: c142d0fc-b6b2-4a23-9ad0-ca5554d489a5
+
+	measure 'Average Review' = AVERAGE('Orders'[review_score])
+		formatString: 0.00
+		displayFolder: 1 Overview
+		lineageTag: a3a72659-9415-44bb-b72d-7a28586b9eef
+
+	measure 'Peak Text' = FORMAT(DIVIDE(CALCULATE([Late Orders], KEEPFILTERS('Months'[is_peak] = TRUE())), [Late Orders]) + 0, "0%") & " of the late orders shown came from Nov 2017, Feb 2018 and Mar 2018"
+		displayFolder: 1 Overview
+		lineageTag: 3791025f-e438-4f26-9836-ae533e7df2b6
+
+	measure 'Late Text' = FORMAT([Late Rate], "0.0%") & " of delivered orders"
+		displayFolder: 1 Overview
+		lineageTag: 1f68d70e-8046-4e8e-8e7e-9887fc7117ca
+
+	measure 'Share of Late Orders' = DIVIDE([Late Orders], [Late Orders All Causes])
+		formatString: 0.0%
+		displayFolder: 2 Causes
+		lineageTag: d8f7b535-15a3-401b-b0a3-b2a07791d972
+
+	measure 'Median Days Late' = CALCULATE(MEDIAN('Orders'[days_late]), KEEPFILTERS('Orders'[is_late] = TRUE()))
+		formatString: 0
+		displayFolder: 2 Causes
+		lineageTag: 329ee174-7538-4004-8c80-c7bb08205678
+
+	measure 'Slow Approval Orders' = CALCULATE([Late Orders], KEEPFILTERS('Orders'[slow_approval] = TRUE())) + 0
+		formatString: #,0
+		displayFolder: 2 Causes
+		lineageTag: b913e1c0-09a8-4d57-b816-361eb95ccce7
+
+	measure 'Cause Text' = IF(HASONEVALUE('Causes'[cause]), SELECTEDVALUE('Causes'[cause]), "All causes")
+		displayFolder: 2 Causes
+		lineageTag: fcb60f5f-b171-4cd9-99e8-fbb957413e98
+
+	measure 'Chosen Level' = SELECTEDVALUE('Levels'[level_value], 1)
+		formatString: 0%
+		displayFolder: 3 Fixes
+		lineageTag: 8f9775d2-ac4d-4580-afb6-88ed78993c4f
+
+	measure 'Full Prevented' = SWITCH(SELECTEDVALUE('Fixes'[fix_id], 2), 1, CALCULATE(COUNTROWS('Orders'), KEEPFILTERS('Orders'[saved_seller] = TRUE())), 2, CALCULATE(COUNTROWS('Orders'), KEEPFILTERS('Orders'[saved_courier] = TRUE())), 3, CALCULATE(COUNTROWS('Orders'), KEEPFILTERS('Orders'[saved_promise] = TRUE())), 4, CALCULATE(COUNTROWS('Orders'), KEEPFILTERS('Orders'[saved_both] = TRUE())))
+		formatString: #,0
+		displayFolder: 3 Fixes
+		lineageTag: ef8b6397-534c-498a-83fc-ffb59e1cece9
+
+	measure 'Late Orders Prevented' = ROUND([Full Prevented] * [Chosen Level], 0) + 0
+		formatString: #,0
+		displayFolder: 3 Fixes
+		lineageTag: 7c3f9391-bc5f-4057-b969-e6aaca69555f
+
+	measure 'New On-Time Rate' = DIVIDE([Delivered Orders] - [Late Orders All Causes] + [Late Orders Prevented], [Delivered Orders])
+		formatString: 0.0%
+		displayFolder: 3 Fixes
+		lineageTag: d1f31720-6718-45e6-b482-e978d5e912b4
+
+	measure 'Fix Text' = SELECTEDVALUE('Fixes'[fix_name], "Shorten slowest trips") & ", " & FORMAT([Chosen Level], "0%") & " achieved"
+		displayFolder: 3 Fixes
+		lineageTag: 9d0a3c6b-9313-4c79-a4bd-7ab55f51a3b4
+
+	measure 'Gain Text' = "Up " & FORMAT(([New On-Time Rate] - [On-Time Rate]) * 100, "0.0") & " percentage points"
+		displayFolder: 3 Fixes
+		lineageTag: dd888f5f-8022-4cd2-b679-2a93b9580622
+
+	measure 'Target Prevented' = ROUND(SWITCH(SELECTEDVALUE('Targets'[target_id]), 1, CALCULATE(COUNTROWS('Orders'), KEEPFILTERS('Orders'[saved_courier_gentle] = TRUE())), 2, CALCULATE(COUNTROWS('Orders'), KEEPFILTERS('Orders'[saved_courier] = TRUE())), 3, CALCULATE(COUNTROWS('Orders'), KEEPFILTERS('Orders'[saved_courier_tough] = TRUE()))) * [Chosen Level], 0)
+		formatString: #,0
+		displayFolder: 3 Fixes
+		lineageTag: 49e41869-a112-4d6d-a50e-74517ada6f7a
+
+	measure 'Seller Prevented' = CALCULATE(COUNTROWS('Orders'), KEEPFILTERS('Orders'[saved_seller] = TRUE()), KEEPFILTERS('Orders'[several_sellers] = FALSE()))
+		formatString: #,0
+		displayFolder: 4 Actions
+		lineageTag: e2970583-8c45-46c0-bcc8-41d29aa66656
+
+	measure 'Seller Orders' = IF([Seller Prevented] > 0, [Delivered Orders])
+		formatString: #,0
+		displayFolder: 4 Actions
+		lineageTag: f585f722-2c1d-4a27-8c72-4e8d17e2cf6c
+
+	measure 'Seller Late Orders' = IF([Seller Prevented] > 0, [Late Orders])
+		formatString: #,0
+		displayFolder: 4 Actions
+		lineageTag: 4a3aee8f-1857-4835-8898-20bbbcee9202
+
+	measure 'Sellers To Contact' = COUNTROWS(FILTER(VALUES('Orders'[seller_code]), [Seller Prevented] > 0)) + 0
+		formatString: #,0
+		displayFolder: 4 Actions
+		lineageTag: bf93af30-0c1e-4ccc-b4a3-29b15f1601b6
+
+	measure 'Route Late Orders' = CALCULATE([Late Orders], KEEPFILTERS('Causes'[cause] = "Courier stage"), KEEPFILTERS('Orders'[small_route] = FALSE()))
+		formatString: #,0
+		displayFolder: 4 Actions
+		lineageTag: 477b834d-e08e-45b1-adf6-bebc211d38b8
+
+	measure 'Route Orders' = IF([Route Late Orders] > 0, [Delivered Orders])
+		formatString: #,0
+		displayFolder: 4 Actions
+		lineageTag: db88de33-bf85-41a5-ab6e-d781cad0c9d7
+
+	measure 'Route Late Rate' = DIVIDE([Route Late Orders], [Route Orders])
+		formatString: 0.0%
+		displayFolder: 4 Actions
+		lineageTag: 7ab425fd-9b35-4de5-b1a5-76e71328e782
+
+	measure 'Route Usual Days' = IF([Route Late Orders] > 0, MAX('Orders'[usual_trip_days]))
+		formatString: 0.0
+		displayFolder: 4 Actions
+		lineageTag: ae141ffd-ce24-478b-9d05-25be90026139
+
+	measure 'Top Route' = VAR t = TOPN(1, VALUES('Orders'[route_name]), [Route Late Orders], DESC) RETURN CALCULATE([Route Late Orders], t) + 0
+		formatString: #,0
+		displayFolder: 4 Actions
+		lineageTag: 888911e6-b0ca-423a-ac97-4d60a3fd6d11
+
+	measure 'Top Route Name' = CONCATENATEX(TOPN(1, VALUES('Orders'[route_name]), [Route Late Orders], DESC), 'Orders'[route_name], ", ")
+		displayFolder: 4 Actions
+		lineageTag: b2a657ca-919e-425d-b488-4be2c92d6ede
+
+	measure 'Month Colour' = IF(SELECTEDVALUE('Months'[is_peak]), "#FB923C", "#6F83A6")
+		isHidden
+		displayFolder: Colours
+		lineageTag: 65cb5284-cc77-4265-87b2-56675f62714a
+
+	measure 'Display Mode' = SELECTEDVALUE('Display'[display_id], 1)
+		formatString: 0
+		displayFolder: 5 Dark theme
+		lineageTag: 8a03c0df-650b-49eb-8642-d7b6e7c25c8a
+
+	measure 'Month Value' = IF([Display Mode] = 2, IF([Delivered Orders] >= 10, [Late Rate]), [Late Orders])
+		displayFolder: 5 Dark theme
+		lineageTag: b785e8cc-89c9-42c8-96aa-eedb3e093b77
+
+		formatStringDefinition = IF([Display Mode] = 2, "0.0%", "#,0")
+
+	measure 'Month Title' = IF([Display Mode] = 2, "Late % by month of purchase", "Late orders by month of purchase")
+		displayFolder: 5 Dark theme
+		lineageTag: 8ae35285-c6d2-475c-94b3-2270ee5574cc
+
+	measure 'Map Text' = VAR s = SELECTEDVALUE('States'[state]) RETURN IF(NOT ISBLANK(s), s & " " & IF([Display Mode] = 2, IF([Delivered Orders] > 0, FORMAT([Late Rate] + 0, "0.0%"), "-"), FORMAT([Late Orders] + 0, "#,0")))
+		displayFolder: 5 Dark theme
+		lineageTag: d3f2dac8-c395-40c0-b055-fa44caad0ad2
+
+	measure 'Map Level' = VAR r = [Late Rate] + 0 VAR n = DIVIDE([Late Orders] + 0, MAXX(ALL('States'), [Late Orders])) RETURN IF([Display Mode] = 2, SWITCH(TRUE(), r >= 0.15, 4, r >= 0.1, 3, r >= 0.05, 2, 1), SWITCH(TRUE(), n >= 0.5, 4, n >= 0.15, 3, n >= 0.05, 2, 1))
+		formatString: 0
+		displayFolder: 5 Dark theme
+		lineageTag: 5ec6f77e-7c62-428a-bc56-10b224230129
+
+	measure 'Map Colour' = IF(NOT ISBLANK(SELECTEDVALUE('States'[state])), SWITCH([Map Level], 4, "#FB923C", 3, "#C96A2B", 2, "#6E3F2A", "#22304C"), "#172136")
+		isHidden
+		displayFolder: Colours
+		lineageTag: d7d52972-130d-4912-9fb6-340b39491280
+
+	measure 'Map Font' = IF([Map Level] >= 3, "#1B0D04", "#E8EEF7")
+		isHidden
+		displayFolder: Colours
+		lineageTag: 056a7c60-fa74-4800-9ceb-3056881c1859
+
+	measure 'Map Title' = IF([Display Mode] = 2, "Late % by customer state", "Late orders by customer state")
+		displayFolder: 5 Dark theme
+		lineageTag: 51bbb20c-ee32-43bc-bf0f-fbaaece99fa6
+
+	measure 'Worst Month' = IF([Late Orders] > 0, CONCATENATEX(TOPN(1, VALUES('Months'[month_label]), [Late Orders], DESC), 'Months'[month_label], ", "), "None")
+		displayFolder: 5 Dark theme
+		lineageTag: 8fcc6363-90da-4216-ad51-450cb3b76ff2
+
+	measure 'Worst Month Text' = VAR t = TOPN(1, VALUES('Months'[month_label]), [Late Orders], DESC) RETURN IF([Late Orders] > 0, CALCULATE(FORMAT([Late Orders] + 0, "#,0") & " late orders, " & FORMAT([Late Rate], "0.0%") & " late", t), "No late orders")
+		displayFolder: 5 Dark theme
+		lineageTag: be64f077-f2f8-4103-9193-7d2805294d93
+
+	measure 'Top State' = IF([Late Orders] > 0, CONCATENATEX(TOPN(1, VALUES('States'[state_name]), [Late Orders], DESC), 'States'[state_name], ", "), "None")
+		displayFolder: 5 Dark theme
+		lineageTag: a75f9d77-ee97-4291-90e2-d03fbe790fad
+
+	measure 'Top State Text' = VAR t = TOPN(1, VALUES('States'[state_name]), [Late Orders], DESC) RETURN IF([Late Orders] > 0, CALCULATE(FORMAT([Late Orders] + 0, "#,0") & " late orders, " & FORMAT([Late Rate], "0.0%") & " late", t), "No late orders")
+		displayFolder: 5 Dark theme
+		lineageTag: 320d3c37-bb35-424e-ad16-36f81de57277
+
+	measure 'Highest Rate State' = IF(COUNTROWS(FILTER(VALUES('States'[state_name]), [Delivered Orders] >= 100)) > 0, IF([Late Orders] > 0, CONCATENATEX(TOPN(1, FILTER(VALUES('States'[state_name]), [Delivered Orders] >= 100), [Late Rate], DESC), 'States'[state_name], ", "), "None"), "Too few orders")
+		displayFolder: 5 Dark theme
+		lineageTag: 41a16fa0-15a3-4508-aeac-a1d99163ab6c
+
+	measure 'Highest Rate Text' = IF(COUNTROWS(FILTER(VALUES('States'[state_name]), [Delivered Orders] >= 100)) > 0, (VAR t = TOPN(1, FILTER(VALUES('States'[state_name]), [Delivered Orders] >= 100), [Late Rate], DESC) RETURN IF([Late Orders] > 0, CALCULATE(FORMAT([Late Rate], "0.0%") & " late, " & FORMAT([Late Orders] + 0, "#,0") & " orders", t), "No late orders")), "Needs 100 or more orders")
+		displayFolder: 5 Dark theme
+		lineageTag: ba7125fc-4531-4eac-8a13-06f77c41fb1b
+
+	measure 'Step Value' = VAR c = ROUND(CALCULATE(COUNTROWS('Orders'), KEEPFILTERS('Orders'[saved_courier] = TRUE())) * [Chosen Level], 0) VAR b = ROUND(CALCULATE(COUNTROWS('Orders'), KEEPFILTERS('Orders'[saved_both] = TRUE())) * [Chosen Level], 0) RETURN SWITCH(SELECTEDVALUE('Steps'[step_id]), 1, [Late Orders All Causes], 2, 0 - c, 3, c - b)
+		formatString: #,0
+		displayFolder: 3 Fixes
+		lineageTag: 774dc8f6-0043-4c18-b533-a4d432798d3f
+
+	measure 'Worst Week' = IF([Seller Prevented] > 0, MAX('Orders'[week_late_handovers]))
+		formatString: #,0
+		displayFolder: 4 Actions
+		lineageTag: 126ae1b2-45e3-45d5-9e51-ff007828b49b
+
+	measure 'Next Step' = IF([Seller Prevented] > 0, IF([Worst Week] >= 10, "Manager call", "Automatic message"))
+		displayFolder: 4 Actions
+		lineageTag: 7fa275a2-e873-4351-9598-d929176e437a
+
+	measure 'Next Step Colour' = IF([Worst Week] >= 10, "#FB923C", "#2DD4BF")
+		isHidden
+		displayFolder: Colours
+		lineageTag: 713b07f8-e591-488e-807a-670761ecd099
+
+	measure 'Manager Calls' = COUNTROWS(FILTER(VALUES('Orders'[seller_code]), [Worst Week] >= 10)) + 0
+		formatString: #,0
+		displayFolder: 4 Actions
+		lineageTag: f968c50c-121a-406b-8cbd-0d451cd5b0ec
+
+	measure 'Contact Text' = FORMAT([Manager Calls], "#,0") & " need a manager call, " & FORMAT([Sellers To Contact] - [Manager Calls], "#,0") & " a message"
+		displayFolder: 4 Actions
+		lineageTag: 1696e08d-16db-4ac1-8335-981590cecfee
+
+	measure 'Top Limit' = SELECTEDVALUE('Top'[top_limit], 100000)
+		formatString: 0
+		displayFolder: 4 Actions
+		lineageTag: f3fc087c-b1d2-4fcb-b992-ad8cbfcc4022
+
+	measure 'Show Seller' = IF([Seller Prevented] > 0, IF(RANKX(ALLSELECTED('Orders'[seller_code], 'Orders'[seller_state]), [Seller Prevented] + DIVIDE([Seller Late Orders], 100000)) <= [Top Limit], 1, 0), 0)
+		formatString: 0
+		displayFolder: 4 Actions
+		lineageTag: eac10829-711c-4013-8d85-3df1c731ff71
+
+	measure 'Show Route' = IF([Route Late Orders] > 0, IF(RANKX(ALLSELECTED('Orders'[route_name]), [Route Late Orders] + DIVIDE([Route Late Rate], 1000)) <= [Top Limit], 1, 0), 0)
+		formatString: 0
+		displayFolder: 4 Actions
+		lineageTag: c9dcab6c-c640-4811-a93e-eb4391038cca
+
+	measure 'Tooltip Title' = IF(ISFILTERED('Orders'[seller_code]), "Seller " & SELECTEDVALUE('Orders'[seller_code]), IF(ISFILTERED('Orders'[route_name]), SELECTEDVALUE('Orders'[route_name]), SELECTEDVALUE('States'[state_name], "Selected orders")))
+		displayFolder: 5 Dark theme
+		lineageTag: f59ba27e-36e4-455f-a3da-d433b67da28f
+
+	measure 'Tooltip Text' = FORMAT([Late Orders] + 0, "#,0") & " late orders, " & FORMAT([Late Rate], "0.0%") & " late"
+		displayFolder: 5 Dark theme
+		lineageTag: 56c3aee0-8166-48fa-bdeb-aad94d9013b2
+
+	column month_index
+		dataType: int64
+		formatString: 0
+		lineageTag: ef447b3a-5937-49f5-84e2-dc12e3d06eac
+		summarizeBy: none
+		sourceColumn: month_index
+
+		annotation SummarizationSetBy = User
+
+	column customer_state
+		dataType: string
+		lineageTag: 71c3d0e1-6238-4702-8774-9bb5bbbd907f
+		summarizeBy: none
+		sourceColumn: customer_state
+
+		annotation SummarizationSetBy = User
+
+	column cause
+		dataType: string
+		lineageTag: 637f432c-957c-4ba7-a470-d28d49b019e0
+		summarizeBy: none
+		sourceColumn: cause
+
+		annotation SummarizationSetBy = User
+
+	column is_late
+		dataType: boolean
+		lineageTag: 3075ca10-c6fa-41e7-a978-c59442f1db6e
+		summarizeBy: none
+		sourceColumn: is_late
+
+		annotation SummarizationSetBy = User
+
+	column delivery_result
+		dataType: string
+		lineageTag: d068daf8-df9b-405f-9a05-7a2f6535d8b0
+		summarizeBy: none
+		sourceColumn: delivery_result
+
+		annotation SummarizationSetBy = User
+
+	column days_late
+		dataType: int64
+		formatString: 0
+		lineageTag: dcc7ed7d-8e7f-4a4f-aa51-8015993697fe
+		summarizeBy: none
+		sourceColumn: days_late
+
+		annotation SummarizationSetBy = User
+
+	column review_score
+		dataType: int64
+		formatString: 0
+		lineageTag: c099dc45-f327-4473-8d69-82671c1f5c18
+		summarizeBy: none
+		sourceColumn: review_score
+
+		annotation SummarizationSetBy = User
+
+	column slow_approval
+		dataType: boolean
+		lineageTag: c296d6b5-0f78-4cb9-a924-855dedeea700
+		summarizeBy: none
+		sourceColumn: slow_approval
+
+		annotation SummarizationSetBy = User
+
+	column seller_code
+		dataType: string
+		lineageTag: e178aba8-a6f2-4fd5-b525-4299fc8f522a
+		summarizeBy: none
+		sourceColumn: seller_code
+
+		annotation SummarizationSetBy = User
+
+	column seller_state
+		dataType: string
+		lineageTag: 4c03950f-2b84-4654-bb62-5c8c4b113b8f
+		summarizeBy: none
+		sourceColumn: seller_state
+
+		annotation SummarizationSetBy = User
+
+	column several_sellers
+		dataType: boolean
+		lineageTag: 6f72f06a-87cf-4178-a2a1-3d1f3c4ea15a
+		summarizeBy: none
+		sourceColumn: several_sellers
+
+		annotation SummarizationSetBy = User
+
+	column route_name
+		dataType: string
+		lineageTag: 9de45cf1-ad00-4ba9-9541-1ff601a76ce8
+		summarizeBy: none
+		sourceColumn: route_name
+
+		annotation SummarizationSetBy = User
+
+	column small_route
+		dataType: boolean
+		lineageTag: daf3477e-2c3b-4a27-aea0-3749b917202f
+		summarizeBy: none
+		sourceColumn: small_route
+
+		annotation SummarizationSetBy = User
+
+	column usual_trip_days
+		dataType: double
+		lineageTag: f5a8836d-da0d-4d20-bfeb-2915a1642c93
+		summarizeBy: none
+		sourceColumn: usual_trip_days
+
+		annotation SummarizationSetBy = User
+
+	column saved_seller
+		dataType: boolean
+		lineageTag: 6530e35a-a488-4d30-aeba-02fad1215378
+		summarizeBy: none
+		sourceColumn: saved_seller
+
+		annotation SummarizationSetBy = User
+
+	column saved_courier
+		dataType: boolean
+		lineageTag: f454e57d-61af-432f-bf95-6af6e7630baf
+		summarizeBy: none
+		sourceColumn: saved_courier
+
+		annotation SummarizationSetBy = User
+
+	column saved_courier_gentle
+		dataType: boolean
+		lineageTag: c73bafe1-7c22-49e5-a37e-cb9eae12ac02
+		summarizeBy: none
+		sourceColumn: saved_courier_gentle
+
+		annotation SummarizationSetBy = User
+
+	column saved_courier_tough
+		dataType: boolean
+		lineageTag: c177448b-1994-4640-81ef-57f786d02575
+		summarizeBy: none
+		sourceColumn: saved_courier_tough
+
+		annotation SummarizationSetBy = User
+
+	column saved_promise
+		dataType: boolean
+		lineageTag: a95761a1-05d1-4477-bc38-8428cecb4f11
+		summarizeBy: none
+		sourceColumn: saved_promise
+
+		annotation SummarizationSetBy = User
+
+	column saved_both
+		dataType: boolean
+		lineageTag: a1adad36-da27-4286-a622-cddd172d3b44
+		summarizeBy: none
+		sourceColumn: saved_both
+
+		annotation SummarizationSetBy = User
+
+	column week_late_handovers
+		dataType: int64
+		formatString: 0
+		lineageTag: 1ed07479-cf3b-43b6-9f17-5491e09f543f
+		summarizeBy: none
+		sourceColumn: week_late_handovers
+
+		annotation SummarizationSetBy = User
+
+	partition Orders = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "olist_delivery"),
+				    Data = Source{[Schema="delivery",Item="vw_report_orders"]}[Data]
+				in
+				    Data
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,284 @@
+{
+  "name": "Late delivery reminders",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "ld-01",
+      "name": "Click to run",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9 * * *"
+            }
+          ]
+        }
+      },
+      "id": "ld-02",
+      "name": "Every day at 9:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "set-0",
+              "name": "my_whatsapp",
+              "value": "92XXXXXXXXXX",
+              "type": "string"
+            },
+            {
+              "id": "set-1",
+              "name": "phone_number_id",
+              "value": "597907523413541",
+              "type": "string"
+            },
+            {
+              "id": "set-2",
+              "name": "start_day",
+              "value": "2018-02-19",
+              "type": "string"
+            },
+            {
+              "id": "set-3",
+              "name": "max_sellers",
+              "value": 2,
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "ld-03",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "num",
+              "leftValue": "={{ $json.my_whatsapp }}",
+              "rightValue": "^92[0-9]{10}$",
+              "operator": {
+                "type": "string",
+                "operation": "regex"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "id": "ld-04",
+      "name": "Is my number filled in?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        480,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "errorMessage": "Open the Settings step and type your WhatsApp number as 92 and then 10 digits, with no + or spaces."
+      },
+      "id": "ld-05",
+      "name": "Stop: add your number",
+      "type": "n8n-nodes-base.stopAndError",
+      "typeVersion": 1,
+      "position": [
+        720,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT * FROM delivery.next_messages($1::date, $2::int)",
+        "options": {
+          "queryReplacement": "={{ [$json.start_day, $json.max_sellers] }}"
+        }
+      },
+      "id": "ld-06",
+      "name": "Get the day's messages",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [
+        720,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://api.kapso.ai/meta/whatsapp/v24.0/{{ $('Settings').first().json.phone_number_id }}/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ messaging_product: 'whatsapp', recipient_type: 'individual', to: $('Settings').first().json.my_whatsapp, type: 'text', text: { body: $json.message_text } }) }}",
+        "options": {
+          "batching": {
+            "batch": {
+              "batchSize": 1,
+              "batchInterval": 1500
+            }
+          },
+          "timeout": 30000
+        }
+      },
+      "id": "ld-07",
+      "name": "Send on WhatsApp",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        960,
+        0
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT * FROM delivery.save_result($1::int, $2::text, $3::text)",
+        "options": {
+          "queryReplacement": "={{ [$('Get the day\\'s messages').item.json.message_id, $json.messages?.[0]?.id ?? '', String($json.error?.message ?? $json.error ?? '').slice(0, 300)] }}"
+        }
+      },
+      "id": "ld-08",
+      "name": "Save the result",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [
+        1200,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Late delivery reminders (demo)\nEach run replays the next past day. It writes the seller reminders and, on Mondays, the manager list, then sends them all to **one test phone**.\n\n**Before the first run:** choose your credentials in the two Postgres steps and in Send on WhatsApp, then type your number in Settings.",
+        "height": 220,
+        "width": 720
+      },
+      "id": "ld-09",
+      "name": "Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -20,
+        -260
+      ]
+    }
+  ],
+  "connections": {
+    "Click to run": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Every day at 9:00": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Is my number filled in?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is my number filled in?": {
+      "main": [
+        [
+          {
+            "node": "Get the day's messages",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Stop: add your number",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get the day's messages": {
+      "main": [
+        [
+          {
+            "node": "Send on WhatsApp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send on WhatsApp": {
+      "main": [
+        [
+          {
+            "node": "Save the result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Karachi"
+  },
+  "tags": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Late Delivery Dark",
+  "dataColors": [
+    "#60A5FA",
+    "#FBBF24",
+    "#C084FC",
+    "#F472B6",
+    "#2DD4BF",
+    "#6F83A6",
+    "#FB923C",
+    "#E8EEF7"
+  ],
+  "foreground": "#E8EEF7",
+  "foregroundNeutralSecondary": "#A9B8CF",
+  "background": "#172136",
+  "backgroundLight": "#22304C",
+  "backgroundNeutral": "#2A3957",
+  "tableAccent": "#2DD4BF"
+}

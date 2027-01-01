@@ -1,0 +1,41 @@
+table Top
+	lineageTag: 4b1d6020-b044-420f-8f9c-0857821a4673
+
+	column top_id
+		dataType: int64
+		formatString: 0
+		lineageTag: a66ba3c9-0002-46dc-b7c7-c15e4862c7a3
+		summarizeBy: none
+		sourceColumn: top_id
+
+		annotation SummarizationSetBy = User
+
+	column top_name
+		dataType: string
+		lineageTag: b6514ebd-ddb2-418a-b2ff-9c3f93554fba
+		summarizeBy: none
+		sourceColumn: top_name
+		sortByColumn: top_id
+
+		annotation SummarizationSetBy = User
+
+	column top_limit
+		dataType: int64
+		formatString: 0
+		lineageTag: cf7e0766-4445-4d3f-8b47-a650080d4f13
+		summarizeBy: none
+		sourceColumn: top_limit
+
+		annotation SummarizationSetBy = User
+
+	partition Top = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "olist_delivery"),
+				    Data = Source{[Schema="delivery",Item="vw_top"]}[Data]
+				in
+				    Data
+
+	annotation PBI_ResultType = Table
+

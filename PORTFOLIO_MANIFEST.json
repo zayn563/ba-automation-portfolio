@@ -11,6 +11,11 @@
       "sha256": "349d39295fcbc31c3aac770e723a7db8092fd4a9f47532554343ae46402dbaaf"
     },
     {
+      "path": ".github/workflows/late-delivery-checks.yml",
+      "bytes": 1055,
+      "sha256": "2a99236ef056948a289b85e5390bb12e1d276ed885742e3dd9672e6bffeaf463"
+    },
+    {
       "path": ".github/workflows/reconciliation-checks.yml",
       "bytes": 1061,
       "sha256": "162605a5881a7d6377d25e8a1d91f021db5e8225779dcd0788f6bad79160c4cc"
@@ -1846,6 +1851,816 @@
       "sha256": "797d2a377bf382e6c7cba9b0bc70596c5b9f7ebe587b02b4e94ca63dd056db84"
     },
     {
+      "path": "04-late-delivery-analysis/.gitignore",
+      "bytes": 51,
+      "sha256": "c3cfa3c4e3b6eb5d90c873ae122c5225666408162a67425d5e8e2e1a0ca4e48d"
+    },
+    {
+      "path": "04-late-delivery-analysis/README.md",
+      "bytes": 5878,
+      "sha256": "111765356021727896be02e72d290a6666e3eb955d54ed2caf9baf692c006541"
+    },
+    {
+      "path": "04-late-delivery-analysis/analysis/route_check.py",
+      "bytes": 4048,
+      "sha256": "5d0104cabdcd7be60436ce51f05351ed9522c559deaa32d6ce4f28758b9e5a50"
+    },
+    {
+      "path": "04-late-delivery-analysis/docs/Late_Delivery_Business_Requirements.docx",
+      "bytes": 96863,
+      "sha256": "e3a1be934ffca20da9d133b972618a3b64eebac7e387a9c8ecbe523e42f565cf"
+    },
+    {
+      "path": "04-late-delivery-analysis/docs/Late_Delivery_Recommendation.docx",
+      "bytes": 11038,
+      "sha256": "119c16fda2450a7e8f708fe6222fda78c7d817528dfa0b0fe3855d2bc4fab0dd"
+    },
+    {
+      "path": "04-late-delivery-analysis/docs/Late_Delivery_UAT.xlsx",
+      "bytes": 18895,
+      "sha256": "a6c269f366c002e9f538e1e8235cfcb1af2502c31a993b2378be5dda688f41df"
+    },
+    {
+      "path": "04-late-delivery-analysis/docs/process_map.png",
+      "bytes": 101112,
+      "sha256": "34ac316cf036f4cab718a4613b6b32350564e947ef4ca380f75b1277367e1d6d"
+    },
+    {
+      "path": "04-late-delivery-analysis/load_data.py",
+      "bytes": 3251,
+      "sha256": "2c7e58a3c6df07ca1e282e1dfd375bef0e2487ab3fbeee756aa8e1cf399bde07"
+    },
+    {
+      "path": "04-late-delivery-analysis/media/01-overview.png",
+      "bytes": 92713,
+      "sha256": "53594ed4895d27503aa6d6028d5658e553ece51ce9cac4be3e6358571931ebf3"
+    },
+    {
+      "path": "04-late-delivery-analysis/media/02-causes.png",
+      "bytes": 77253,
+      "sha256": "d1e721e09bee60cede740e2b09d471bf15815c83cb9ae1bfc4b8954e520bcc18"
+    },
+    {
+      "path": "04-late-delivery-analysis/media/03-compare-fixes.png",
+      "bytes": 84831,
+      "sha256": "6ebb0cc2f5ab9a21255eef18ebf856c0f88fb9f15c702cc50fc457a1f8729548"
+    },
+    {
+      "path": "04-late-delivery-analysis/media/04-action-list.png",
+      "bytes": 91630,
+      "sha256": "6628463b6535a9885d6522d79c655d02ffb4efc90410ee0f028153ff4953f1ff"
+    },
+    {
+      "path": "04-late-delivery-analysis/media/05-n8n-workflow.png",
+      "bytes": 82404,
+      "sha256": "35e7ff16d395aa77ffc04d8afb0de82649c21a3b65bef32bdebbe5433c21b2d1"
+    },
+    {
+      "path": "04-late-delivery-analysis/media/06-whatsapp.png",
+      "bytes": 46772,
+      "sha256": "979933c988fb5075737b1c8407cd6da2bcaf4a415d8bbe31df241f5b3fa33957"
+    },
+    {
+      "path": "04-late-delivery-analysis/n8n/late_delivery_reminders.json",
+      "bytes": 6780,
+      "sha256": "ff7f3d14532932699cd256e59a538f45cf7676e2ea21bc494c9f38d01703fe96"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/.platform",
+      "bytes": 316,
+      "sha256": "5a57f87b55da3c2a285da3fe1a3932cd2bb8441eaf833c1cc17eb024e267ceaf"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/StaticResources/RegisteredResources/Late_Delivery_Dark.json",
+      "bytes": 385,
+      "sha256": "b4150ff38fd7922a704cdef3169e1e2486573e7bcf2d08779f2d44aa4fc9152a"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/StaticResources/SharedResources/BaseThemes/CY24SU10.json",
+      "bytes": 14168,
+      "sha256": "86e09752c851cbdfcc7d17ccb7417771037d9508e31ae1a91379cd69b1bc9256"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition.pbir",
+      "bytes": 256,
+      "sha256": "b5121ffd18353309dcef4dbc801d3f72edaf05530e8744ee30f35d6933367eb9"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/page.json",
+      "bytes": 1035,
+      "sha256": "4ebc60c71189e5eed62bea9ea2ba8fcd9fd1aac4d60f3284d6323c8dece98ba4"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000000/visual.json",
+      "bytes": 2768,
+      "sha256": "637c5200d41d982ee9944e389865b7b6fbdac82376a182a96d1964c57a650753"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000001/visual.json",
+      "bytes": 2287,
+      "sha256": "69e4b72efb4489252e4b2921a818711fdaae0d3d141a692f373a0db76c4e4f6f"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000002/visual.json",
+      "bytes": 5075,
+      "sha256": "d594e6f767f10932f57c71f04293a14fb35828b13aea2ce6c6310f9804f6f369"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000003/visual.json",
+      "bytes": 5901,
+      "sha256": "21420fcbdf0410484ba8df704da2e8ad0f6de64703f9ebc4cfb59983bffca50e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000004/visual.json",
+      "bytes": 5900,
+      "sha256": "fe797916df8ea686ca84da3d818f1dca411c3f5383aa38d9384a4c4420573734"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000005/visual.json",
+      "bytes": 5906,
+      "sha256": "976a2b30e1ce2804eba2d7e0cdaa340fa31d2888a5534fb9191d7ebff955d558"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000006/visual.json",
+      "bytes": 1968,
+      "sha256": "18251f58d8b45b42ec6395befd9d2fb2e11a7a0107b90ab2d7376430835badc1"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000007/visual.json",
+      "bytes": 2352,
+      "sha256": "327b4f7e336b42c54d98fa4b70f101c9403b654a183be736e34242c15e3b0c26"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000008/visual.json",
+      "bytes": 1978,
+      "sha256": "da018b6a4efdb8972c2b6dbba5b91ebc55e17084ec1ef711aab7b0a5dea17dc9"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000009/visual.json",
+      "bytes": 10024,
+      "sha256": "08edc9f8098e4a9e76038cdfba0dad4c73953990627ddacda90705c5ff371403"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000010/visual.json",
+      "bytes": 8456,
+      "sha256": "85dc3ba9480292a3c4e6893fdcfa59802ff59937c9d3b4c5b991e15c4caa9cbc"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000011/visual.json",
+      "bytes": 7565,
+      "sha256": "84bbec9adf48f8443f4b0872709279da75128c7532f35e4b89d821a9fda79901"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000012/visual.json",
+      "bytes": 6104,
+      "sha256": "efcc3d5354ce6646da942dc35f9772590a50bfe2ea936b9861dd9cbb67e3f74e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000013/visual.json",
+      "bytes": 5758,
+      "sha256": "b7a65124bdb7e6c7e4354c5ef6d3b6305d8a6f95432be257e05a5fcf77ede33d"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000014/visual.json",
+      "bytes": 6728,
+      "sha256": "cebd7547af460a2ecb43d7d8f830237bd160f87c35011ce21c850a0fd184e149"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000015/visual.json",
+      "bytes": 2774,
+      "sha256": "eaf4b23e15f6defcddb7ab1c8ef195deef8edebfc5174c2d14a261f0dc7f05b8"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000016/visual.json",
+      "bytes": 6699,
+      "sha256": "da771055e6a411ffb8cfca57217064350f4411428f5bf7e470fe1d3be6141565"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000017/visual.json",
+      "bytes": 2774,
+      "sha256": "99e9d7dd044c632814397c6ed1e471eb27a84a0ff8dec49e2536b3ca44536001"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000018/visual.json",
+      "bytes": 6574,
+      "sha256": "6d70d9a8a8f23563aa33509464ec452fa2db0a8f981a6ae7db9baf86849f84e1"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000019/visual.json",
+      "bytes": 2774,
+      "sha256": "9d2e7a2dc2e3d15dd0ea192a9c5ea42d9231c16e53d4a272df95013652f63ea8"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000020/visual.json",
+      "bytes": 6619,
+      "sha256": "10286b4155a6b4196815d28c978a5f7930c7f50beed6db93141b55b4d6783d61"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000021/visual.json",
+      "bytes": 2775,
+      "sha256": "84f033be8536823c294b8efa55be3750679846374144f41dd7ebbee55dab4528"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000022/visual.json",
+      "bytes": 9854,
+      "sha256": "6700acafd0e6503285a20a387c0e8686428e340d4df868d0f34f7a1eb58c9524"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000023/visual.json",
+      "bytes": 14855,
+      "sha256": "321d4d8a2255f93e2cb33669aadd16ef5b0efb3dad3677aabddd9700af2b9c77"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000024/visual.json",
+      "bytes": 6706,
+      "sha256": "fccd92be1b6ec4b2b3972230faa3a0501b132e33bb70cf17145afb9f94b50991"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000025/visual.json",
+      "bytes": 2774,
+      "sha256": "15ecf08f5906c5882646fbe71500b0f79ed0c72ca3d2ab91578d4dd55c4994bf"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000026/visual.json",
+      "bytes": 6708,
+      "sha256": "7d238c85a1cf59bf8f7ab645c70084b4a598c54fa346755c7b81b1a87c5daa0f"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000027/visual.json",
+      "bytes": 2774,
+      "sha256": "6dcf6750d0a8da59c9aef509e21404969cb3775713963c8bb9f9270b903382b2"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000028/visual.json",
+      "bytes": 6734,
+      "sha256": "5a92e8c39432b0461f4a817d0a68b0b305c6f6f5f57c8c6f9dca1c287b68f0ab"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000029/visual.json",
+      "bytes": 2774,
+      "sha256": "33cc413171aea2ee69b3d3a819bd78675e4d28f254ef4f8c04f2420a92b17e0c"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000030/visual.json",
+      "bytes": 3665,
+      "sha256": "fd0590871916667a69e0f8b7632931f59b5a3a1716cd76c4a2b163024194018d"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000031/visual.json",
+      "bytes": 11048,
+      "sha256": "67a5cd6141c630bc0f57d61adb04fdf40e385a09519d4edaed0c030fd78fa13a"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD01/visuals/ld010000000000000032/visual.json",
+      "bytes": 9073,
+      "sha256": "ee0c938e9ca6560a37714c04f3de5a43061b81a0e73275e9a8ebe65e8e5267ba"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/page.json",
+      "bytes": 753,
+      "sha256": "e43ceebe07b5cca6a243be9162bc8334714524e91ab69e22f5a97aeab2ea1bd2"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000000/visual.json",
+      "bytes": 2768,
+      "sha256": "d122d2e5889841d1574029da2c85afbe25e8f14cc7c497f6401ebdfe1dbf818a"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000001/visual.json",
+      "bytes": 2287,
+      "sha256": "de5531ab38a7f27373fa6deb256e6d485f7931486eef11c6260d8871332c9190"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000002/visual.json",
+      "bytes": 5902,
+      "sha256": "549d5ede1c58acbd014ba0c2863d99d728df3d7d10f0b10be7d4544945dc0b4a"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000003/visual.json",
+      "bytes": 5074,
+      "sha256": "5a07cfd0a171b97ab2aac7921dbb2fbedb2153470facb0c24ed97c0ace81d785"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000004/visual.json",
+      "bytes": 5900,
+      "sha256": "d21a5db9030a54b62d0b2ffcec9c3797dd0f59c4f1210e56c5b5fe0f55921956"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000005/visual.json",
+      "bytes": 5906,
+      "sha256": "e8c93cc6c7e87e399b05cd8fcf442885d9fdccc3303b88f227ddc263e7d61198"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000006/visual.json",
+      "bytes": 1968,
+      "sha256": "923ed79eeec57c7aa31b064cb6fc6b0fd87538a21d1c0a16a370089ef5f65dd2"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000007/visual.json",
+      "bytes": 2337,
+      "sha256": "e01ec51b51114bf2b0919a691e9f8d83e34044b8ef5a1cda0067093e80b8de1b"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000008/visual.json",
+      "bytes": 1978,
+      "sha256": "bc73bc8073e05b3fdbc3a2e975bae4337686219ed1b8233cbedad93416b63174"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000009/visual.json",
+      "bytes": 10000,
+      "sha256": "652b5f09becd68b3c8d85612831ac56a3ca3af6f0479993440373adc77073bd2"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000010/visual.json",
+      "bytes": 7565,
+      "sha256": "1fb8b7839edb4215cbfe7d84b54420431979e101287bead68a3b350849ca7d0e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000011/visual.json",
+      "bytes": 6104,
+      "sha256": "94ab84a26e45692f8b6ea11c5530703492a1ae9df8e13d659d34c75ffe919a8c"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000012/visual.json",
+      "bytes": 5758,
+      "sha256": "efac169af46f20a6a5eb5b248ff75f35c858a73276b2b30c5747be0a8ccf6dc5"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000013/visual.json",
+      "bytes": 6700,
+      "sha256": "2934b566910fe43615d74d0d86abd6413425be065281fc7a983acb77bae664d1"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000014/visual.json",
+      "bytes": 2774,
+      "sha256": "f966d4074eafa6fcb28e36e35eec5859a4ab845d845c0b3276b42719e0a8545e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000015/visual.json",
+      "bytes": 6753,
+      "sha256": "611c22a8f7fc6758ee71f692ac4200590d859c2f86a48df896583defe3a6f6af"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000016/visual.json",
+      "bytes": 2774,
+      "sha256": "511a1fbbf6121f726260b95350cb83cf38aff4b0bb8aa1604ab7c92ddbb010e4"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000017/visual.json",
+      "bytes": 6597,
+      "sha256": "a552475157ee2db322bf2fe0199fa014428b087030776b830c68adf15690c6cd"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000018/visual.json",
+      "bytes": 2774,
+      "sha256": "023097cc2ecace8f4aed50fba63647cbc41dfce769944352f2832aafdd455ad1"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000019/visual.json",
+      "bytes": 6615,
+      "sha256": "f2b66db479d85efd52de42221aa1b62f9a857c50d5945073a176b82164a7d08e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000020/visual.json",
+      "bytes": 2775,
+      "sha256": "760e91d2341f659aa013535a2aa22a8e1842bfb1f654aeb7ce9192c67f9f3195"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000021/visual.json",
+      "bytes": 11570,
+      "sha256": "4ba0cf3ad44a0d42076d654c1861f41e6e08a9baab773cbb6b9a68605e196831"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000022/visual.json",
+      "bytes": 3748,
+      "sha256": "0006b4e2b19f7d858395fb9d98d28806b8f0e57cbd41f4b30ea3f781c390aab9"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000023/visual.json",
+      "bytes": 13666,
+      "sha256": "85775a308a79ce6686302c18527709595194abc166a26ee498c5fdf1d14cd246"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000024/visual.json",
+      "bytes": 12001,
+      "sha256": "7401ffaf70866bc552e83b4d6927ee8cb2579faa29101516cd782c0d0963939a"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD02/visuals/ld020000000000000025/visual.json",
+      "bytes": 9064,
+      "sha256": "2d63d3855d80ca82078b1068f5889ff197b0fea085b3270c0e16c1692563def4"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/page.json",
+      "bytes": 1038,
+      "sha256": "390a35f50b6311352c4df24027b15f72c1771c2c1864ad631c3a45ed12bf0d65"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000000/visual.json",
+      "bytes": 2768,
+      "sha256": "b1042d35dd96a4142f7ab89f0591c882edd87b9d554661adc874c16297b49e25"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000001/visual.json",
+      "bytes": 2287,
+      "sha256": "79853bcb08a370a6a6785b3a93efaddc32aed39e25d8ec7ee8617a9af02e1939"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000002/visual.json",
+      "bytes": 5902,
+      "sha256": "786377d3ebd09e4ad96eb08fce39f923c61e95319836be9d818a93f008d5bc66"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000003/visual.json",
+      "bytes": 5901,
+      "sha256": "5524bf94958870e8dddf904170203467bcd1bfb6b4420774ce10dd7a07e7eb95"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000004/visual.json",
+      "bytes": 5073,
+      "sha256": "3c7cb712b23d3069baf8fa09ed59b1510b230f21126ee867ca26a67a0f835c8a"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000005/visual.json",
+      "bytes": 5906,
+      "sha256": "68a955fcc76774c63d055e64955def42dd7852bd5308387fc8de543499dfd849"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000006/visual.json",
+      "bytes": 1968,
+      "sha256": "13da320d0c6a16e15c1c077edb1a9cd36e428e059c0259edf29f543e9fa99a30"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000007/visual.json",
+      "bytes": 2325,
+      "sha256": "e1154009910bec79c9e2477a58d96f049bda8f67c1d428f02d841f1a0f649cb6"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000008/visual.json",
+      "bytes": 1974,
+      "sha256": "fadddd1e99bce0e3024d3dc565d843620af82bbb4cdb9cc30bca9759a0b7b00e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000009/visual.json",
+      "bytes": 8438,
+      "sha256": "756cdfb67c0f773d13818480cb32f26b7a21b33f6267f91d67e32305b06291bf"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000010/visual.json",
+      "bytes": 8451,
+      "sha256": "fc005f111e0082ed8bb1aa9061d48d8c476fe111f9db83334672de423df7d5f7"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000011/visual.json",
+      "bytes": 5758,
+      "sha256": "0ce18080ee678aa968e56e8835da3c8f2437d8f863118bd28cec7addc2bf02df"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000012/visual.json",
+      "bytes": 6748,
+      "sha256": "b12b707cee266eb134cfb6c8c8f03353846e990e58feb6f1f62fe9ae9287a86c"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000013/visual.json",
+      "bytes": 2774,
+      "sha256": "3abeb0bc44e5758d6179edd5c0432bc50da293fbc1dc6fdee0869902720aeeda"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000014/visual.json",
+      "bytes": 6590,
+      "sha256": "d616513c1e293a73f8ddb66e4e7474be6d0bf6a8910c50914fb2dd4b07a996b7"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000015/visual.json",
+      "bytes": 2774,
+      "sha256": "1336b3abb6bc02954c9f2616fc1420a73a3792f9e8c8ccb92a1b09ea2a81bbf1"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000016/visual.json",
+      "bytes": 6562,
+      "sha256": "fd423f91fba9c4e161865ef628fc9ffa6c708779ba721ec182b8e7530252c86e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000017/visual.json",
+      "bytes": 2774,
+      "sha256": "bbdcb12b48a1d9eb2f2df8a23de3d0181c9a7e84a4860e8921704fe96b63f4a3"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000018/visual.json",
+      "bytes": 6744,
+      "sha256": "84f17f6084abcc5c03a6593d4ee381a3ac5d0f62f6844f4c95e5bc2c3ab33ecb"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000019/visual.json",
+      "bytes": 2775,
+      "sha256": "90cd04c806caff208510e0e82daf1b68bedd53c4b498cd1d21fc505877cab57a"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000020/visual.json",
+      "bytes": 9139,
+      "sha256": "068af7f4f9ca8da7d03d7d0339857ed7c61a4dc5ea636eb83fd2cdf7679994f0"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000021/visual.json",
+      "bytes": 9797,
+      "sha256": "e45af84fdb18b2d67e583f871172ffcff8f23e5bb70294a5bbf0b285c0f72e55"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000022/visual.json",
+      "bytes": 12413,
+      "sha256": "c949a06b87ef08d5fb85064865739cf107d660f270e4a518a349016b0b6a5eb7"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000023/visual.json",
+      "bytes": 9920,
+      "sha256": "3330e1ebc5edcd6e944817ef184c748dca512df0370fb42768f25080ed9fda94"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD03/visuals/ld030000000000000024/visual.json",
+      "bytes": 3320,
+      "sha256": "63214532ed9eb32ca611d557498ccaf0c292ae9b71920e7f4f34f30c2d63e31f"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/page.json",
+      "bytes": 758,
+      "sha256": "26efd55cca66639feb219090b908ae4cbaefc1fba6adbff90b7c17920f474ba8"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000000/visual.json",
+      "bytes": 2768,
+      "sha256": "77e270d38bcf338712c8ffedc643adb36ed3a3b1bb5d8581236c70280ece3e9d"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000001/visual.json",
+      "bytes": 2287,
+      "sha256": "6d49aad8b32c0ce994cd6aab31b193cfe41ec138b305ba94ad15305437f2a989"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000002/visual.json",
+      "bytes": 5902,
+      "sha256": "553aad90b0bb06668557b51db5878f9d31d169f7be754ce128b1950c1f0ca53b"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000003/visual.json",
+      "bytes": 5901,
+      "sha256": "33e1d4849c4cd8ca0551be8cc01e6321cb65ee3bfd4aa48a6c2c0c5e6cf35260"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000004/visual.json",
+      "bytes": 5900,
+      "sha256": "2dfd1aacccfe0059cf70e1b81b6bebc709332b3d402678f2b6bd64af191675c8"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000005/visual.json",
+      "bytes": 5079,
+      "sha256": "ca51b7066fa8f5a554da4f936ef85ab2917beb5afbbfba3d5c4a25a539e47746"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000006/visual.json",
+      "bytes": 1968,
+      "sha256": "49175bb113840c6fc8b253d0d25da2eef32015863b508b275862da5870e1cb8e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000007/visual.json",
+      "bytes": 2311,
+      "sha256": "b871f17b70daa646a1c4a51b25bdfc2f31df0c823e89a466eee4d2ddb308e873"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000008/visual.json",
+      "bytes": 1978,
+      "sha256": "c6a2259bb76aacfa95ef80bb9cf178868efca9b6b8990aef36525505fca9a40e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000009/visual.json",
+      "bytes": 10024,
+      "sha256": "b45c0e96a73f5306e436dd09f76df3fd7a4402750116fa86319027ed6ae6c556"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000010/visual.json",
+      "bytes": 8436,
+      "sha256": "c1012b432b45a14898b3009766b37e7830edfe06afc5990400d8e2f6d10b4fa7"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000011/visual.json",
+      "bytes": 7565,
+      "sha256": "0bf66a5bf6495846486ecafb401ee4b5314cc20f457dfe221ca929508d2c70cb"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000012/visual.json",
+      "bytes": 6104,
+      "sha256": "2ff6c857f91f73bc5318203afc78ad9e5a4c1e9e0bc97bf9c53d44f284497db3"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000013/visual.json",
+      "bytes": 5758,
+      "sha256": "b88373da29c91c3391b2ed1203e564094182e0906f27271a93494c325d16642b"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000014/visual.json",
+      "bytes": 6737,
+      "sha256": "7db6842a935802ea9ee636249d56a793f025eef55d0750ae2a9a1d5ee3e1952a"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000015/visual.json",
+      "bytes": 2774,
+      "sha256": "1ef0ed7c78f5030df8aab846df3496b8fa4ecca0dc0389a03fcf5fd4794b1cdc"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000016/visual.json",
+      "bytes": 6616,
+      "sha256": "24f42772f0eeadd1a5aa2f651b194f9fc005d9144954d7f23c1a7c8660e101e0"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000017/visual.json",
+      "bytes": 2774,
+      "sha256": "28def4a5a72a5e1f784dc3351359414fd7d0e76711bbbed7ae761ada8dc133e3"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000018/visual.json",
+      "bytes": 6606,
+      "sha256": "c46a34bc6d34761a4ddca5f739fc37193c0d0b1bc1bd77cce202c4d7ac428f1a"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000019/visual.json",
+      "bytes": 2774,
+      "sha256": "77d8345768d68c88e9c26e7ba401e1a1ddbbfd6fc1c1c42d5d28549de22d84b7"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000020/visual.json",
+      "bytes": 6734,
+      "sha256": "8c8da45d546a9c53164247805ae663ef118caab07ac02954e248e13457f0b552"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000021/visual.json",
+      "bytes": 2775,
+      "sha256": "a7c7a6adb215df77e726e01379a0c864641f864ada9b06e356d9838f97b99e20"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000022/visual.json",
+      "bytes": 18407,
+      "sha256": "910eb955a615ce1fc3f0282c76459281e24b078ecb364dacd49a572fbe9e5669"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000023/visual.json",
+      "bytes": 16060,
+      "sha256": "81062ed56b61bc6b5eafe423cca34e7bd17888f3d385d2ac697d89fa01b03f10"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/LD04/visuals/ld040000000000000024/visual.json",
+      "bytes": 3345,
+      "sha256": "606b4501c17f1e260d6683b0672105a5979809c214b6c22870e24d476a3249e2"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/pages/pages.json",
+      "bytes": 231,
+      "sha256": "bc6fb329280aefea091d98ec9710b329b12a34d04a976d52de7ef23e81770313"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/report.json",
+      "bytes": 1407,
+      "sha256": "588eddcc44d37cb802a7065e6378d240fade6cd731bf74f0fb0efb5f357f132e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.Report/definition/version.json",
+      "bytes": 152,
+      "sha256": "c8bdd966a85f1eaab4312d2096b6d7b508243e4d7bc5a4d25af3cfcb1056a4e7"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/.platform",
+      "bytes": 323,
+      "sha256": "53149599f5d7dc1b1878649cadc825cab61b87640184ed2df575efdb8050c167"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition.pbism",
+      "bytes": 170,
+      "sha256": "73a1ae4c89d7488f553788adc772a04c805d1c9e0d7333e2b2b5476aad8e5a5f"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/cultures/en-US.tmdl",
+      "bytes": 131,
+      "sha256": "ecefcf6f5a30e2db07c615803a00b074b5c7f2b9591a3df257fda4f38fb74b84"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/database.tmdl",
+      "bytes": 39,
+      "sha256": "a07717dd215294a205779521e927977a318e085583e2bcdef5c89866d0250192"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/model.tmdl",
+      "bytes": 623,
+      "sha256": "a642fdb43d9cb7cd3f4ee6fa28a00254648f6df68f39105047e158aff3727332"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/relationships.tmdl",
+      "bytes": 577,
+      "sha256": "c827f1c741a8119736502858c46b2152c825833def6c563dded6eb6036220d4a"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/Causes.tmdl",
+      "bytes": 925,
+      "sha256": "a1522058306cc1bf791f82a499d7e9d44dcd4f8ae2f23511efd2bc6c57c8e8b8"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/Display.tmdl",
+      "bytes": 754,
+      "sha256": "6ac661ba2a5c816959b2d89501d3fd9bd8f78ad65a76a7cc5d16df71a7f2919c"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/Excluded.tmdl",
+      "bytes": 716,
+      "sha256": "ab66f9f99e2bb35c6a979f3d014767dde14452120ee29cc6264aeb4ac0551984"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/Fixes.tmdl",
+      "bytes": 913,
+      "sha256": "092033bb928a4ae1474a993b05ea0844da1b53e96ed392fcaf7651b7a15d501a"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/Levels.tmdl",
+      "bytes": 930,
+      "sha256": "4bc74a2f1645919040a7fcaef83717bc88cd46a4e794a54f5c04946b947a0d48"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/Months.tmdl",
+      "bytes": 1117,
+      "sha256": "445ec18fa11a5af4e64030c64e64687cef720850aee0ba17038bd71dc4f4e450"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/NotRecorded.tmdl",
+      "bytes": 752,
+      "sha256": "0bfcdf90fc1e6ed24f033aff40762d1f2ec3b5fa7fcc167d331ec26ff3edc8e7"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/Orders.tmdl",
+      "bytes": 18008,
+      "sha256": "44b6980f1eb35b37cdb0a79edc7c3b546bffa6097fd0b1c94ba5b7746fd0ae1e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/States.tmdl",
+      "bytes": 1091,
+      "sha256": "f028580c8d05ddf0f08451c481280c69e5962934b6a27cb935a1c25a68544c56"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/Steps.tmdl",
+      "bytes": 733,
+      "sha256": "c94f32a0d38be6746cd142a3865b0afa878d36ef1fabcd2c9e99f38fe21c9696"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/Targets.tmdl",
+      "bytes": 942,
+      "sha256": "6f4ef505e5d5ebadda90ae991b151eaaab246a17b3b7fc1f567c56de3caf75cb"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.SemanticModel/definition/tables/Top.tmdl",
+      "bytes": 923,
+      "sha256": "6d717a702ba466f0691ee8aab8e25478f2fa25a95a14867894911d9b959c259e"
+    },
+    {
+      "path": "04-late-delivery-analysis/powerbi/Late_Delivery_Analysis.pbip",
+      "bytes": 301,
+      "sha256": "cf91d7b9e5dfdf628dbc50017376669904a64d2bf42693486c652e1763641a27"
+    },
+    {
+      "path": "04-late-delivery-analysis/requirements.txt",
+      "bytes": 24,
+      "sha256": "bfaaa83e718f1e325d7e34ab54f7ff4b4827373de39b3e26f82e1224ff518c05"
+    },
+    {
+      "path": "04-late-delivery-analysis/sql/01_tables.sql",
+      "bytes": 1337,
+      "sha256": "d83280d2509aab800a16de4594dd4128c5357c342829995a747b410de09be322"
+    },
+    {
+      "path": "04-late-delivery-analysis/sql/02_order_causes.sql",
+      "bytes": 6025,
+      "sha256": "c2020e116d4472d7823660d07c3b94ed1426637c083361104440ce174af3952c"
+    },
+    {
+      "path": "04-late-delivery-analysis/sql/03_checks.sql",
+      "bytes": 2794,
+      "sha256": "452240e3c9b0e824348255b5099e6676b97c0b5c8c4a3a293e7016413a7cf4f0"
+    },
+    {
+      "path": "04-late-delivery-analysis/sql/04_report_views.sql",
+      "bytes": 5156,
+      "sha256": "6b46097013b40ed017775d1824e75453f3e4273b971c84c3ad8630d9e0ae7bc9"
+    },
+    {
+      "path": "04-late-delivery-analysis/sql/05_reminders.sql",
+      "bytes": 6006,
+      "sha256": "c6938975f8d27c0b3f33e5d67fd0bef4381dad79f6f8f793e0cd9e299fc3f045"
+    },
+    {
+      "path": "04-late-delivery-analysis/tests/test_files.py",
+      "bytes": 2971,
+      "sha256": "7fdbf30c179e395bfc66cf6725d8746c901e55c1e80516459994259f555b9b2a"
+    },
+    {
+      "path": "04-late-delivery-analysis/tests/test_pipeline.py",
+      "bytes": 6070,
+      "sha256": "e76639b03c35f90b6b0e5eb475e4e0769e2cf1ff39d0276af7bd59b05b15cbf6"
+    },
+    {
       "path": "FEATURE_HIERARCHY.md",
       "bytes": 7903,
       "sha256": "91b1fcccd681dfe7bd27d5dd4603bcf33830d8608dcbe6ecf706e430b19b051e"
@@ -1857,13 +2672,13 @@
     },
     {
       "path": "PUBLISHING.md",
-      "bytes": 2411,
-      "sha256": "c9bdfc8841670719a0a7804ad588d5d61497f54749196f1eccb8e59198bff1b8"
+      "bytes": 2490,
+      "sha256": "b5c3b5ac81e68d8fe4d58033f6ee14fe4ba9739eadf00138bb5b3c3b92e2e27a"
     },
     {
       "path": "README.md",
-      "bytes": 4172,
-      "sha256": "949e7c7baca65d0122d5a1017734fa6d0d45d5d3ad82515ee74f11d0badbb689"
+      "bytes": 4792,
+      "sha256": "34da264656845fa53220f4b13d84100f5c2be0e06ba014c5191de281c06e2f4b"
     },
     {
       "path": "publishing/GITHUB_WINDOWS_STEPS.md",
@@ -1919,6 +2734,16 @@
       "path": "publishing/lahore-food-pricing-audit/PR_BODY.md",
       "bytes": 489,
       "sha256": "13de7fefead8fa30e5a419f4ba607f039cfb3f345da12ea75369ba980aa8ac9c"
+    },
+    {
+      "path": "publishing/late-delivery-analysis/LinkedIn_Draft.md",
+      "bytes": 1352,
+      "sha256": "f8dbefa20a2332729b082308bd81dc62eef497cea147101a4990d020a8e903b9"
+    },
+    {
+      "path": "publishing/late-delivery-analysis/PR_BODY.md",
+      "bytes": 525,
+      "sha256": "508ddb2337586a10cbe393840416f8374eff06b4d944c71f18f5c8e90d6efeb8"
     },
     {
       "path": "publishing/refresh-portfolio-manifest.mjs",

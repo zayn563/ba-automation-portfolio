@@ -1,0 +1,40 @@
+table Targets
+	lineageTag: e9e4075c-9f2d-4ecc-9256-4d0da87e97c5
+
+	column target_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 18b672cb-bd71-4251-8d06-431d75634dfe
+		summarizeBy: none
+		sourceColumn: target_id
+
+		annotation SummarizationSetBy = User
+
+	column target_name
+		dataType: string
+		lineageTag: 3ac39738-55da-498d-9250-9db517b6522e
+		summarizeBy: none
+		sourceColumn: target_name
+		sortByColumn: target_id
+
+		annotation SummarizationSetBy = User
+
+	column target_meaning
+		dataType: string
+		lineageTag: 8f74da7b-c606-4842-8139-5edecc3ed50c
+		summarizeBy: none
+		sourceColumn: target_meaning
+
+		annotation SummarizationSetBy = User
+
+	partition Targets = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "olist_delivery"),
+				    Data = Source{[Schema="delivery",Item="vw_targets"]}[Data]
+				in
+				    Data
+
+	annotation PBI_ResultType = Table
+

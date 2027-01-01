@@ -1,0 +1,20 @@
+relationship 2caff036-c869-478c-b9fe-b755a3a81808
+	fromColumn: Orders.month_index
+	toColumn: Months.month_index
+
+relationship e2006f7d-3eb9-4509-9381-fde9aa0ba630
+	fromColumn: Orders.customer_state
+	toColumn: States.state
+
+relationship 91317aee-f647-4ac9-a546-ee1efb901632
+	fromColumn: Orders.cause
+	toColumn: Causes.cause
+
+relationship 9c9f76f0-3bfb-408d-898a-0c03fa10f189
+	fromColumn: NotRecorded.month_index
+	toColumn: Months.month_index
+
+relationship 6fbb28ed-bd93-4e8f-8ec0-95c8a815f5a9
+	fromColumn: NotRecorded.customer_state
+	toColumn: States.state
+

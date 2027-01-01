@@ -1,0 +1,40 @@
+table Levels
+	lineageTag: b2cacce5-00cc-4262-9ae5-ec5f7ad58838
+
+	column level_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 244ee69a-042d-42fb-aec7-e587f36a0e0e
+		summarizeBy: none
+		sourceColumn: level_id
+
+		annotation SummarizationSetBy = User
+
+	column level_value
+		dataType: double
+		lineageTag: b08d6c8d-ab54-41fb-a727-1efe8e3931ce
+		summarizeBy: none
+		sourceColumn: level_value
+
+		annotation SummarizationSetBy = User
+
+	column level_label
+		dataType: string
+		lineageTag: 53693163-5fb2-4b66-94f8-7e499b9b82c5
+		summarizeBy: none
+		sourceColumn: level_label
+		sortByColumn: level_id
+
+		annotation SummarizationSetBy = User
+
+	partition Levels = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "olist_delivery"),
+				    Data = Source{[Schema="delivery",Item="vw_levels"]}[Data]
+				in
+				    Data
+
+	annotation PBI_ResultType = Table
+

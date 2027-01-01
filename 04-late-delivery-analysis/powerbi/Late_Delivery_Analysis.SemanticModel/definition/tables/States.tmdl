@@ -1,0 +1,48 @@
+table States
+	lineageTag: fc678b11-e5b4-4f0f-b55f-c78c1be8a826
+
+	column state
+		dataType: string
+		lineageTag: 136953ae-90d7-4e80-bbb7-f74e4d8296f0
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = User
+
+	column state_name
+		dataType: string
+		lineageTag: eef90dc6-9ca6-4934-83b0-55dab76990f8
+		summarizeBy: none
+		sourceColumn: state_name
+
+		annotation SummarizationSetBy = User
+
+	column map_row
+		dataType: int64
+		formatString: 0
+		lineageTag: d177edb5-8261-4ad7-aaed-e7f10d392daf
+		summarizeBy: none
+		sourceColumn: map_row
+
+		annotation SummarizationSetBy = User
+
+	column map_column
+		dataType: int64
+		formatString: 0
+		lineageTag: ea7925b8-e4ed-408f-9ae5-b6e802cec9ac
+		summarizeBy: none
+		sourceColumn: map_column
+
+		annotation SummarizationSetBy = User
+
+	partition States = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "olist_delivery"),
+				    Data = Source{[Schema="delivery",Item="vw_states"]}[Data]
+				in
+				    Data
+
+	annotation PBI_ResultType = Table
+

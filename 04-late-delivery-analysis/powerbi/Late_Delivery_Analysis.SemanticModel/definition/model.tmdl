@@ -1,0 +1,27 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Orders", "Months", "States", "Causes", "Fixes", "Targets", "Levels", "Display", "Top", "Steps", "NotRecorded", "Excluded"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table Orders
+ref table Months
+ref table States
+ref table Causes
+ref table Fixes
+ref table Targets
+ref table Levels
+ref table Display
+ref table Top
+ref table Steps
+ref table NotRecorded
+ref table Excluded
+
+ref cultureInfo en-US
+

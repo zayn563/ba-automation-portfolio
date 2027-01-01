@@ -1,0 +1,40 @@
+table Causes
+	lineageTag: 5ea2ea46-d184-4641-a683-e6d033062f83
+
+	column cause_order
+		dataType: int64
+		formatString: 0
+		lineageTag: dd7efa64-8e17-4aae-99fc-5d7890dccab1
+		summarizeBy: none
+		sourceColumn: cause_order
+
+		annotation SummarizationSetBy = User
+
+	column cause
+		dataType: string
+		lineageTag: f9531f45-3a57-4759-8524-8f20129ae9e6
+		summarizeBy: none
+		sourceColumn: cause
+		sortByColumn: cause_order
+
+		annotation SummarizationSetBy = User
+
+	column cause_rule
+		dataType: string
+		lineageTag: c66aa9e8-d536-4a24-bae6-c9690f358f3b
+		summarizeBy: none
+		sourceColumn: cause_rule
+
+		annotation SummarizationSetBy = User
+
+	partition Causes = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "olist_delivery"),
+				    Data = Source{[Schema="delivery",Item="vw_causes"]}[Data]
+				in
+				    Data
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,40 @@
+table Fixes
+	lineageTag: b6cf71d5-f197-4349-849b-7c9473a79902
+
+	column fix_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 23143ec5-0e68-4eec-ba71-536f57906eb5
+		summarizeBy: none
+		sourceColumn: fix_id
+
+		annotation SummarizationSetBy = User
+
+	column fix_name
+		dataType: string
+		lineageTag: 3f1df257-a822-4c5a-b5f9-6548c6ba46d4
+		summarizeBy: none
+		sourceColumn: fix_name
+		sortByColumn: fix_id
+
+		annotation SummarizationSetBy = User
+
+	column assumption
+		dataType: string
+		lineageTag: 3869e44f-c402-495f-ab42-873140997177
+		summarizeBy: none
+		sourceColumn: assumption
+
+		annotation SummarizationSetBy = User
+
+	partition Fixes = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "olist_delivery"),
+				    Data = Source{[Schema="delivery",Item="vw_fixes"]}[Data]
+				in
+				    Data
+
+	annotation PBI_ResultType = Table
+
